@@ -1,5 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><link rel="icon" href="data:,">
+</head><body>
 <title>我的多元出路家長資訊平台</title>
-<link rel="artifact-thumbnail" href="thumb.jpg">
 <meta name="description" content="賽馬會匡智學校生涯規劃組：中度智障學生離校多元出路家長資訊平台（中文／English）。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -317,7 +318,7 @@ table.cmp{width:100%;border-collapse:collapse;min-width:760px;background:var(--p
 .meter ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
 .meter.m4 ol{grid-template-columns:repeat(4,minmax(0,1fr))}
 .meter li{text-align:center;font-size:.8rem;font-weight:700;line-height:1.3}
-.meter li span{display:block;height:10px;border-radius:5px;margin-bottom:6px;background:var(--c)}
+.meter li span.lv{display:block;height:10px;border-radius:5px;margin-bottom:6px;background:var(--c)}
 .meter li em{display:block;font-style:normal;font-variant-numeric:tabular-nums;color:var(--ink-3);font-size:.76rem}
 .meter p{font-size:.84rem;color:var(--ink-3);margin-top:10px}
 
@@ -523,7 +524,10 @@ html[data-lang="en"] .film-cap{font-size:2.6cqw}
 footer{padding-block:34px 60px}
 .tbtn.menubtn{gap:8px}
 .tools{margin-left:auto}
-@media (max-width:1439px){.linenav{display:none}}
+@media (min-width:901px){
+  .topbar-in{flex-wrap:wrap;row-gap:4px}
+  .linenav{order:3;flex-basis:100%;flex-wrap:wrap;justify-content:center;overflow:visible;margin:0;padding-top:6px;border-top:1px solid var(--hair)}
+}
 @media (max-width:900px){.linenav{display:none}}
 .page .strip ol{width:max-content}
 .sfilm{max-width:860px}
@@ -722,6 +726,17 @@ html[data-lang="en"] .mappanel h1{font-family:var(--f-body);font-weight:800}
 body[data-view="home"] .linenav a.on{background:transparent}
 @media (prefers-reduced-motion:reduce){.drawer,.menu-in{transition:none}}
 
+.pager.three{grid-template-columns:1fr auto 1fr}
+.pg.toc{text-align:center;justify-content:center}
+.pg.toc small::before{content:"↑ "}
+@media (max-width:520px){.pager.three{grid-template-columns:1fr}.pg.toc{order:3}}
+.procon .card.pro .ib{background:color-mix(in srgb,var(--day) 18%,transparent);color:var(--day)}
+.procon .card.con .ib{background:color-mix(in srgb,var(--com) 18%,transparent);color:var(--com)}
+.meter.res-list ul{margin:8px 0 6px;padding-left:1.1em;display:grid;gap:4px;font-size:.88rem;line-height:1.45}
+.meter.res-list li::marker{color:var(--c)}
+.meter.res-list li{text-align:left;font-weight:500;font-size:.88rem}
+.meter.res-list ul{list-style:disc}
+
 </style>
 <script>
 (function(){var d=document.documentElement,l='zh',s='0';
@@ -851,7 +866,7 @@ const LINES = [
     ],
     pids: { big: ["中四", "S4"], b: ["最關鍵的一年：登記康復服務中央轉介系統（CRSRehab）", "The key year: register with CRSRehab"], s: ["學生年滿 15 歲即可申請 · 宿舍輪候時間長，宜及早與社工商討", "Students can apply from age 15 · Hostel waits are long, so talk to the social worker early"] },
     early: [
-      ["趁早與職業治療師／物理治療師了解孩子的表現與訓練方向。", "Ask the occupational therapist or physiotherapist early about your child’s performance and training direction."],
+      ["趁早與職業治療師了解孩子的表現與訓練方向。", "Ask the occupational therapist early about your child’s performance and training direction."],
       ["大部分日間服務中心不提供接送服務，宜讓孩子盡早學習使用不同的公共交通工具。", "Most day service centres do not provide transport, so let your child practise using different kinds of public transport early."],
       ["良好的社交技巧、行為習慣、時間概念、金錢管理及簡單溝通能力，都有助孩子日後適應服務。", "Good social skills, habits, sense of time, money management and simple communication all help your child settle into adult services later."]
     ]
@@ -865,7 +880,7 @@ const LINES = [
       [["基本資格", "Eligibility"], ["年滿 15 歲的智障或肢體傷殘人士", "Persons aged 15 or above with intellectual or physical disabilities"]],
       [["誰可轉介", "Who refers"], ["特殊學校、醫務社會服務部、綜合家庭服務中心或康復服務單位的社工", "Social workers of special schools, medical social services, family service centres or rehabilitation units"]],
       [["費用", "Fee"], ["申請不收任何費用", "Applying is free"]],
-      [["社區支援", "Community support"], ["一般可直接向服務單位申請，不經此系統", "Usually applied for directly, not through this system"]]
+      [["可輪候的服務", "Services"], ["日間訓練、職業康復及住宿服務", "Day training, vocational rehabilitation and residential services"]]
     ],
     can: [
       { i: "file", t: ["統一申請", "One application"], d: ["遞交一份表格，同時向多間資助機構提出申請。", "Submit one form to apply to many subsidised organisations at once."] },
@@ -925,6 +940,9 @@ const LINES = [
     ],
     scoreA: { t: ["A · 護理需要程度", "A · Nursing care level"], lv: [["0", ["沒有", "None"]], ["1", ["低度", "Low"]], ["2", ["中度", "Moderate"]], ["3", ["高度", "High"]], ["4+", ["極高", "Very high"]]], n: ["由 9 項中得分最高的一項決定。", "Set by the single highest-scoring item."] },
     scoreB: { t: ["B · 功能缺損程度", "B · Functional impairment level"], lv: [["0–1", ["沒有", "None"]], ["2–6", ["低度", "Low"]], ["7–12", ["中度", "Moderate"]], ["13–18", ["高度", "High"]]], n: ["6 項分數的總和，每項同樣重要。", "The sum of all six items; each counts equally."] },
+    scoreC: { t: ["C · 行為問題", "C · Challenging behaviour"], r: [["沒有行為問題", "No challenging behaviour"], ["有行為問題，但無需有較多員工的康復服務", "Has challenging behaviour but does not need rehabilitation service with more staff"], ["有行為問題，並需要有較多員工的康復服務", "Has challenging behaviour and needs rehabilitation service with more staff"]], n: ["評估員按攻擊、自我傷害、破壞及其他行為問題的情況，只勾選一項。", "The assessor ticks one result, based on aggressive, self-injurious, property-destruction and other challenging behaviours."] },
+    scoreD: { t: ["D · 家人／照顧者的應付能力", "D · Family coping"], r: [["現有照顧系統已面臨相當的危機", "Considerable risk in the care system"], ["申請人的人際關係已出現嚴重問題", "Serious problem in interpersonal relationships"], ["申請人的安全存在相當的危機或風險", "Considerable risk to the applicant’s safety"]], n: ["評估員勾選適用的項目；三項都不適用，即表示沒有這方面的風險。", "The assessor ticks whichever apply; if none applies, no risk is recorded in this area."] },
+    scoreNote: ["C、D 兩個範疇不分等級，也不計總分，而是由評估員勾選評估結果；評估員亦會考慮家人、親友或社區服務能否提供協助。資料來源：社會福利署《殘疾人士住宿服務評估機制評估員手冊》（2025 年 3 月）第 V、VI 部分及住宿需要評估總結。", "Areas C and D are not graded or scored; the assessor ticks the results, and also considers whether family, friends or community services can help. Source: SWD Assessor Manual, Standardised Assessment for Residential Services for PWDs (March 2025), Parts V and VI and the summary."],
     after: [
       { i: "check", t: ["確定有需要", "Need confirmed"], d: ["按配對的服務類別，納入相關住宿服務的輪候冊。", "Placed on the waiting list for the matched residential service."] },
       { i: "home", t: ["沒有住宿需要", "No residential need"], d: ["轉介社工會轉介接受適當的服務，例如社區支援服務。", "The social worker refers to suitable services, such as community support."] },
@@ -1043,11 +1061,11 @@ const LINES = [
   }
   ]
 },
-/* ---------------------------------------------------------- 考慮環綫 */
+/* ---------------------------------------------------------- 考慮綫 */
 {
   id: "ring", badge: "F",
   nav: ["考慮綫", "Factors"],
-  kicker: ["第 2 章 · 考慮環綫", "Chapter 2 · Key Factors Loop"],
+  kicker: ["第 2 章 · 考慮綫", "Chapter 2 · Key Factors Line"],
   title: ["家長應考慮的六大關鍵因素", "Six key factors for parents"],
   intro: ["為中度智障子女選擇合適的離校出路，是一項需要周詳考慮的決定，不只關乎畢業後的即時安排，也影響子女長遠的發展與生活質素。這是一條環綫：六個因素互相影響，沒有標準答案，可以當作與社工傾談時的清單，逐站一起傾。", "Choosing a post-school pathway for a child with moderate intellectual disability needs careful thought. It affects not only the arrangements right after graduation but also long-term development and quality of life. This is a loop: the six factors affect each other and there is no single right answer. Use them as a checklist with the social worker, one stop at a time."],
   stations: [
@@ -1581,7 +1599,7 @@ const ROUTES = [
 
 const BOARD = {
   prep: [["準備綫", "Preparation Line"], ["初小至中六 · 時間線 · CRSRehab", "Primary to S6 · Timeline · CRSRehab"], "P1–P8"],
-  ring: [["考慮環綫", "Key Factors Loop"], ["家長的六大考慮", "Six key factors for parents"], "F1–F6"],
+  ring: [["考慮綫", "Key Factors Line"], ["家長的六大考慮", "Six key factors for parents"], "F1–F6"],
   day: [["日間綫", "Day Line"], ["展能中心 → 公開就業", "DAC → Open employment"], "D1–D7"],
   res: [["住宿綫", "Residential Line"], ["嚴重智障人士宿舍 → 輔助宿舍", "HSMH → Supported hostel"], "R1–R5"],
   com: [["社區綫", "Community Line"], ["地區支援中心 → 照顧者支援", "District support → Carer support"], "C1–C6"],
@@ -1609,7 +1627,7 @@ const BOARD = {
       roles: [
         { i: "chat", t: ["學校社工", "School social worker"], d: ["講解成人服務；協助家長填寫及遞交康復服務中央轉介系統的申請；轉介離校生專隊及社區支援；跟進輪候及編配。", "Explains adult services; helps parents complete and submit CRSRehab applications; refers to the Designated Team and community support; follows up waiting and allocation."] },
         { i: "school", t: ["班主任及老師", "Class teacher and teachers"], d: ["記錄孩子在校的學習、自理及工作訓練表現；在個別學習計劃會議上與家長一起訂立轉銜目標。", "Record your child’s learning, self-care and work-training progress; set transition goals with you at IEP meetings."] },
-        { i: "hand", t: ["職業治療師及物理治療師", "Occupational therapist and physiotherapist"], d: ["評估自理、手部功能及活動能力，提供家居訓練建議；按申請需要提供相關報告。", "Assess self-care, hand function and mobility; suggest home training; provide reports when an application needs them."] },
+        { i: "hand", t: ["職業治療師", "Occupational therapist"], d: ["評估自理及手部功能，提供家居訓練建議；按申請需要提供相關報告。", "Assesses self-care and hand function; suggests home training; provides reports when an application needs them."] },
         { i: "file", t: ["心理學家", "Psychologist"], d: ["按需要進行智力及適應能力評估。申請服務時需要哪些報告，可參閱 P8 問答，或向學校社工查詢。", "Carries out intellectual and adaptive assessments when needed. See the P8 Q&A, or ask the school social worker, about which reports an application needs."] },
         { i: "heart", t: ["家長", "Parents"], d: ["最了解孩子。向學校及社工說明家庭的需要和意願，陪同孩子參觀及接受評估，並作出最後選擇。", "Know your child best. Tell the school and social worker about your family’s needs and wishes, go with your child to visits and assessments, and make the final choice."] },
         { i: "user", t: ["學生", "Students"], d: ["按能力表達自己的喜好和意願；積極參與工作體驗、實習及家居訓練。", "Say what they like and want, in their own way; take part in work tasters, placements and home training."] }
@@ -1650,7 +1668,7 @@ const BOARD = {
   /* ---------- 第 6 章：輪候期 ---------- */
   LINES.push({
     id: "wait", badge: "W",
-    nav: ["輪候期", "Waiting"],
+    nav: ["輪候綫", "Waiting"],
     kicker: ["第 6 章 · 輪候綫", "Chapter 6 · Waiting Line"],
     title: ["離校後的輪候期", "The waiting period after leaving school"],
     intro: ["由離校到獲編配成人服務，可能要等一段時間。這一章把輪候期要留意的事、可以使用的支援和每日作息放在一起。", "Between leaving school and being offered an adult service, there may be a wait. This chapter puts together what to watch for, the support you can use and a daily routine."],
@@ -1705,7 +1723,7 @@ const BOARD = {
   /* ---------- 第 7 章：18 歲以後 ---------- */
   LINES.push({
     id: "adult", badge: "A",
-    nav: ["18 歲以後", "After 18"],
+    nav: ["成年綫", "Adulthood"],
     kicker: ["第 7 章 · 成年綫", "Chapter 7 · Adulthood Line"],
     title: ["子女 18 歲以後：法律與經濟安排", "After your child turns 18: legal and financial arrangements"],
     intro: ["孩子年滿 18 歲，在法律上便是成年人。這一章介紹監護令、經濟援助、特殊需要信託和出行優惠。內容整理自社署、監護委員會及勞工及福利局的公開資料；申請前請以官方最新資料為準。", "At 18 your child is an adult in law. This chapter covers guardianship orders, financial help, the Special Needs Trust and travel concessions. It is compiled from public information of SWD, the Guardianship Board and the Labour and Welfare Bureau; check the latest official information before applying."],
@@ -1782,7 +1800,7 @@ const BOARD = {
   const skills = (code, i, name, short, lead, items, tip) => ({ code, kind: "skills", i, name, short, lead, items, tip });
   LINES.push({
     id: "home", badge: "H",
-    nav: ["家居訓練", "Home training"],
+    nav: ["家居綫", "Home"],
     kicker: ["第 8 章 · 家居綫", "Chapter 8 · Home Line"],
     title: ["家居訓練：由照顧者到人生教練", "Home training: from carer to life coach"],
     intro: ["家中的日常生活，就是最好的訓練場。以下清單把在校學到的能力延伸到家中：每次揀一兩項，讓孩子自己做，家長在旁提示。內容只作參考，可與老師及治療師商量，按孩子的能力調整。", "Everyday life at home is the best training ground. These lists carry school skills into the home: pick one or two at a time, let your child do it, and prompt from the side. They are only a guide; talk with teachers and therapists and adjust them to your child."],
@@ -2055,10 +2073,10 @@ const BODY = {
     return h + call("warn", s.warn) + `<p class="quote">${T(s.close)}</p>` + more(s);
   },
   assess(s) {
-    const meter = (m, cls) => `<div class="meter ${cls || ""}"><b>${T(m.t)}</b><ol>${m.lv.map((l, i) => `<li><span style="opacity:${0.3 + i * (0.7 / (m.lv.length - 1))}"></span>${T(l[1])}<em>${esc(l[0])}</em></li>`).join("")}</ol><p>${T(m.n)}</p></div>`;
+    const meter = (m, cls) => `<div class="meter ${cls || ""}"><b>${T(m.t)}</b><ol>${m.lv.map((l, i) => `<li><span class="lv" style="opacity:${0.3 + i * (0.7 / (m.lv.length - 1))}"></span>${T(l[1])}<em>${esc(l[0])}</em></li>`).join("")}</ol><p>${T(m.n)}</p></div>`;
     return `<p class="lead">${T(s.lead)}</p>` + sub(["評估的四大範疇", "Four areas assessed"]) +
       `<div class="cards4">${s.dims.map((d) => `<div class="card"><span class="ib" style="font-weight:800">${d.k}</span><b>${T(d.t)}</b><p>${T(d.d)}</p></div>`).join("")}</div>` +
-      sub(["評分參考", "Scoring reference"]) + `<div class="score">${meter(s.scoreA)}${meter(s.scoreB, "m4")}</div>` +
+      sub(["評分參考", "Scoring reference"]) + `<div class="score">${meter(s.scoreA)}${meter(s.scoreB, "m4")}${s.scoreC ? [s.scoreC, s.scoreD].map((m) => `<div class="meter res-list"><b>${T(m.t)}</b><ul>${m.r.map((x) => `<li>${T(x)}</li>`).join("")}</ul><p>${T(m.n)}</p></div>`).join("") : ""}</div>` + (s.scoreNote ? `<p class="src">${T(s.scoreNote)}</p>` : "") +
       sub(["評估後的去向", "After the assessment"]) + cards(s.after) + call("info", s.note);
   },
   form(s) {
@@ -2091,7 +2109,7 @@ const BODY = {
   pair(s) {
     return `<p class="lead">${T(s.lead)}</p>` + sub(["兩種配對例子", "Two examples of pairing"]) +
       `<div class="cards4">${s.examples.map((x) => `<div class="card"><span class="ib">${ic("link")}</span><b>${T(x[0])}</b><div class="kw">${T(x[1])}</div></div>`).join("")}</div>` +
-      `<div class="cards4" style="margin-top:12px"><div class="card" data-line="day"><span class="ib">${ic("check")}</span><b>${T(["配對服務的好處", "Advantages"])}</b>${checks(s.pros)}</div><div class="card" data-line="com"><span class="ib">${ic("alert")}</span><b>${T(["申請前需考慮的事項", "Things to consider first"])}</b>${checks(s.cons)}</div></div>` +
+      sub(["配對服務整體的好處及要考慮的事項（以上兩種例子都適用）", "Pros and cons of paired services in general (both examples above)"]) + `<div class="cards4 procon"><div class="card pro"><span class="ib">${ic("check")}</span><b>${T(["好處", "Advantages"])}</b>${checks(s.pros)}</div><div class="card con"><span class="ib">${ic("alert")}</span><b>${T(["申請前要考慮", "Things to consider first"])}</b>${checks(s.cons)}</div></div>` +
       sub(["配對安排流程", "How pairing works"]) + steps(s.steps);
   },
   cardsSt(s) { return `<p class="lead">${T(s.lead)}</p><div style="margin-top:16px">${cards(s.cards, "cards4")}</div>` + askBox(s.ask); },
@@ -2188,9 +2206,10 @@ function viewStation(s) {
   const tags = routeTag(s.route) + (s.abbr ? `<span class="tk">${abbrOf(s)}</span>` : "");
   const i = L.stations.indexOf(s), prev = L.stations[i - 1] || null, next = L.stations[i + 1] || null;
   const nextCh = !next ? CHAPTERS[CHAPTERS.indexOf(c) + 1] : null;
-  const pg = `<div class="pager">${prev ? `<a class="pg prev" href="#${prev.code}"><small>${T(["上一站", "Previous station"])}</small><b>${prev.code} · ${T(prev.short)}</b></a>` : `<a class="pg prev" href="#ch-${c.id}"><small>${T(["返回", "Back to"])}</small><b>${T(["本章目錄", "Chapter contents"])}</b></a>`}${next ? `<a class="pg next" href="#${next.code}"><small>${T(["下一站", "Next station"])}</small><b>${next.code} · ${T(next.short)}</b></a>` : nextCh ? `<a class="pg next" href="#ch-${nextCh.id}" data-line="${nextCh.id}"><small>${T(["下一章", "Next chapter"])}</small><b>${chNum(nextCh)} · ${T(BOARD[nextCh.id][0])}</b></a>` : "<span></span>"}</div>`;
+  const toc = `<a class="pg toc" href="#ch-${c.id}"><small>${T(["返回", "Back to"])}</small><b>${T(["本章目錄", "Chapter contents"])}</b></a>`;
+  const pg = `<div class="pager three">${prev ? `<a class="pg prev" href="#${prev.code}"><small>${T(["上一站", "Previous station"])}</small><b>${prev.code} · ${T(prev.short)}</b></a>` : `<span></span>`}${toc}${next ? `<a class="pg next" href="#${next.code}"><small>${T(["下一站", "Next station"])}</small><b>${next.code} · ${T(next.short)}</b></a>` : nextCh ? `<a class="pg next" href="#ch-${nextCh.id}" data-line="${nextCh.id}"><small>${T(["下一章", "Next chapter"])}</small><b>${chNum(nextCh)} · ${T(BOARD[nextCh.id][0])}</b></a>` : "<span></span>"}</div>`;
   return `<section class="wrap page" data-line="${s.line}">${crumbs([{ t: [`第 ${c.n} 章 · ${BOARD[c.id][0][0]}`, `Chapter ${c.n} · ${BOARD[c.id][0][1]}`], h: "#ch-" + c.id }, { t: [s.code + " · " + s.short[0], s.code + " · " + s.short[1]] }])}
-    ${s.line === "ring" ? "" : stripFor(L, s.code)}
+    ${stripFor(L, s.code)}
     <div class="stations one"><article class="stn" id="stn" aria-labelledby="h-${s.code}"><span class="stn-dot ${s.route === "crs" ? "f" : ""}" aria-hidden="true"></span>
       <header class="sign"><span class="sign-code">${s.code}</span><div class="sign-names"><h1 id="h-${s.code}"><span class="sign-a">${T(s.name)}</span><span class="sign-b">${T2(s.name)}</span></h1>${tags ? `<div class="sign-tags">${tags}</div>` : ""}</div></header>
       ${filmBlock(s)}${BODY[kind](s)}
@@ -2208,7 +2227,7 @@ function renderLoop(L) {
       <text class="z" x="${lx}" y="${ly + dy}" text-anchor="${anchor}" font-weight="800" font-size="19" fill="var(--ink)">${esc(s.short[0])}</text><text class="e" x="${lx}" y="${ly + dy}" text-anchor="${anchor}" font-weight="800" font-size="17" fill="var(--ink)">${esc(s.short[1])}</text></a>`;
   });
   const ringPath = `M ${cx} ${cy - R} A ${R} ${R} 0 1 1 ${cx - 0.01} ${cy - R}`;
-  const svg = `<svg viewBox="-40 0 540 460" role="img" aria-label="六大考慮環綫 Key factors loop">
+  const svg = `<svg viewBox="-40 0 540 460" role="img" aria-label="六大考慮 Key factors">
     <circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="var(--ring)" stroke-width="12"/>
     <circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="var(--panel-solid)" stroke-width="2" stroke-dasharray="2 14" opacity=".8"/>
     ${reduced ? "" : `<g><rect x="-15" y="-7" width="30" height="14" rx="7" fill="var(--ink)"/><rect x="-9" y="-3" width="6" height="6" rx="1.5" fill="var(--led)"/><rect x="3" y="-3" width="6" height="6" rx="1.5" fill="var(--led)"/><animateMotion dur="18s" repeatCount="indefinite" rotate="auto" path="${ringPath}"/></g>`}
@@ -2804,3 +2823,5 @@ boot();
 })();
 
 </script>
+
+</body></html>
