@@ -999,7 +999,7 @@ const LINES = [
       { i: "alert", t: ["未經以上安排而拒絕", "Declining without these"], d: ["如拒絕符合所選地區或中心的編配，又沒有獲批「繼續學業」或轉入「非活躍」輪候冊，申請會被刪除；日後重新申請，申請日期重新計算。", "If you decline a place that matches your stated choices without COS approval or a transfer to the inactive list, the application is removed; a new application starts from a new date."] }
     ],
     cosSteps: [
-      { t: ["通知系統", "Notify the system"], d: ["轉介社工以表格 7 通知中央轉介系統：申請人選擇「繼續學業」，不接受是次編配，並註明在學校讀至哪一天。", "The referring social worker sends Form 7 to CRSRehab: the applicant chooses COS, does not accept this offer, and will study until a stated date."] },
+      { t: ["通知系統", "Notify the system"], d: ["收到編配通知（表格 6）後 3 星期內，轉介社工以表格 7 通知中央轉介系統：申請人選擇「繼續學業」，不接受是次編配，並註明在學校讀至哪一天。", "Within 3 weeks of receiving the placement offer (Form 6), the referring social worker sends Form 7 to CRSRehab: the applicant chooses COS, does not accept this offer, and will study until a stated date."] },
       { t: ["系統確認", "System confirms"], d: ["系統以表格 4 確認批准「繼續學業」，取消是次編配。申請暫時撤出輪候冊，原來的申請日期獲保留。", "CRSRehab confirms COS approval on Form 4 and cancels the offer. The application is set aside from the waiting list, with the original date kept."] },
       { t: ["「繼續學業」完結前重新啟動", "Reactivate before COS ends"], d: ["在表格 4 所列日期之前，轉介社工提交表格 1（只須填第 I、II、VIII 及 IX 部分）重新啟動申請，以原來的申請日期繼續輪候。", "Before the date shown on Form 4, the social worker submits Form 1 (Sections I, II, VIII and IX only) to reactivate the application and continue waiting from the original date."] }
     ],
@@ -1008,10 +1008,11 @@ const LINES = [
       ["在學期間獲編配住宿服務（或日間及住宿配對服務），轉介社工以表格 7 通知系統，申請便轉入「非活躍」輪候冊，原來的申請日期保留。不在學的申請人，如暫時仍想留在家中由家人照顧，亦可用同一方法申請。", "If a residential (or paired day and residential) place is offered while at school, the social worker notifies CRSRehab on Form 7 and the application moves to the Inactive Waiting List with the original date kept. Applicants not at school who prefer to stay at home with family support for now can do the same."],
       ["在「非活躍」輪候冊期間，不會獲編配任何宿位；轉介社工每年檢視一次，確認繼續留在「非活躍」輪候冊，還是返回「活躍」輪候冊。", "No residential place is offered while on the inactive list. The social worker reviews the case every year to confirm whether to stay on the inactive list or return to the active list."],
       ["需要宿位時，轉介社工提交表格 3，連同更新的表格 1（健康狀況有變，須重新評估）或表格 1D（健康狀況沒有改變，評估家庭照顧能力），申請返回「活躍」輪候冊，按原來的申請日期獲編配。", "When a place is needed, the social worker submits Form 3 with an updated Form 1 (reassessment if health has changed) or Form 1D (family coping assessment if not), to return to the active list; placement follows the original date."],
+      ["如屬「日間及住宿配對服務」申請，而希望先獲編配日間訓練服務並同時把配對申請保留於「非活躍」輪候冊，轉介社工可提交表格 3 及所需評估報告作出安排（程序手冊第 3.4 段）。", "If the application is for paired day and residential services and you wish to be allocated day training first while keeping the paired application on the inactive list, the social worker can submit Form 3 with the required assessment reports (Manual, para. 3.4)."],
       ["每位申請人一般只可轉入及轉出「非活躍」輪候冊一次（住院等特殊情況除外），留在「非活躍」輪候冊沒有時間限制。返回「活躍」輪候冊時，應已準備好接受編配。", "Each applicant can normally move to and from the inactive list once only (special cases such as hospitalisation aside), and there is no time limit for staying on it. When returning to the active list, the applicant should be ready to accept a place."],
       ["不適用於現正使用資助住宿服務的人士。", "Not applicable to existing users of subvented residential care units."]
     ],
-    note: ["資料來源：社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）第 2.12–2.17、2.22、2.36–2.37、3.1–3.4 段及常見問題；康復服務中央轉介系統表格 7（2025 年 9 月修訂）；《申請康復服務須知》（2026 年 5 月）。實際做法以轉介社工及社署最新指引為準。", "Sources: SWD CRSRehab Manual of Procedures (revised May 2026), paras. 2.12–2.17, 2.22, 2.36–2.37, 3.1–3.4 and FAQ; CRSRehab-IPD Form 7 (revised 09/2025); Notes of Application (May 2026). Follow the referring social worker and SWD’s latest guidance."],
+    note: ["資料來源：社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）第 2.12–2.17、2.22、2.24、2.36–2.37、3.1–3.4 段及常見問題；康復服務中央轉介系統表格 7（2025 年 9 月修訂）；《申請康復服務須知》（2026 年 5 月）。實際做法以轉介社工及社署最新指引為準。", "Sources: SWD CRSRehab Manual of Procedures (revised May 2026), paras. 2.12–2.17, 2.22, 2.24, 2.36–2.37, 3.1–3.4 and FAQ; CRSRehab-IPD Form 7 (revised 09/2025); Notes of Application (May 2026). Follow the referring social worker and SWD’s latest guidance."],
     more: SWD("cat_crsrehab/centralref/")
   },
   {
@@ -1026,7 +1027,12 @@ const LINES = [
         { tip: ["即使暫時未需要住宿服務，也可及早登記輪候（可選「非活躍」輪候冊），並定期與社工檢視計劃。", "Even if a hostel is not needed now, register early (the Inactive Waiting List is an option) and review the plan with the social worker regularly."] }
       ] },
       { q: ["需要準備甚麼評估報告？", "What assessment reports are needed?"], a: [
-        { ul: [["向社署申請 CRSRehab 時，以年期較近的智力／心理評估報告為佳。", "A recent intellectual / psychological assessment report is preferred when applying to CRSRehab."], ["若學生能力有明顯改變，校方可能建議重做評估，以確保服務配對準確。", "If your child’s ability has changed noticeably, the school may suggest a new assessment so that services are matched accurately."]] }
+        { ul: [
+          ["智力評估報告：智障人士申請 CRSRehab，須提交由臨床心理學家（CP）或教育心理學家（EP）於 6 歲後進行的智力評估報告（醫生發出的智力報告不獲接納）。如只有 6 歲前報告，系統接受先作初次登記以免延誤輪候：輕度或中度智障人士須盡快安排 6 歲後重評，以便獲編配時提交有效報告；嚴重或極重度智障人士於 6 歲前已評估者，毋須強制重評。", "Intellectual assessment report: applicants with intellectual disability need a report by a Clinical Psychologist (CP) or Educational Psychologist (EP) conducted after age 6 (reports issued by a medical officer are not accepted). A report done under age 6 is accepted for first-time registration to avoid delay: applicants with mild or moderate ID should arrange a re-assessment after age 6 so a valid report is ready when a place is offered; those assessed with severe or profound ID under age 6 are not required to be re-assessed."],
+          ["報告有效期：智力評估報告一般沒有劃一有效期，只在有實際需要時（例如能力出現明顯變化，或在訓練中心被評定不適合）才建議重做評估。", "Validity period: there is no fixed validity period for intellectual assessment reports in general; re-assessment is only needed when there is a genuine need (e.g. a noticeable change in ability, or when an existing training placement is found unsuitable)."],
+          ["中度智障申請日間服務的額外報告：申請展能中心（DAC）須同時提交申請前 12 個月內由職業治療師或物理治療師發出的報告，或於 6 歲後由臨床／教育心理學家發出的報告；申請綜合職業康復服務中心（IVRSC）則毋須額外提交治療師報告。（輕度智障人士申請 DAC 或 IVRSC 均須提交 12 個月內治療師報告或 6 歲後心理學家報告；嚴重或極重度智障人士申請 DAC 毋須額外提交。）", "Additional reports for day services (moderate ID): applying for a DAC requires an Occupational Therapist / Physiotherapist report done within 12 months before submission, OR a CP/EP assessment done after age 6; applying for an IVRSC does not require an additional therapist report. (For mild ID, either report is required for both DAC and IVRSC; for severe/profound ID applying for DAC, no additional report is required.)"]
+        ] },
+        { tip: ["資料來源：社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）第 2.3、2.4 段及附錄 3。個別申請所需文件，可向學校社工確認。", "Source: SWD CRSRehab Manual of Procedures (revised May 2026), paras. 2.3, 2.4 and Appendix 3. Confirm exact document needs with the school social worker."] }
       ] },
       { q: ["甚麼是「非活躍」輪候冊？", "What is the “Inactive Waiting List”?"], a: [
         ["由 2023 年 3 月 28 日起，輪候成人住宿服務（如中度智障人士宿舍、嚴重智障人士宿舍、輔助宿舍）的申請人，如家人暫時仍能照顧，可經轉介社工申請轉入「非活躍」輪候冊。", "Since 28 March 2023, applicants waiting for adult residential services (such as HMMH, HSMH and supported hostels) may ask the referring social worker to move to the Inactive Waiting List if the family can still provide care."],
@@ -1038,12 +1044,13 @@ const LINES = [
         { ul: [["定期與轉介社工保持聯絡；家庭情況或照顧安排有重大變化，須盡快通知社工更新 CRSRehab 資料。", "Keep in regular contact with the referring social worker, and report major changes in family or care arrangements so CRSRehab records are updated."], ["可透過社署網站查閱輪候冊的最新編配日期，掌握輪候進度。", "Check the latest allocation dates on the SWD website to see how the wait is progressing."], ["同時善用地區支援中心、日間暫顧及家居支援等社區服務，維持輪候期間的日常支援。", "Use community services such as District Support Centres, day respite and home support while you wait."]] }
       ] },
       { q: ["服務轉介可以轉換嗎？", "Can services be transferred or changed?"], a: [
-        { ul: [["CRSRehab 允許在不同服務之間轉換（如由展能中心轉至綜合職業康復服務中心），但必須有相關專業評估及社署同意。", "CRSRehab allows transfers between services (e.g. from a DAC to an IVRSC), with a professional assessment and SWD approval."], ["若學生能力有所改變，社工可提出「更改服務需求」或「轉介其他服務」申請，並盡量保留原有申請日期。", "If your child’s ability changes, the social worker can request a “change of service needs” or “referral to another service”, trying to keep the original application date."]] }
+        { ul: [["CRSRehab 允許在不同服務之間轉換（如由展能中心轉至綜合職業康復服務中心），但必須有相關專業評估及社署同意。", "CRSRehab allows transfers between services (e.g. from a DAC to an IVRSC), with a professional assessment and SWD approval."], ["若學生能力有所改變，社工可提出「更改服務需求」或「轉介其他服務」申請，並盡量保留原有申請日期。", "If your child’s ability changes, the social worker can request a “change of service needs” or “referral to another service”, trying to keep the original application date."]] },
+        { tip: ["由綜合職業康復服務中心（IVRSC）學員或輪候人士嘗試輔助就業培訓（SET），設有「3 個月後備機制」（Fallback System），如不適合可申請重返原中心或保留原申請日期（見 D5）。", "For IVRSC users or waitlistees trying Supported Employment Training (SET), SWD has a 3-month “Fallback System” allowing readmission or keeping the original IVRSC waiting date if unsuitable (see D5)."] }
       ] },
       { q: ["獲編配服務單位後感到不滿意，可以拒絕或轉換嗎？", "Can we decline or change an allocated service?"], a: [
-        ["可以，但應先與轉介社工商討，了解拒絕或轉換對輪候的影響，才作決定。拒絕編配的次數或有限制，詳情請向轉介社工查詢。", "Yes, but talk to the referring social worker first about how this may affect your wait. There may be a limit on how many offers can be declined."],
+        ["可以，但應先與轉介社工商討，了解拒絕編配對輪候的影響才作決定。根據社署程序手冊（2026 年 5 月修訂版第 2.22 及 2.36 段），如拒絕符合所選服務及地區意願的編配，而又不屬獲准例外情況（例如獲批「繼續學業／延長修業年期」、轉入「非活躍」輪候冊、短暫住院、專業評估建議轉往其他服務、輪候配對服務時拒絕單獨日間名額，或輪候資助宿位時拒絕私營院舍買位計劃名額），申請會從輪候冊刪除；日後重新申請，申請日期須重新計算。", "Yes, but discuss the impact with the referring social worker first. Under the SWD CRSRehab Manual (revised May 2026, paras. 2.22 and 2.36), declining an offer that matches your stated service and location preferences—without an approved exception (such as COS/EoS approval, transfer to the Inactive Waiting List, temporary hospitalisation, professional assessment for another service, declining a single day offer while awaiting paired services, or declining a Bought Place Scheme offer while awaiting a subvented hostel)—removes the application from the waiting list, and a fresh application starts from a new date."],
         ["如子女已開始使用服務，宜先給予適應期，並與服務單位職員溝通；如確實不合適，可由社工提出調遷或轉介其他服務。", "If your child has already started, allow time to adjust and talk with the staff. If it really does not suit, the social worker can apply for a transfer or another service."],
-        { warn: ["合適的服務名額得來不易，拒絕後下一次編配未必更快或更合心意。接受編配前，宜先參觀單位，了解交通、環境及訓練內容。", "Suitable places are hard to come by; the next offer may not come sooner or suit you better. Visit the unit before accepting and check transport, environment and training."] }
+        { warn: ["合適的服務名額得來不易，接受編配前宜先參觀單位，了解交通、環境及訓練內容；如有任何顧慮，須於收到編配通知後 3 星期內與轉介社工商討處理。", "Suitable places are hard to come by. Visit the unit before accepting to check transport, environment and training, and discuss any concerns with the referring social worker within the 3-week reply window."] }
       ] },
       { q: ["在甚麼情況下可申請「優先編配」？", "When can “priority placement” be requested?"], a: [
         ["一般申請按申請日期先後輪候。如申請人出現緊急而嚴重的照顧需要，轉介社工可向社署提出「優先編配」申請，由社署按個別情況審批。日間服務及住宿服務均設有優先編配。", "Applications are normally served in date order. If there is an urgent and serious care need, the referring social worker can apply to SWD for priority placement, which SWD considers case by case. It exists for both day and residential services."],
@@ -1237,7 +1244,7 @@ const LINES = [
       { k: ["服務分流", "Service"], n: ["物業管理助理實務", "Property management assistant practice"], w: ["屯門", "Tuen Mun"] },
       { k: ["服務分流", "Service"], n: ["飲食業實務", "Catering Service"], w: ["觀塘、屯門、薄扶林", "Kwun Tong, Tuen Mun, Pokfulam"] },
       { k: ["服務分流", "Service"], n: ["康體及款待實務", "Recreation & hospitality practice"], w: ["屯門、薄扶林", "Tuen Mun, Pokfulam"] },
-      { k: ["一年全日制（資歷架構級別一）", "1-year full-time (QF Level 1)"], n: ["快餐店營運實務證書", "Quick Service Restaurant Operations"], w: ["", ""] },
+      { k: ["一年全日制（資歷架構級別一）", "1-year full-time (QF Level 1)"], n: ["快餐店營運實務證書", "Fast Food Operations"], w: ["", ""] },
       { k: ["一年全日制（資歷架構級別一）", "1-year full-time (QF Level 1)"], n: ["零售業營運實務證書", "Retail Business Operations"], w: ["", ""] },
       { k: ["畢業生：半年全日制", "Graduates: half-year full-time"], n: ["基礎茶餐廳廳面實務（技能再培訓）", "Basic Cafe Service (retraining)"], w: ["", ""] },
       { k: ["畢業生：半年全日制", "Graduates: half-year full-time"], n: ["西式甜品及烘焙（技能提升）", "Western Pastry & Bakery (upgrading)"], w: ["", ""] },
@@ -1274,7 +1281,15 @@ const LINES = [
     qa: [
       { q: ["可以同時參加兩間機構的計劃嗎？", "Can my child join two organisations’ programmes at once?"], a: [["一般不可以同時參加兩間機構的同類就業計劃。如想轉機構，宜先辦妥退出手續，再向新機構申請。", "Generally no. To change organisation, first complete the withdrawal, then apply to the new one."]] },
       { q: ["服務有期限嗎？", "Does the service have a time limit?"], a: [["就業後提供不少於 12 個月跟進；退出服務後，如再有就業需要，可以重新申請。", "At least 12 months of follow-up after employment; after leaving, your child can apply again if they need work support."]] },
-      { q: ["上班後不懂報稅或強積金，有人幫忙嗎？", "Is there help with tax returns or MPF after starting work?"], a: [["服務可以協助處理與工作相關的事宜，例如指引填寫表格；強積金的投資選擇則由家人或當事人決定。", "The service can help with work-related matters such as filling in forms; MPF investment choices are left to the person and family."]] }
+      { q: ["上班後不懂報稅或強積金，有人幫忙嗎？", "Is there help with tax returns or MPF after starting work?"], a: [["服務可以協助處理與工作相關的事宜，例如指引填寫表格；強積金的投資選擇則由家人或當事人決定。", "The service can help with work-related matters such as filling in forms; MPF investment choices are left to the person and family."]] },
+      { q: ["嘗試輔助就業培訓後，如發覺不適合，可以返回綜合職業康復服務中心（IVRSC）嗎？", "If my child tries SET and it does not suit them, can they return to an IVRSC?"], a: [
+        ["可以。社署設有「後備機制」（Fallback System），鼓勵合適的綜合職業康復服務中心（IVRSC）學員及輪候人士放心嘗試輔助就業培訓（SET）：", "Yes. SWD has a “Fallback System” to encourage suitable IVRSC users and waitlistees to try Supported Employment Training (SET):"],
+        { ul: [
+          ["原 IVRSC 學員：在退出 IVRSC 後 3 個月內，如被評定未能受惠於輔助就業培訓並需要重返 IVRSC，原中心如有空缺可即時重新入讀，否則可獲優先安排下一個空缺。", "Former IVRSC users: if within 3 months of leaving the IVRSC they are found unable to benefit from SET and assessed to need IVRSC again, they can be readmitted to their original IVRSC immediately if a vacancy exists, or at the first opportunity available."],
+          ["原 IVRSC 輪候人士：如被輔助就業培訓單位評定不適合，並在少於 3 個月內退出服務，經轉介社工及相關單位提供充分理據，可向系統申請保留原來的 IVRSC 申請日期，返回輪候冊。", "IVRSC waitlistees: if assessed by the SET operator as unsuitable and discharged in less than 3 months, the referring social worker and unit may provide justifications to request retaining the original IVRSC application date on the waiting list."]
+        ] },
+        { tip: ["如原已申請 IVRSC 及住宿（中度智障人士宿舍或輔助宿舍）配對服務，亦可先參與輔助就業培訓，待宿位編配時入住相關宿舍。資料來源：社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）第 2.7 段及第五章第 41 頁。", "Applicants who applied for a paired IVRSC and residential placement (HMMH or SHOS) may take up SET and move into the hostel when a residential place becomes available. Source: SWD CRSRehab Manual of Procedures (revised May 2026), para. 2.7 and Chapter V, p. 41."] }
+      ] }
     ],
     more: SWD("cat_vocatdaytrain/set/")
   },
@@ -1803,7 +1818,7 @@ const BOARD = {
     nav: ["家居綫", "Home"],
     kicker: ["第 8 章 · 家居綫", "Chapter 8 · Home Line"],
     title: ["家居訓練：由照顧者到人生教練", "Home training: from carer to life coach"],
-    intro: ["家中的日常生活，就是最好的訓練場。以下清單把在校學到的能力延伸到家中：每次揀一兩項，讓孩子自己做，家長在旁提示。內容只作參考，可與老師及治療師商量，按孩子的能力調整。", "Everyday life at home is the best training ground. These lists carry school skills into the home: pick one or two at a time, let your child do it, and prompt from the side. They are only a guide; talk with teachers and therapists and adjust them to your child."],
+    intro: ["家中的日常生活，就是最好的訓練場。以下清單把在校學到的能力延伸到家中：每次挑選一兩項，讓孩子自己做，家長在旁提示。內容只作參考，可與老師及治療師商量，按孩子的能力調整。", "Everyday life at home is the best training ground. These lists carry school skills into the home: pick one or two at a time, let your child do it, and prompt from the side. They are only a guide; talk with teachers and therapists and adjust them to your child."],
     stations: [
       skills("H1", "eye", ["專注與跟從指示", "Focus and following instructions"], ["專注與指示", "Focus"],
         ["成人服務的訓練及工作，需要孩子能專注一段時間，並跟從多個步驟的指示。", "Training and work in adult services need your child to focus for a while and follow instructions with several steps."],
@@ -1869,7 +1884,7 @@ const BOARD = {
   );
   TERMINUS.foot = [
     ["本平台內容整理自本校《我的多元出路》資訊冊，以及社會福利署、勞工處、勞工及福利局、職業訓練局、監護委員會和各服務機構的公開資料，只供參考；實際服務內容、收費及輪候情況，以各機構最新公布為準。", "Compiled from our school’s “My Diversified Pathways” booklet and public information from SWD, the Labour Department, the Labour and Welfare Bureau, VTC, the Guardianship Board and service organisations, for reference only. Services, fees and waiting times follow each organisation’s latest announcements."],
-    ["服務介紹影片由本校以電腦合成語音製作：中文頁為粵語旁白，英文頁為英語旁白。內容更新：2026 年 11 月 27 日。", "The service videos were made by our school with computer-generated voices: Cantonese narration on Chinese pages, English narration on English pages. Content updated 27 November 2026."]
+    ["服務介紹影片由本校以電腦合成語音製作：中文頁為粵語旁白，英文頁為英語旁白。內容更新：2026 年 12 月 3 日。", "The service videos were made by our school with computer-generated voices: Cantonese narration on Chinese pages, English narration on English pages. Content updated 3 December 2026."]
   ];
 
   /* ---------- 章節一覽（首頁卡片） ---------- */
@@ -2168,7 +2183,7 @@ function viewHome() {
     <div class="h2-text">
       <span class="eyebrow"><span class="bars" aria-hidden="true"><i style="background:var(--prep)"></i><i style="background:var(--day)"></i><i style="background:var(--res)"></i><i style="background:var(--com)"></i></span>${T(["賽馬會匡智學校 · 生涯規劃組", "JC Hong Chi School · Career Planning"])}</span>
       <h1>${T(["一步一步，看清孩子畢業後的多元出路", "Step by step: your child’s pathways after school"])}</h1>
-      <p class="lede">${T(["孩子 15 歲起，家長、學生和學校社工會一起準備成人服務的申請。這裏把離校後的訓練、住宿、社區支援、18 歲後的安排和家居訓練分成九章，揀一章開始，逐站閱讀。", "From age 15, parents, students and the school social worker prepare applications for adult services together. Training, residential care, community support, arrangements after 18 and home training are set out in nine chapters: pick one and read it station by station."])}</p>
+      <p class="lede">${T(["孩子 15 歲起，家長、學生和學校社工會一起準備成人服務的申請。這裏把離校後的訓練、住宿、社區支援、18 歲後的安排和家居訓練分成九章，選擇一章開始，逐站閱讀。", "From age 15, parents, students and the school social worker prepare applications for adult services together. Training, residential care, community support, arrangements after 18 and home training are set out in nine chapters: pick one and read it station by station."])}</p>
       <div class="cta"><a class="btn btn-ink" href="#ch-prep">${T(["由第 1 章開始", "Start at Chapter 1"])}${ic("chevR")}</a><button class="btn" type="button" data-film-open><span class="pl">${ic("play")}</span>${T(["開場短片", "Opening film"])}<small>0:47</small></button><a class="btn" href="#map">${ic("map")}${T(["路綫圖", "Route map"])}</a></div>
     </div>
     <div class="h2-art"><div class="art" role="img" aria-label="${esc(TERMINUS.artCap[0])}"></div><p class="art-cap">${T(TERMINUS.artCap)}</p></div>
@@ -2178,7 +2193,7 @@ function viewHome() {
     <div class="chgrid">${CHAPTERS.map(chCard).join("")}</div>
   </section>
   <section class="wrap" aria-labelledby="rtTitle">
-    <div class="sec-h"><h2 id="rtTitle">${T(["不知從何開始？", "Not sure where to start?"])}</h2><p>${T(["按你現在最想知道的事，揀一條建議路綫。", "Pick a suggested route based on what you most want to know now."])}</p></div>
+    <div class="sec-h"><h2 id="rtTitle">${T(["不知從何開始？", "Not sure where to start?"])}</h2><p>${T(["按你現在最想知道的事，選擇一條建議路綫。", "Pick a suggested route based on what you most want to know now."])}</p></div>
     <div class="routes">${ROUTES.map((r) => `<a class="route" data-line="${r.line}" href="#${r.go}"><span class="rn">${ic(r.i)}</span><span><b>${T(r.t)}</b><p>${T(r.d)}</p><span class="path">${r.path.map((c, i) => (i ? "→ " : "") + `<i></i>${c}`).join(" ")}</span></span></a>`).join("")}</div>
     <p class="note-sw">${ic("chat")}<span>${T(["建議與學校社工一起使用。每個服務站都附有本校製作的介紹影片：中文頁為粵語旁白，英文頁為英語旁白。", "Best used with the school social worker. Each service station has a short video made by our school: Cantonese narration on Chinese pages, English narration on English pages."])}</span></p>
   </section>`;
