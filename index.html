@@ -1199,20 +1199,64 @@ const LINES = [
       { i: "home", t: ["生活技能及住宿支援", "Living skills & residence"], d: ["多方面的生活技能訓練及活動；並提供住宿服務訓練獨立生活（只限匡智松嶺綜合職業訓練中心）。", "Living-skills training and activities, with residential training for independent living (Hong Chi Pinehill IVTC only)."] }
     ],
     centres: [
-      { t: ["匡智松嶺綜合職業訓練中心", "Hong Chi Pinehill IVTC"], s: ["大埔區", "Tai Po"], c: [["糕餅製作", "Bakery & confectionery"], ["包裝服務", "Packaging"], ["廚藝實務", "Culinary practice"], ["零售及禮品包裝", "Retail & gift packaging"], ["辦公室實務", "Office practice"], ["酒店管家", "Hotel butler service"], ["園藝服務", "Gardening"], ["餐飲樓面實務", "F&B floor service"], ["美髮服務", "Hairdressing"], ["綜合清潔服務", "General cleaning"], ["陶藝創作", "Craft & ceramics"]] },
-      { t: ["明愛樂務綜合職業訓練中心", "Caritas Lok Mo IVTC"], s: ["九龍城區", "Kowloon City"], c: [["通識", "General studies"], ["商業", "Commerce"], ["物流業", "Logistics"], ["藝術", "Arts"], ["資訊科技", "Information technology"], ["服務業", "Service industry"], ["飲食業", "F&B industry"]] }
+      {
+        t: ["匡智松嶺綜合職業訓練中心", "Hong Chi Pinehill IVTC"],
+        s: ["大埔區 · 1976 年成立 · 附設宿舍（170 個宿位，住宿年期有時限）", "Tai Po · Est. 1976 · With hostel (170 places, time-limited stay)"],
+        groups: [
+          { g: ["體藝及媒體創作", "Sports, Art & Creativity"], c: [["陶藝設計", "Ceramic Design"], ["辦公室與多媒體創作實務（含 AI 及 Apps 應用）", "Office & Multi-media Practice (incl. AI & Apps)"]] },
+          { g: ["市場及營銷", "Marketing & Sales"], c: [["店務助理及零售", "Shop Assistant & Sales"], ["工藝品與設計（含 3D 打印及鐳射切割）", "Products Design (incl. 3D printing & laser cutting)"], ["禮品包裝", "Gifts Design & Packaging"]] },
+          { g: ["酒店管理及餐飲款待服務", "Hospitality"], c: [["酒店房務", "Hotel Housekeeping"], ["糕餅烘焙", "Bakery"], ["餐飲服務", "F&B Catering Service"], ["廚藝實務", "Cookery Practice"]] },
+          { g: ["應用社會科學", "Social Science"], c: [["院舍助理", "Hostel Assistant"], ["學校助理", "School Assistant"], ["園藝及環境管理", "Horticulture & Environmental Management"]] }
+        ],
+        notes: [
+          ["三層訓練框架：除以上 12 項專科職業訓練及體適能訓練外，所有學員均修讀 7 項通用能力必修課（職場儀容、溝通、私隱保護、面試及應變解難等），並可選修 13 項新興技能選修科（如 AI 與資訊科技應用、電腦繪圖及 3D 打印、咖啡沖調、攝影及剪片、物流倉務、數碼營銷、手製特飲沖調及表演藝術等）。", "Three-tier training: alongside the 12 vocational courses and physical fitness, trainees take 7 compulsory generic-skills classes (grooming, workplace communication, privacy, interviews, problem-solving) and choose from 13 electives (e.g. AI & IT, CAD & 3D printing, coffee making, photo & video editing, logistics, digital marketing, specialty drinks, performing arts)."],
+          ["就業支援與住宿：由社工、職業治療師、教學主任及職涯規劃主任組成的跨專業團隊跟進，提供不少於 6 個月的就業支援及工作探訪；附設廣福宿舍（100 位）及松嶺宿舍（70 位），住宿年期有時限。", "Employment support & hostel: multidisciplinary team (social workers, OTs, instructors, career planning officers) providing at least 6 months of post-employment support and workplace visits; Kwong Fuk (100 places) and Pinehill (70 places) hostels offer time-limited residential training."]
+        ],
+        contact: ["地址：新界大埔南坑頌雅路松嶺村｜電話：2664 3620｜電郵：ivtc@hongchi.org.hk", "Address: Pinehill Village, Chung Nga Road, Nam Hang, Tai Po, N.T. | Tel: 2664 3620 | Email: ivtc@hongchi.org.hk"]
+      },
+      {
+        t: ["明愛樂務綜合職業訓練中心", "Caritas Lok Mo IVTC"],
+        s: ["九龍城區 · 9 項必修單元＋7 大範疇 38 項選修單元", "Kowloon City · 9 compulsory + 38 elective modules across 7 areas"],
+        groups: [
+          { g: ["每年必修單元（9 項）", "Annual compulsory modules (9)"], c: [["個人成長", "Personal growth"], ["實用普通話", "Practical Putonghua"], ["實用英語", "Practical English"], ["實用數學", "Practical maths"], ["體適能", "Physical fitness"], ["實用清潔", "Practical cleaning"], ["資訊科技", "IT"], ["形象與儀容", "Image & grooming"], ["顧客服務技巧", "Customer service"]] },
+          { g: ["選修單元 7 大範疇（共 38 項，半年或一年制）", "Elective modules across 7 areas (38 half-/one-year modules)"], c: [["飲食業（9 項：廚務、西式廚務、烘焙、甜品、咖啡店及水吧等）", "F&B (9: kitchen, Western kitchen, bakery, desserts, café & drinks)"], ["服務業（11 項：酒店房務、學校／圖書館／醫護支援、基礎保安、樂園款待等）", "Services (11: housekeeping, school/library/healthcare assistant, security, theme park hospitality)"], ["商業（3 項：辦公室實務、數據處理、實用英文寫作）", "Commerce (3: office practice, data processing, English writing)"], ["物流業（3 項：速遞、物流倉務、包裝）", "Logistics (3: courier, warehousing, packing)"], ["資訊科技（4 項：電腦組裝、技術員實務、手機程式開發、電腦繪圖）", "IT (4: PC assembly, technician, mobile apps, computer graphics)"], ["藝術（5 項：數碼錄像、創意藝術、繪畫、禮品包裝、產品展示）", "Arts (5: digital video, creative arts, painting, gift wrapping, product display)"], ["通識（3 項：社會文化、綠色教育、基礎中文傳意）", "General Studies (3: society & culture, green education, Chinese)"]] }
+        ],
+        notes: [
+          ["銜接與認證：部分課程（如烘焙、廚務、酒店房務）表現良好可銜接資歷架構課程；「基礎保安服務」表現良好可獲推薦自費修讀兩天 QAS 課程以申請保安人員許可證。", "Articulation: top performers in selected modules (e.g. bakery, kitchen, housekeeping) may progress to QF courses; Basic Security trainees may be recommended for a self-funded 2-day QAS course for a Security Personnel Permit."],
+          ["就業導航服務（社署資助，免費）：名額 30 個、為期 2 年全日制，設 4 項企業掛鈎訓練（樂園款待及支援助理、餐飲服務、物流實務、洗衣實務）及生活科技等，並提供不少於 6 個月就業跟進（可轉介或自行申請）。", "Employment Navigation Service (SWD-subvented, free): 30 places, 2-year full-time programme with 4 enterprise-linked trades (theme park hospitality, catering, logistics, laundry) plus at least 6 months of job follow-up (referral or direct application)."],
+          { t: ["該中心亦為全港 29 個社署資助輔助就業培訓單位之一（「明愛殘疾人士輔助就業培訓」，名額 10 個、提供不少於 12 個月就業跟進），詳情見 D5 站。", "The centre also operates a 10-place SWD-subvented Supported Employment Training unit with at least 12 months of follow-up — see station D5."], go: "D5" }
+        ],
+        contact: ["地址：九龍亞皆老街 147L 地下（眼科醫院後面；太子站 B2 出口 17M 專線小巴）｜電話：2711 0699｜電郵：rslmivtc@caritassws.org.hk｜網址：rslmivtc.caritas.org.hk", "Address: G/F, 147L Argyle Street, Kowloon (behind Hong Kong Eye Hospital; minibus 17M from Prince Edward Exit B2) | Tel: 2711 0699 | Email: rslmivtc@caritassws.org.hk | Web: rslmivtc.caritas.org.hk"]
+      }
     ],
-    info: ["全港 2 間，日間名額共 453 個；匡智松嶺設住宿訓練，共 170 個住宿名額。課程涵蓋製造業（如汽車維修、室內裝修、工業工藝）及服務業（如酒店及家居服務、辦公室庶務、飲食及零售、美容）。", "There are 2 IVTCs with 453 day places; Hong Chi Pinehill also offers residential training with 170 places. Courses cover manufacturing (e.g. car repair, interior fitting, industrial crafts) and services (e.g. hotel and housekeeping, office work, catering and retail, beauty)."],
-    cnote: ["兩所中心的課程內容或因不同原因會不時調整，可向提供課程的單位查詢。", "Courses at both centres may change from time to time; check with the centre."],
-    apply: ["直接聯絡服務單位申請，或由學校轉介申請", "Apply directly to the unit, or through a school referral"],
-    fee: ["全免", "Free"],
+    tables: [
+      {
+        t: ["匡智松嶺綜合職業訓練中心：午膳及校車參考收費", "Hong Chi Pinehill IVTC: lunch & school bus fees (reference)"],
+        head: [["項目", "Item"], ["參考收費", "Reference fee"], ["備註", "Notes"]],
+        rows: [
+          [["日間訓練學費", "Day training tuition"], ["全免", "Free"], ["由社會福利署資助", "Subvented by SWD"]],
+          [["日間訓練午膳", "Day training lunch"], ["每餐 $22", "$22 per meal"], ["收費每年檢討", "Reviewed annually"]],
+          [["校車：太和綫／廣福宿舍綫", "School bus: Tai Wo / Kwong Fuk Hostel route"], ["每月 $100", "$100 / month"], ["5 日宿生按所選車綫半費；7 日宿生每月 $100", "5-day residents pay half the route fare; 7-day residents pay $100 / month"]],
+          [["校車：九龍塘綫", "School bus: Kowloon Tong route"], ["每月 $650", "$650 / month"], ["同上", "Same as above"]],
+          [["校車：油塘綫", "School bus: Yau Tong route"], ["每月 $800", "$800 / month"], ["同上", "Same as above"]],
+          [["校車：屯門綫", "School bus: Tuen Mun route"], ["每月 $1,100", "$1,100 / month"], ["同上", "Same as above"]]
+        ],
+        note: ["資料來源：匡智松嶺綜合職業訓練中心《服務簡介》（2026 年 11 月版）；收費每年檢討，請以中心最新公布為準。", "Source: Hong Chi Pinehill IVTC Service Briefing (November 2026); fees are reviewed annually — check with the centre for the latest rates."]
+      }
+    ],
+    info: ["全港 2 間，日間名額共 453 個；匡智松嶺另設附設宿舍（廣福宿舍 100 位＋松嶺宿舍 70 位，共 170 個宿位，住宿年期有時限）。課程已按現今職場需要更新，涵蓋餐飲款待、零售營銷、辦公室與多媒體／AI、院舍及學校支援、園藝、物流及資訊科技等範疇。", "There are 2 IVTCs with 453 day places; Hong Chi Pinehill also offers 170 time-limited residential places (100 at Kwong Fuk Hostel and 70 at Pinehill Hostel). Courses are updated for today’s workplace, covering hospitality, retail and marketing, office and multimedia/AI, hostel and school support, horticulture, logistics and IT."],
+    cnote: ["資料整理自匡智松嶺《服務簡介》（2026 年 11 月版）及明愛樂務《職業訓練課程簡介》（2024 年 5 月）、《就業導航服務》（2025 年 1 月）及《輔助就業培訓》（2026 年 9 月）單張；課程及收費會不時調整，請向中心查詢最新安排。", "Compiled from Hong Chi Pinehill IVTC Service Briefing (Nov 2026) and Caritas Lok Mo IVTC course booklet (May 2024), Employment Navigation leaflet (Jan 2025) and SET leaflet (Sep 2026). Courses and fees may change; check with each centre."],
+    apply: ["全年接受申請，可直接聯絡服務單位申請，或由學校／社工轉介（匡智松嶺按申請時間分輪安排面試，一般於每年 1 至 4 月分批進行；詳情向中心查詢）", "Open year-round: apply directly to the centre or via school / social worker referral (Hong Chi Pinehill schedules interviews in rounds by application order, typically from January to April each year; check with the centre)"],
+    fee: ["訓練費用全免（社署資助）；匡智松嶺日間訓練另設午膳費（每餐 $22）及四條校車綫月費（$100 至 $1,100，詳見上表，每年檢討）", "Training is free (SWD-subvented); Hong Chi Pinehill charges for day-training lunch ($22/meal) and optional school bus routes ($100–$1,100/month, see table above; reviewed annually)"],
     qa: [
-      { q: ["入讀有甚麼要求？", "What are the entry requirements?"], a: [["一般接受 15 歲或以上、具一定自理能力及工作動機的輕度或中度智障人士申請。中心會審核職業評估報告及申請文件，並安排面見及基本工作能力評估。", "Generally persons aged 15+ with mild or moderate intellectual disability who have some self-care ability and motivation to work. The centre reviews the vocational assessment report and documents, then arranges an interview and basic work-ability assessment."]] },
+      { q: ["入讀有甚麼要求？", "What are the entry requirements?"], a: [["一般接受 15 歲或以上、具一定自理能力、工作意願及情緒穩定的殘疾／輕度或中度智障人士申請。中心會審核申請文件及評估報告，並安排面見及基本工作能力評估。", "Generally persons aged 15+ with disabilities / mild or moderate intellectual disability who have basic self-care ability, motivation to work and emotional stability. The centre reviews documents and arranges an interview and basic work-ability assessment."]] },
+      { q: ["甚麼時候可以申請及面試？", "When can we apply and attend interviews?"], a: [["中心全年接受申請（可由社工轉介或自行申請）。以匡智松嶺為例，會按遞交申請時間分輪安排面試，一般於每年 1 至 4 月分批進行，並於翌月通知結果；確實日程每年或有調整，請及早向中心查詢。", "Applications are accepted year-round (via social worker referral or directly). At Hong Chi Pinehill, interviews are scheduled in rounds by application order, typically from January to April with results announced the following month; check with the centre for each year’s schedule."]] },
       { q: ["面試一個課程不成功，可以再申請其他課程嗎？", "If one course does not accept us, can we try another?"], a: [["可以按興趣申請應考不同課程，詳情請向中心查詢。", "Yes, you can apply for different courses according to interest. Check with the centre."]] },
       { q: ["讀書期間可以轉科嗎？", "Can my child switch course?"], a: [["如希望轉讀其他課程，可經個案社工向中心提出，有相應學額時安排轉班試讀。", "Ask through the case social worker; a trial in the new course is arranged when a place is available."]] },
-      { q: ["課程要讀多久？", "How long is the course?"], a: [["以匡智松嶺為例，「職業訓練基礎課程」一般為期兩年，可按學員進度申請延期。各中心安排不同，請向中心查詢。", "At Hong Chi Pinehill, for example, the foundation course usually lasts two years and can be extended depending on progress. Arrangements differ between centres."]] },
-      { q: ["讀完會幫忙找工作嗎？", "Will the centre help find a job?"], a: [["中心會與僱主商討實習及職位，為合適學員推薦；未能成功就業的學員，中心社工會協助規劃路向，例如申請其他日間訓練或住宿服務。", "Centres work with employers on placements and jobs and recommend suitable trainees. For those not yet employed, the centre social worker helps plan next steps, such as other day training or residential services."]] }
+      { q: ["課程要讀多久？宿舍可以一直住嗎？", "How long is the course? Is the hostel permanent?"], a: [["以匡智松嶺為例，「職業訓練基礎課程」一般為期兩年，可按學員進度申請延期；明愛樂務選修單元為半年或一年制，「就業導航服務」則為期兩年。匡智松嶺附設的宿舍屬訓練性質，住宿年期有時限，不可長期居住。", "At Hong Chi Pinehill, the foundation vocational course usually lasts two years (extendable by progress); Caritas Lok Mo runs half- or one-year elective modules and a 2-year Employment Navigation Service. Hong Chi Pinehill’s attached hostels provide time-limited independent-living training, not permanent residence."]] },
+      { q: ["讀完會幫忙找工作嗎？就業後會跟進多久？", "Will the centre help find a job, and how long is follow-up?"], a: [["會。兩所中心均設有職場實習、僱主聯繫及工作配對，並於學員入職後提供不少於 6 個月的就業跟進及工作探訪（匡智松嶺由社工、職業治療師、教學主任及職涯規劃主任共同支援）。未能即時公開就業的學員，中心社工會協助規劃路向，例如銜接其他日間訓練、輔助就業培訓或住宿服務。", "Yes. Both centres arrange placements, employer links and job matching, and provide at least 6 months of post-employment follow-up and workplace visits (Hong Chi Pinehill has a multidisciplinary team of social workers, OTs, instructors and career planning officers). For trainees not yet in open employment, social workers help plan next steps such as other day training, SET or residential services."]] }
     ],
+    qaSrc: ["資料整理自匡智松嶺綜合職業訓練中心《服務簡介》（2026 年 11 月）、明愛樂務綜合職業訓練中心最新課程及服務單張（2024–2026 年）及本校資訊冊；各中心安排或有調整，請以中心最新資料為準。", "Compiled from Hong Chi Pinehill IVTC Service Briefing (Nov 2026), Caritas Lok Mo IVTC latest brochures (2024–2026) and our school booklet; arrangements may change, so check with each centre."],
     more: SWD("cat_vocatdaytrain/intivtc/")
   },
   {
@@ -1328,16 +1372,145 @@ const LINES = [
     more: ["https://www2.jobs.gov.hk/0/tc/information/ourservices/spd/", "https://www2.jobs.gov.hk/0/en/information/ourservices/spd/"]
   },
   {
-    code: "D7", kind: "compare",
+    code: "D7", abbr: "JCYASEN", route: "dir",
+    name: ["賽馬會特教青年學苑", "Jockey Club Youth Academy for Special Educational Needs"], short: ["特教青年學苑", "JCYASEN"], map: [["特教青年學苑", "JCYASEN"], ["大學持續進修", "EdUHK study"]],
+    lead: ["由香港教育大學特殊需要與融合教育研究所主辦、香港賽馬會慈善信託基金捐助，為完成本地中六的有特殊教育需要離校生提供在大學校園持續進修的機會，並結合「培訓—實習—就業」職業導向支援。", "Organised by The Education University of Hong Kong’s Institute of Special Needs and Inclusive Education (ISNIE) and funded by The Hong Kong Jockey Club Charities Trust, JCYASEN offers post-secondary continuing education on a university campus for SEN S6 school leavers, with a “training–internship–employment” pathway."],
+    info: ["2024 年起納入「賽馬會共融・知行計劃」第二期，由香港教育大學大埔校園及將軍澳教學中心提供日間課程。課程暫未與香港資歷架構或中學文憑試學歷掛鈎，亦不等同升讀教大本科資格，着重全人發展、自主管理及職場銜接。", "Part of Phase 2 under the Jockey Club Collaborative Project for Inclusive Employment since 2024, running day classes at EdUHK’s Tai Po Campus and Tseung Kwan O Study Centre. Courses are not yet linked to the Qualifications Framework or HKDSE and do not grant entry to EdUHK degree programmes; the focus is whole-person growth, self-management and workplace transition."],
+    glance: [
+      [["類型", "Type"], ["大學校園持續進修（1 至 3 年）", "Campus continuing study (1–3 years)"]],
+      [["適合", "Suits"], ["18–30 歲中六 SEN 畢業生，具自我管理能力", "Aged 18–30 SEN S6 leavers with self-management"]],
+      [["申請", "Apply"], ["約每年 4–5 月直接網上報名及面試", "Online application & interview (around Apr–May)"]],
+      [["費用", "Fee"], ["全免（賽馬會捐助；不設校車）", "Free (JC-funded; no school bus)"]]
+    ],
+    elig: [
+      ["有特殊教育需要（涵蓋教育局界定的九大類別）並完成本地中六課程的離校畢業生", "School leavers with SEN (covering EDB’s 9 categories) who have completed local Secondary 6"],
+      ["申請時年齡介乎 18 至 30 歲（主流中學及特殊學校不設不同配額）", "Aged 18 to 30 at application (no separate quotas for mainstream vs. special schools)"],
+      ["具備基本自我管理能力：能自行乘搭公共交通往返校園，並自行安排午膳、自修及參與校園活動（不設交通接送或個別照顧／IEP）", "Basic self-management: able to commute independently by public transport and manage meals, self-study and campus activities (no transport or 1-to-1 care / IEP)"],
+      ["通過入學面試（申請時無須呈交評估報告，惟須聲明資料屬實；所有合資格申請者均獲面試機會）", "Pass the admission interview (no assessment report required at application, but a truthful declaration is needed; all eligible applicants are interviewed)"]
+    ],
+    svc: [
+      { i: "grad", t: ["核心必修及多元選修課程", "Core & elective courses"], d: ["每學年分上、下兩學期，日間上課（約 9:00–17:00，個別實習或於課後、周末或假期進行）。每學期須修讀核心必修課（3 學分／30 小時，如認識生涯規劃、實用英語、實用普通話）及最少一科選修課（每科 3 學分／30 小時，上限 9 學分）；亦有機會旁聽教大其他學系課堂並獲聽講證明。", "Two semesters per year with daytime classes (around 9:00–17:00; some placements after class, on weekends or in holidays). Each semester includes compulsory core courses (3 credits / 30 hrs: Career Planning, Practical English, Practical Putonghua) and 1–3 electives (3 credits / 30 hrs each, max 9 credits), plus opportunities to audit EdUHK courses for a certificate of attendance."] },
+      { i: "heart", t: ["個人導修與「結伴同行」", "Personal tutorial & buddy scheme"], d: ["每學期設必修個人導修（2 學分／20 小時），提供學業、校園適應及情緒輔導；同時安排教大準教師擔任教學及活動助理，與學員結伴同行，並可使用教大校巴、圖書館及學生飯堂。另設家長及照顧者培訓。", "Compulsory personal tutorials (2 credits / 20 hrs per semester) cover study, campus adaptation and emotional support. EdUHK student teachers act as teaching/activity buddies; trainees may use EdUHK shuttle buses, library and canteens. Parent and carer training is also offered."] },
+      { i: "bag", t: ["「培訓—實習—就業」專項計劃", "Training–Internship–Employment tracks"], d: ["配合選修科安排校外參觀及工作體驗；並為三年級準畢業生（亦歡迎各界學生報名）開辦專項培訓與實習計劃，包括「資訊科技助理員（ITA）培訓及實習課程」、「餐飲業培訓與就業計劃」及「現代科技農業培訓與就業計劃」（水耕／魚菜共生），表現理想者獲安排職場實習及工作津貼。", "Electives include visits and work experience. For Year 3 prospective graduates (and open to external students), dedicated tracks cover IT Assistant (ITA) Training & Internship, Catering Training & Employment, and Modern Agro-Tech Training & Employment (hydroponics / aquaponics), with paid internships for strong performers."] }
+    ],
+    chipsets: [
+      { t: ["選修課程例子（2026/27 年度，分基礎／進階／高階）", "Sample elective courses (2026/27, Foundation / Intermediate / Advanced)"], c: [["攝影課程", "Photography"], ["運動攝影助理", "Sports Photography Assistant"], ["無人機實用課程", "Practical Drone Course"], ["生態園行進曲（有機耕作／魚菜共生）", "Eco-Garden (organic farming / aquaponics)"], ["視覺藝術助理", "Visual Arts Assistant"], ["花店助理", "Florist Assistant"], ["e-樂團創演培訓", "e-Orchestra"], ["媒體與傳播技能（短片、社交媒體及 AI）", "Media & Communication (short video, social media & AI)"], ["辦公室應用科技（Microsoft Office 及 AI）", "Office Technology (Microsoft Office & AI)"], ["桌遊講解及帶領技巧", "Board Game Facilitation"], ["運動及體適能（以籃球為本）", "Sports & Fitness (Basketball)"], ["自主設計進修單元（二年級或以上）", "Self-designed Module (Year 2+)"]] }
+    ],
+    tables: [
+      {
+        t: ["2026/27 學制及修業證書學分要求", "2026/27 study structure & certificate credit requirements"],
+        head: [["證書等級", "Certificate level"], ["學分及課程要求", "Credit & course requirements"], ["備註", "Notes"]],
+        rows: [
+          [["基礎修業證書", "Foundation Certificate"], ["修課達 22 學分或以上", "22 credits or above"], ["修業期以 1 年為起點（1 至 3 年不等，按表現升讀）", "Starts from 1 year (1–3 years depending on progress)"]],
+          [["中級修業證書", "Intermediate Certificate"], ["修課達 44 學分或以上，並完成至少一科中級課程", "44 credits or above, incl. at least 1 intermediate course"], ["所修科目須達「及格」（55 分或以上）方獲學分", "Must achieve Pass (55+) to earn credits"]],
+          [["高級修業證書", "Advanced Certificate"], ["修課達 75 學分或以上，並完成至少一科高級課程", "75 credits or above, incl. at least 1 advanced course"], ["分優良（85–100）、良好（70–84）、及格（55–69）", "Graded Excellent (85–100), Good (70–84), Pass (55–69)"]],
+          [["出席證明", "Certificate of Attendance"], ["未達 22 學分及完成學苑基礎要求者", "Under 22 credits while meeting basic requirements"], ["課程暫未與資歷架構或中學文憑試學歷掛鈎", "Not currently linked to QF or HKDSE qualifications"]]
+        ],
+        note: ["資料來源：賽馬會特教青年學苑《學制及課程概覽（2026/2027 年度第一及第二學期）》及《中期成果概覽》（2026 年 7 月）；每學期開辦科目視報讀人數及課程檢討而調整。", "Source: JCYASEN Study & Course Overview (2026/27 Semesters 1 & 2) and Interim Achievements Booklet (July 2026); courses vary by enrolment and review."]
+      }
+    ],
+    contactCard: {
+      t: ["聯絡與上課地點", "Contact & campuses"],
+      addr: ["主辦機構：香港教育大學特殊需要與融合教育研究所（新界大埔露屏路 10 號教大 D1 座地下 05 室）｜上課地點：教大大埔校園或將軍澳教學中心", "Organiser: Institute of Special Needs and Inclusive Education, EdUHK (Room D1-G/F-05, 10 Lo Ping Road, Tai Po, N.T.) | Campuses: EdUHK Tai Po Campus or Tseung Kwan O Study Centre"],
+      tel: "2948 8422 / 2948 6515",
+      email: "jcyasen@eduhk.hk"
+    },
+    apply: ["約於每年 4 至 5 月期間招生，網上報名後接受面試甄選，獲錄取者須於指定日期辦理註冊；不經 CRSRehab", "Recruitment is typically around April–May each year: apply online, attend an interview, and register on the specified date if admitted; not via CRSRehab"],
+    fee: ["費用全免（獲香港賽馬會慈善信託基金捐助）；學員須自行負擔交通及膳食", "Free (funded by The Hong Kong Jockey Club Charities Trust); trainees cover their own transport and meals"],
+    qa: [
+      { q: ["授課語言是甚麼？可以修讀多少年？", "What is the medium of instruction, and how long is the programme?"], a: [["主要以廣東話授課，需要時輔以英語。進修期以 1 年為起點（一般由 1 至 3 年不等），學苑會按學員能力及學業表現決定升讀或修業完結期。", "Mainly Cantonese, supplemented by English where needed. Study starts from 1 year (typically 1–3 years), with progression decided according to ability and academic performance."]] },
+      { q: ["學苑會提供個別照顧、IEP 或校車接送嗎？", "Does the academy provide 1-to-1 care, IEPs or school bus transport?"], a: [["不會。學苑希望學員體驗一般大學生校園生活並建立自主性，不設交通接送及個別學習計劃（IEP）。學員須能自行往返校園、用膳及分配時間，惟可透過每月個人導修課獲得學業、適應及情緒輔導。", "No. To let trainees experience university life and grow independent, there is no school bus or IEP. Trainees must be able to commute, have meals and manage campus time independently, supported by monthly personal tutorials for academic, adaptation and emotional needs."]] },
+      { q: ["修畢學苑證書後，是否等同中學文憑試學歷或可直升教大？", "Does the certificate equal HKDSE or grant entry to EdUHK?"], a: [["不是。學苑課程暫時未與香港資歷架構或中學文憑試學歷掛鈎，亦與教大本科學制及入學要求截然不同；如欲報讀教大本科，須按大學一般入學準則報考。", "No. Courses are not currently linked to the Qualifications Framework or HKDSE, and EdUHK degree admission follows separate university requirements."]] },
+      { q: ["畢業後會保證就業嗎？", "Is employment guaranteed after graduation?"], a: [["學苑不保證每名學員畢業後必定獲聘，但第二期計劃加強了實習與就業銜接，包括為三年級準畢業生（及各界學生）設 ITA、餐飲業及現代科技農業培訓與實習計劃，表現優異者可獲工作津貼及銜接就業機會。", "Employment is not guaranteed, but Phase 2 strengthens workplace transition through internship-linked tracks (ITA, Catering, Modern Agro-Tech) for Year 3 prospective graduates and external students, with allowances and potential job pathways for strong performers."]] }
+    ],
+    qaSrc: ["資料整理自賽馬會特教青年學苑《學制及課程概覽（2026/27）》、《中期成果概覽》（2026 年 7 月）、第二期簡介單張及《常見問題》；詳情以學苑最新公布為準。", "Compiled from JCYASEN Study & Course Overview (2026/27), Interim Achievements Booklet (July 2026), Phase 2 leaflet and FAQ; follow the academy’s latest announcements."],
+    tip: ["如孩子即將年滿 18 歲、完成中六、具備自行乘車及自我管理能力，且希望在大學校園繼續學習與探索職涯，可於中六下學期留意每年 4 至 5 月的招生公告。", "If your child is turning 18, finishing S6, able to commute and self-manage, and eager to learn and explore careers on a university campus, watch for the annual recruitment around April–May in S6."],
+    more: ["https://isnie.eduhk.hk/projects/YASEN", "https://isnie.eduhk.hk/projects/YASEN"]
+  },
+  {
+    code: "D8", abbr: "TNC", route: "dir",
+    name: ["思拔中心", "The Nesbitt Centre"], short: ["思拔中心", "Nesbitt Centre"], map: [["思拔中心", "Nesbitt Centre"], ["英語自費中心", "Self-financing"]],
+    lead: ["1993 年創立，全港唯一以英語為主要語言、專為有學習障礙／智障及多元支援需要的成年人（15 歲或以上）而設的自負盈虧共融日間學習中心。", "Founded in 1993, Hong Kong’s only inclusive English-speaking self-financing day learning centre for adults (aged 15+) with learning disabilities and diverse support needs."],
+    info: ["思拔中心屬自負盈虧機構，不經社署 CRSRehab 輪候，亦無須等待資助名額。服務涵蓋由嚴重／複雜支援需要至輕度智障人士，按能力分組提供生活預備、創業、職業訓練、專業治療及社企實習機會。", "The Nesbitt Centre is self-financing and does not go through CRSRehab. It supports adults across the full spectrum from profound/complex support needs to mild intellectual disability, with grouped programmes, vocational/entrepreneurship pathways, therapies and social enterprise placements."],
+    glance: [
+      [["類型", "Type"], ["自負盈虧英語共融日間中心", "Self-financing English day centre"]],
+      [["適合", "Suits"], ["15 歲或以上，涵蓋嚴重至輕度支援需要", "Aged 15+, profound to mild support needs"]],
+      [["申請", "Apply"], ["直接聯絡中心查詢及評估分組", "Direct enquiry & group placement"]],
+      [["費用", "Fee"], ["自費（2026 年月費 $2,070–$8,270，設減費查詢）", "Self-paid (2026: $2,070–$8,270/mo; fee reduction enquiry)"]]
+    ],
+    elig: [
+      ["年齡 15 歲或以上、有學習障礙／智障或多元支援需要的成年人", "Adults aged 15 or above with learning disabilities / intellectual disability or diverse support needs"],
+      ["中心主要以英語運作及授課，適合英語溝通或希望於英語共融環境學習的人士", "Operates primarily in English; suited to English-speaking learners or families seeking an English inclusive setting"],
+      ["按個別優勢、支援需要及獨立程度編入合適學習組別（涵蓋複雜支援需要至輕度智障）", "Placed into an appropriate learner group according to individual strengths, support needs and independence (profound to mild)"],
+      ["新學員完成過渡期後，須維持每週最少出席 3 天", "New learners must maintain a minimum attendance of 3 days per week after their transition period"]
+    ],
+    svc: [
+      { i: "book", t: ["「生活預備課程」（Preparation for Life）", "Preparation for Life Programme"], d: ["結合中心特殊教育專業與英國 ASDAN 框架，透過分層教學涵蓋六大範疇：社交及溝通技巧、生活技能及自我倡導、社區參與、身心健康、職業教育、康樂及消閒。", "Blends SEN expertise with the UK ASDAN framework through differentiated classes across six areas: Social & Communication Skills, Life Skills & Self-Advocacy, Community Engagement, Physical & Mental Wellbeing, Vocational Education, and Recreation & Leisure."] },
+      { i: "sparkle", t: ["「創業培訓課程」（FUBU: For Us By Us）", "Entrepreneurship Programme (FUBU)"], d: ["全港首個由特教人士主導的企業學習路徑：學員由構思、調研、預算理財、製作產品或服務、市場推廣到向真實顧客銷售及檢討改進，全面建立領導力、決策力與職場技能。", "Hong Kong’s first SEN-led enterprise initiative: learners shape a real business from concept, research, planning and budgeting to marketing, making, selling to real customers and reflection."] },
+      { i: "bag", t: ["職業教育、企業實習及社企就業", "Vocational training, placements & social enterprises"], d: ["透過模擬職場及合作企業（如銀行、酒店、國際學校等）提供度身配對的職場實習；並設校內共融手作社企 Craftable 及 4 間共融咖啡店（中環海事博物館 Museum Café 8，以及中環聖約翰座堂、尖沙咀聖安德烈堂、青衣愛護動物協會 The Nest），合共創造逾 60 個工作機會。", "Tailored placements with corporate partners (banks, hotels, international schools, etc.), plus the in-centre handcrafted social enterprise Craftable and 4 inclusive cafés (Museum Café 8 at Central Pier 8, and The Nest at St. John’s Cathedral, St. Andrew’s Church TST and Tsing Yi SPCA), creating 60+ job opportunities."] },
+      { i: "steth", t: ["跨專業治療及課後活動（ASA）", "Therapies & After Session Activities"], d: ["中心內提供個人及小組輔導、音樂治療、職業治療（OT）及言語治療（SLT）；另設自選課後活動（音樂、烹飪及無酒精特飲、動物輔助治療、藝術、體適能等）及定期社區外遊。", "In-centre individual/group counselling, music therapy, occupational therapy (OT) and speech & language therapy (SLT), plus optional After Session Activities (music, cooking/mocktails, dog therapy, creative arts, fitness) and community outings."] }
+    ],
+    cardSec: {
+      t: ["四個分層學習組別（按支援需要及獨立程度編組）", "Four learner groups (placed by support needs & independence)"],
+      cls: "cards4",
+      items: [
+        { i: "heart", t: ["Maroon 5", "Maroon 5"], kw: ["高度及複雜支援需要", "Complex support needs"], d: ["適合嚴重智障、有限口語溝通及行動困難的學員；着重溝通、參與、感知肌能及日常生活技能，由職業治療師及言語治療師支援。", "For learners with significant ID, limited verbal communication and mobility challenges; focuses on communication, engagement, sensory-motor and daily living skills with OT and SLT support."] },
+        { i: "compass", t: ["Journey", "Journey"], kw: ["中度至嚴重智障", "Moderate to severe ID"], d: ["透過結構化教學、個別支援及重複練習，建立溝通、日常生活技能及社區參與能力，並獲職業治療師及言語治療師支援。", "Structured teaching, individualised support and repeated practice to build communication, daily living and social participation, supported by OTs and SLTs."] },
+        { i: "tool", t: ["Greenday", "Greenday"], kw: ["中度支援需要", "Moderate support needs"], d: ["着重功能性及社區為本學習、獨立出行、自我倡導、技能訓練（ST）及職場實習，提升獨立性與職場準備。", "Functional, vocational and community-based learning covering social skills, independent travel, self-advocacy, Skills Training (ST) and workplace internships."] },
+        { i: "grad", t: ["Avengers", "Avengers"], kw: ["輕度至中度智障（較少支援）", "Mild to moderate ID (minimal support)"], d: ["適合具解難、推理及概念理解優勢的學員；着重獨立生活、職業訓練、自我倡導、決策能力及就業規劃。", "For learners with strengths in problem-solving and reasoning; focuses on independent living, vocational training, self-advocacy, decision-making and employment planning."] }
+      ]
+    },
+    tables: [
+      {
+        t: ["思拔中心完整月費及交通參考表（2026 年 1 月 1 日生效）", "The Nesbitt Centre fee schedule (effective 1 January 2026)"],
+        warn: ["重要提醒：中心收費會不時調整（每年檢討並可能變動）；下表僅為本校現時取得的 2026 年 1 月生效參考資料，報讀前請直接向思拔中心核實最新收費及條款。", "Important: Fees are reviewed annually and change from time to time. The table below reflects the 2026 rates currently on hand (effective 1 Jan 2026); please confirm the latest fees and terms directly with The Nesbitt Centre before enrolling."],
+        head: [["服務類別", "Service type"], ["每週出席日數", "Attendance"], ["2026 年參考收費", "2026 reference fee"]],
+        rows: [
+          [["全日制會員（Full time）", "Full-time member"], ["每週 5 天", "5 days / week"], ["每月 $8,270", "$8,270 / month"]],
+          [["兼讀制會員（Part time）", "Part-time member"], ["每週 4 天", "4 days / week"], ["每月 $6,930", "$6,930 / month"]],
+          [["兼讀制會員（Part time）", "Part-time member"], ["每週 3 天", "3 days / week"], ["每月 $5,470", "$5,470 / month"]],
+          [["兼讀制會員（Part time）", "Part-time member"], ["每週 2 天", "2 days / week"], ["每月 $3,835", "$3,835 / month"]],
+          [["兼讀制會員（Part time）", "Part-time member"], ["每週 1 天", "1 day / week"], ["每月 $2,070", "$2,070 / month"]],
+          [["會員額外日費", "Member daily rate"], ["單日計算", "Per day"], ["每日 $460", "$460 / day"]],
+          [["非會員日費（每週 1–2 天）", "Non-member daily rate (1–2 days/wk)"], ["每週 1 至 2 天", "1–2 days / week"], ["每日 $650", "$650 / day"]],
+          [["非會員日費（每週 3 天或以上）", "Non-member daily rate (3+ days/wk)"], ["每週 3 天或以上", "3+ days / week"], ["每日 $550", "$550 / day"]],
+          [["復康巴士：點對點專車接送", "Rehabus: dedicated door-to-door"], ["須提早預約（不保證有位）", "Advance booking (not guaranteed)"], ["每單程 $46", "$46 / single trip"]],
+          [["復康巴士：活動外出交通", "Rehabus: programme activities travel"], ["按活動安排", "For programme outings"], ["每單程 $23", "$23 / single trip"]]
+        ],
+        note: ["資料來源：思拔中心《Member Fees with effect from 1st January 2026》及繳費條款（2026 年）；收費按 12 個月課程計算並按月電郵發單。新學員過渡期後須維持每週最少出席 3 天；如有經濟困難，可向中心行政總監提出減費查詢（由董事會按個案審批）。", "Source: The Nesbitt Centre Member Fees (effective 1 Jan 2026) & Payment Terms. Billed monthly across a 12-month cycle. New learners must attend at least 3 days/week after transition. Fee reduction enquiries may be raised with the Executive Director for case-by-case Board review."]
+      }
+    ],
+    contactCard: {
+      t: ["中心地址及查詢", "Centre address & enquiries"],
+      addr: ["香港西營盤高街 2 號西營盤社區綜合大樓低層地下", "LG/F, Sai Ying Pun Community Complex, 2 High Street, Sai Ying Pun, Hong Kong"],
+      tel: "2813 4550（傳真 Fax：2813 4536）",
+      email: "info@nesbittcentre.org.hk"
+    },
+    apply: ["直接致電或電郵思拔中心預約參觀及評估，不經社署 CRSRehab；確認取錄須於發單後 7 個工作天內預繳首月費用（以確認日數或每週 3 天標準月費較高者計）", "Contact the centre directly by phone or email for visits and assessment (not via CRSRehab). Securing an offer requires an upfront advance payment within 7 working days (confirmed days’ monthly fee or 3-day minimum monthly fee, whichever is higher)"],
+    fee: ["自負盈虧收費（詳見上表 2026 年參考價目；收費每年檢討且不時更新）。如有經濟困難，可向行政總監查詢減費安排（按個案交董事會審批）", "Self-financing fees (see 2026 reference schedule above; reviewed annually and subject to change). Fee reduction enquiries may be discussed with the Executive Director for case-by-case Board consideration"],
+    qa: [
+      { q: ["合約期、續期及退學通知有甚麼需要注意？", "What should parents note about commitment period, renewal and withdrawal?"], a: [["課程合約期為每年 9 月至翌年 8 月（12 個月），並會自動續期；如不續期或中途退學，須提前最少 3 個月以書面通知（例如不續讀下學年須於 5 月 31 日或之前通知），通知期內須繼續繳交月費。此外，確認學位後預繳的費用如於開課前取消或首月內退學，一般不設退款。", "Enrolment runs for 12 months from September to August and renews automatically unless at least 3 months’ written notice is given (e.g. by 31 May for non-renewal). Mid-term withdrawal also requires 3 months’ written notice with fees payable during the notice period. The upfront advance payment is non-refundable upon cancellation before commencement or withdrawal within the first month."]] },
+      { q: ["學員請假或中心因惡劣天氣暫停開放，月費會扣減嗎？", "Are fees reduced for absences or temporary centre closures?"], a: [["不會。按繳費條款，不論學員缺席或中心因惡劣天氣、安全、裝修或職員培訓暫停開放，月費均須照常繳付。如學員因嚴重或長期慢性疾病需長時間完全停課，可憑註冊醫生詳細證明向中心管理層申請酌情豁免費用。", "No. Fees remain payable despite learner absences or temporary closures (e.g. adverse weather, safety, renovations, staff training). For serious or chronic medical conditions causing an extended complete inability to attend, parents may submit a comprehensive medical certificate to request a discretionary fee waiver."]] },
+      { q: ["課外活動或外出日需要另外收費嗎？", "Do outings or extra-curricular activities cost extra?"], a: [["部分課外活動及外遊或須額外收費（中心會預先通知）。如外遊或派對日非學員平日出席日子，可選擇調換其中一個常規上課日，否則須另付單日費用。", "Some extra-curricular activities and outings carry an extra charge (notified in advance). For party/outing days, learners may switch one regular day to that day, or an extra daily charge will apply."]] },
+      { q: ["經濟上有困難可以申請減費或彈性付款嗎？", "Is financial assistance or fee reduction available?"], a: [["可以查詢。如對繳費時間表需要彈性安排，可聯絡中心行政團隊商討；如有減費需要，可向行政總監提出，由董事會按個別情況考慮及審批。", "Yes. Families needing payment-timeline flexibility may speak to the administration team; fee reduction requests can be raised with the Executive Director for case-by-case review by the Board of Directors."]] }
+    ],
+    qaSrc: ["資料整理自思拔中心英文服務簡介及《Member Fees & Payment of Fees (Terms and Conditions)》（2026 年 1 月生效）；收費及條款會定期檢討及調整，請以中心最新公布為準。", "Compiled from The Nesbitt Centre brochure and Member Fees & Payment Terms (effective January 2026); fees and terms are reviewed periodically, so check with the centre for the latest details."],
+    tip: ["如家庭以英語溝通、希望在等待社署資助服務期間或長期安排英語共融日間訓練與治療，並可負擔自費月費，可直接聯絡中心預約參觀；簽約前宜細閱 3 個月退學通知期及收費檢討條款。", "If your family uses English and can consider a self-financing inclusive day centre with therapies — either long-term or while waiting for subvented services — book a visit directly and review the 3-month notice and annual fee-review terms carefully."],
+    more: null
+  },
+  {
+    code: "D9", kind: "compare",
     name: ["日間訓練服務比較", "Comparing day training services"], short: ["比較表", "Compare"],
-    lead: ["一張表比較常見日間服務的主要對象、服務重點、收費及申請途徑。", "One table comparing the main users, focus, fees and application route of common day services."],
+    lead: ["一張表比較常見日間服務、持續進修及自費中心的主要對象、服務重點、收費及申請途徑。", "One table comparing the main users, focus, fees and application route of day services, further study and self-financing centres."],
     rows: [
       { code: "D1", f: 1, s: ["展能中心", "Day Activity Centre"], a: "DAC", who: ["中度及嚴重智障", "Moderate & severe ID"], focus: ["日間照顧、生活技能、基礎工作", "Day care, life skills, basic work"], fee: ["服務免費（個別中心或收膳食／雜費）", "Free (meal / sundry fees may apply)"], how: ["社工經 CRSRehab 轉介", "Social worker via CRSRehab"], wait: ["32 個月", "32 months"] },
       { code: "D2", f: 1, s: ["綜合職業康復服務中心", "Integrated Vocational Rehabilitation Services Centre"], a: "IVRSC", who: ["需要職業康復支援的殘疾人士", "Persons needing vocational rehab support"], focus: ["職業訓練、就業配對", "Vocational training, job matching"], fee: ["免費", "Free"], how: ["社工經 CRSRehab 轉介，或直接申請（部分）", "Via CRSRehab, or direct (some)"], wait: ["11.9 個月（不包括輔助就業）", "11.9 months (excl. supported employment)"] },
-      { code: "D3", f: 0, s: ["綜合職業訓練中心－日間服務", "Integrated Vocational Training Centre – Day"], a: "IVTC-Day", who: ["需集中職業訓練的殘疾人士", "Persons needing focused vocational training"], focus: ["系統化職業技能訓練", "Systematic vocational skills training"], fee: ["免費", "Free"], how: ["直接向中心申請，或社工轉介", "Direct to centre, or social worker referral"], wait: ["按中心收生安排", "Per centre intake"] },
+      { code: "D3", f: 0, s: ["綜合職業訓練中心－日間服務", "Integrated Vocational Training Centre – Day"], a: "IVTC-Day", who: ["需集中職業訓練的殘疾人士", "Persons needing focused vocational training"], focus: ["系統化職業技能訓練、實習及 6 個月就業跟進", "Structured skills training, placements & 6-month follow-up"], fee: ["訓練免費（松嶺另設午膳及校車費）", "Training free (Pinehill lunch & bus extra)"], how: ["全年接受直接申請或社工轉介", "Year-round direct or social worker referral"], wait: ["按中心分輪面試安排", "Per centre interview rounds"] },
       { code: "D4", f: 0, s: ["展亮技能發展中心", "Shine Skills Centre"], a: "SHINE", who: ["有特殊教育需要及具學習動機", "SEN, motivated to learn"], focus: ["以資歷為本的職業課程", "Qualification-based vocational courses"], fee: ["全日制免學費；部分時間制學費低廉", "Full-time free; part-time low fee"], how: ["直接報名，完成評估及面試", "Direct enrolment, assessment and interview"], wait: ["按課程招生", "Per course intake"] },
       { code: "D5", f: 0, s: ["殘疾人士輔助就業培訓", "Supported Employment Training"], a: "SET", who: ["具自理及就業潛力的殘疾人士", "Persons with self-care and work potential"], focus: ["就業培訓及實際就業嘗試", "Job training and real job trials"], fee: ["免費", "Free"], how: ["直接報名，或機構經 CRSRehab 轉介", "Direct, or organisation referral via CRSRehab"], wait: ["未有公布", "Not published"] },
-      { code: "D6", f: 0, s: ["勞工處展能就業科", "Selective Placement Division"], a: "SPD", who: ["適合公開就業的殘疾人士", "Persons with disabilities fit for open employment"], focus: ["個人化就業服務、工作選配", "Personalized employment services, job matching"], fee: ["免費", "Free"], how: ["網上登記，再到辦事處面談", "Register online, then an office interview"], wait: ["不適用", "Not applicable"] }
+      { code: "D6", f: 0, s: ["勞工處展能就業科", "Selective Placement Division"], a: "SPD", who: ["適合公開就業的殘疾人士", "Persons with disabilities fit for open employment"], focus: ["個人化就業服務、工作選配", "Personalized employment services, job matching"], fee: ["免費", "Free"], how: ["網上登記，再到辦事處面談", "Register online, then an office interview"], wait: ["不適用", "Not applicable"] },
+      { code: "D7", f: 0, s: ["賽馬會特教青年學苑", "Jockey Club Youth Academy for SEN"], a: "JCYASEN", who: ["18–30 歲中六 SEN 畢業生（具自我管理能力）", "Aged 18–30 SEN S6 leavers (self-managing)"], focus: ["大學校園持續進修、個人導修及「培訓—實習—就業」", "University continuing study, tutorials & internship tracks"], fee: ["免費（賽馬會捐助；交通膳食自理）", "Free (JC-funded; own transport & meals)"], how: ["約每年 4–5 月網上報名及面試", "Online application & interview (Apr–May)"], wait: ["按年度招生", "Annual intake"] },
+      { code: "D8", f: 0, s: ["思拔中心", "The Nesbitt Centre"], a: "TNC", who: ["15 歲或以上（英語共融；涵蓋嚴重至輕度支援需要）", "Aged 15+ (English-speaking; profound to mild needs)"], focus: ["ASDAN 生活預備、創業、職訓、治療及社企實習", "ASDAN life prep, FUBU enterprise, therapies & cafés"], fee: ["自費（2026 年月費 $2,070–$8,270，常有調整）", "Self-paid (2026: $2,070–$8,270/mo, reviewed annually)"], how: ["直接聯絡中心預約參觀及分組評估", "Contact centre directly for visit & assessment"], wait: ["視乎組別學額", "Subject to group vacancies"] }
     ],
     tip: ["服務並非終身固定：孩子的能力及需要改變時，可經社工申請轉換服務（例如由展能中心轉往綜合職業康復服務中心），詳見 P8 問答。", "Services are not fixed for life: when your child’s abilities or needs change, the social worker can apply for a change of service (for example from a DAC to an IVRSC). See the Q&A at P8."]
   }
@@ -1609,13 +1782,13 @@ const TERMINUS = {
 const ROUTES = [
   { line: "prep", i: "train", go: "P1", t: ["我想由頭開始", "Start from the beginning"], d: ["先明白 15 歲開始要準備甚麼：時間線、CRSRehab、輪候時間和在學期間的安排。", "See what starts at 15: the timeline, CRSRehab, waiting times and what happens while still at school."], path: ["P1", "P3", "P4", "P7"] },
   { line: "ring", i: "compass", go: "F1", t: ["我想先想清楚孩子需要", "Think about my child’s needs first"], d: ["用六大考慮，整理與社工傾談的問題。", "Use the six key factors to prepare questions for the social worker."], path: ["F1", "F2", "F3", "F6"] },
-  { line: "day", i: "list", go: "D7", t: ["我想直接比較服務", "Compare services directly"], d: ["先看日間訓練比較表，再看住宿和社區支援。", "Start with the day training comparison, then residential and community support."], path: ["D7", "R2", "C1"] }
+  { line: "day", i: "list", go: "D9", t: ["我想直接比較服務", "Compare services directly"], d: ["先看日間訓練比較表，再看住宿和社區支援。", "Start with the day training comparison, then residential and community support."], path: ["D9", "R2", "C1"] }
 ];
 
 const BOARD = {
   prep: [["準備綫", "Preparation Line"], ["初小至中六 · 時間線 · CRSRehab", "Primary to S6 · Timeline · CRSRehab"], "P1–P8"],
   ring: [["考慮綫", "Key Factors Line"], ["家長的六大考慮", "Six key factors for parents"], "F1–F6"],
-  day: [["日間綫", "Day Line"], ["展能中心 → 公開就業", "DAC → Open employment"], "D1–D7"],
+  day: [["日間綫", "Day Line"], ["展能中心 → 公開就業 · 進修與自費中心", "DAC → Employment · Study & Self-financing"], "D1–D9"],
   res: [["住宿綫", "Residential Line"], ["嚴重智障人士宿舍 → 輔助宿舍", "HSMH → Supported hostel"], "R1–R5"],
   com: [["社區綫", "Community Line"], ["地區支援中心 → 照顧者支援", "District support → Carer support"], "C1–C6"],
   term: [["總站", "Terminus"], ["結語與實用資源", "Closing words & resources"], "T"]
@@ -1710,6 +1883,8 @@ const BOARD = {
           { go: "C4", t: ["暫顧服務", "Respite services"], d: ["照顧者臨時有事時的日間或住宿暫顧。", "Day or residential respite when a carer needs a break."] },
           { go: "D4", t: ["職業訓練：展亮／綜合職業訓練中心", "Vocational training: Shine / IVTC"], d: ["適合的學生可報讀職業訓練課程。", "Suitable students can take vocational training courses."] },
           { go: "D6", t: ["就業支援：輔助就業培訓及展能就業科", "Job support: SET and SPD"], d: ["準備工作的人士可參加就業培訓或公開就業服務。", "Those ready to work can join job training or open employment services."] },
+          { go: "D7", t: ["大學持續進修：賽馬會特教青年學苑（JCYASEN）", "Campus continuing study: JCYASEN (EdUHK)"], d: ["18–30 歲具自我管理能力的中六 SEN 畢業生，免費於教大校園進修及參與實習計劃。", "Free 1–3 year campus study and internship tracks at EdUHK for self-managing SEN S6 leavers aged 18–30."] },
+          { go: "D8", t: ["英語自費日間中心：思拔中心（The Nesbitt Centre）", "Self-financing English day centre: The Nesbitt Centre"], d: ["15 歲或以上，涵蓋嚴重至輕度支援需要的自負盈虧英語共融日間訓練及治療中心。", "Self-financing English-speaking day training, therapy and social-enterprise centre for ages 15+ (profound to mild needs)."] },
           { go: "C5", t: ["照顧者支援", "Carer support"], d: ["照顧者支援專線 182 183、家長資源中心及朋輩支援。", "Carer Support Hotline 182 183, parents’ resource centres and peer support."] }
         ]
       },
@@ -1854,6 +2029,8 @@ const BOARD = {
     ["Shine", "展亮技能發展中心", "Shine Skills Centre"],
     ["SET", "殘疾人士輔助就業培訓", "Supported Employment Training"],
     ["SPD", "勞工處展能就業科", "Selective Placement Division, Labour Department"],
+    ["JCYASEN", "賽馬會特教青年學苑（香港教育大學）", "Jockey Club Youth Academy for Special Educational Needs (EdUHK)"],
+    ["TNC", "思拔中心", "The Nesbitt Centre"],
     ["HSMH", "嚴重智障人士宿舍", "Hostel for Severely Mentally Handicapped Persons"],
     ["HMMH", "中度智障人士宿舍", "Hostel for Moderately Mentally Handicapped Persons"],
     ["SHOS", "輔助宿舍", "Supported Hostel"],
@@ -1880,11 +2057,12 @@ const BOARD = {
   TERMINUS.links.push(
     { i: "scale", t: ["監護委員會", "Guardianship Board"], s: ["監護令申請", "Guardianship orders"], u: ["https://www.adultguardianship.org.hk/", "https://www.adultguardianship.org.hk/"] },
     { i: "shield", t: ["特殊需要信託", "Special Needs Trust"], s: ["社會福利署", "Social Welfare Department"], u: ["https://www.swd.gov.hk/tc/pubsvc/rehab/cat_fundtrustfinaid/snto/", "https://www.swd.gov.hk/en/pubsvc/rehab/cat_fundtrustfinaid/snto/"] },
-    { i: "coin", t: ["社會保障：傷殘津貼", "Social security: Disability Allowance"], s: ["社會福利署", "Social Welfare Department"], u: ["https://www.swd.gov.hk/tc/pubsvc/socsecu/ssallowance/", "https://www.swd.gov.hk/en/pubsvc/socsecu/ssallowance/"] }
+    { i: "coin", t: ["社會保障：傷殘津貼", "Social security: Disability Allowance"], s: ["社會福利署", "Social Welfare Department"], u: ["https://www.swd.gov.hk/tc/pubsvc/socsecu/ssallowance/", "https://www.swd.gov.hk/en/pubsvc/socsecu/ssallowance/"] },
+    { i: "grad", t: ["賽馬會特教青年學苑", "Jockey Club Youth Academy for SEN"], s: ["香港教育大學特殊需要與融合教育研究所", "ISNIE, The Education University of Hong Kong"], u: ["https://isnie.eduhk.hk/projects/YASEN", "https://isnie.eduhk.hk/projects/YASEN"] }
   );
   TERMINUS.foot = [
-    ["本平台內容整理自本校《我的多元出路》資訊冊，以及社會福利署、勞工處、勞工及福利局、職業訓練局、監護委員會和各服務機構的公開資料，只供參考；實際服務內容、收費及輪候情況，以各機構最新公布為準。", "Compiled from our school’s “My Diversified Pathways” booklet and public information from SWD, the Labour Department, the Labour and Welfare Bureau, VTC, the Guardianship Board and service organisations, for reference only. Services, fees and waiting times follow each organisation’s latest announcements."],
-    ["服務介紹影片由本校以電腦合成語音製作：中文頁為粵語旁白，英文頁為英語旁白。內容更新：2026 年 12 月 3 日。", "The service videos were made by our school with computer-generated voices: Cantonese narration on Chinese pages, English narration on English pages. Content updated 3 December 2026."]
+    ["本平台內容整理自本校《我的多元出路》資訊冊，以及社會福利署、勞工處、勞工及福利局、職業訓練局、監護委員會、香港教育大學及各服務機構的公開資料，只供參考；實際服務內容、收費及輪候情況，以各機構最新公布為準。", "Compiled from our school’s “My Diversified Pathways” booklet and public information from SWD, the Labour Department, the Labour and Welfare Bureau, VTC, the Guardianship Board, EdUHK and service organisations, for reference only. Services, fees and waiting times follow each organisation’s latest announcements."],
+    ["服務介紹影片由本校以電腦合成語音製作：中文頁為粵語旁白，英文頁為英語旁白。內容更新：2026 年 12 月 15 日。", "The service videos were made by our school with computer-generated voices: Cantonese narration on Chinese pages, English narration on English pages. Content updated 15 December 2026."]
   ];
 
   /* ---------- 章節一覽（首頁卡片） ---------- */
@@ -2053,11 +2231,21 @@ const BODY = {
     if (s.courseTable) h += sub(["課程（2026 年 10 月）", "Courses (October 2026)"]) + `<div class="tbl-wrap"><table class="cmp ctbl"><thead><tr><th>${T(["類別", "Type"])}</th><th>${T(["課程", "Course"])}</th><th>${T(["開辦中心", "Campus"])}</th></tr></thead><tbody>${s.courseTable.map((r) => `<tr><td>${T(r.k)}</td><td><b>${T(r.n)}</b></td><td>${r.w[0] ? T(r.w) : T(["請向展亮查詢", "Ask Shine"])}</td></tr>`).join("")}</tbody></table></div><p class="src">${T(s.cnote)}</p>`;
     if (s.chipsets) h += chipsets(s.chipsets);
     if (s.svc2) h += sub(s.svc2t) + svcList(s.svc2);
-    if (s.centres) h += sub(["中心及可選擇的課程", "Centres and courses"]) + `<div class="cards4">${s.centres.map((c) => `<div class="card"><span class="ib">${ic("pin")}</span><b>${T(c.t)}</b><div class="kw">${T(c.s)}</div><div class="chips" style="margin-top:10px">${c.c.map((x) => `<span>${T(x)}</span>`).join("")}</div></div>`).join("")}</div><p class="src">${T(s.cnote)}</p>`;
+    if (s.cardSec) h += sub(s.cardSec.t) + cards(s.cardSec.items, s.cardSec.cls || "cards4");
+    if (s.centres) h += sub(["中心及可選擇的課程", "Centres and courses"]) + `<div class="cards4">${s.centres.map((c) => {
+      const grpHtml = c.groups ? c.groups.map((g) => `<div style="margin-top:10px"><div class="kw" style="margin-bottom:5px">${T(g.g)}</div><div class="chips">${g.c.map((x) => `<span>${T(x)}</span>`).join("")}</div></div>`).join("") : `<div class="chips" style="margin-top:10px">${(c.c || []).map((x) => `<span>${T(x)}</span>`).join("")}</div>`;
+      const noteHtml = c.notes ? `<ul style="margin:12px 0 0;padding-left:18px;font-size:.88rem;color:var(--ink-2);display:grid;gap:6px">${c.notes.map((n) => Array.isArray(n) ? `<li>${T(n)}</li>` : `<li>${T(n.t)} <a href="#${n.go}" style="color:var(--accent);font-weight:700;text-decoration:underline">${n.go} →</a></li>`).join("")}</ul>` : "";
+      const ctHtml = c.contact ? `<p class="addr" style="margin-top:10px;padding-top:10px;border-top:1px dashed var(--hair)">${T(c.contact)}</p>` : "";
+      return `<div class="card"><span class="ib">${ic("pin")}</span><b>${T(c.t)}</b><div class="kw">${T(c.s)}</div>${grpHtml}${noteHtml}${ctHtml}</div>`;
+    }).join("")}</div><p class="src">${T(s.cnote)}</p>`;
+    if (s.tables) s.tables.forEach((tb) => {
+      h += sub(tb.t) + (tb.warn ? call("warn", tb.warn) : "") + `<div class="tbl-wrap" style="margin-top:10px"><table class="cmp" style="min-width:0"><thead><tr>${tb.head.map((hd) => `<th>${T(hd)}</th>`).join("")}</tr></thead><tbody>${tb.rows.map((r) => `<tr>${r.map((cell, ci) => ci === 0 ? `<th scope="row"><b>${T(cell)}</b></th>` : `<td>${T(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` + (tb.note ? `<p class="src">${T(tb.note)}</p>` : "");
+    });
+    if (s.contactCard) h += sub(s.contactCard.t) + `<div class="card"><span class="ib">${ic("pin")}</span><p class="addr" style="margin-top:0">${T(s.contactCard.addr)}</p><p class="addr">${ic("phone")} ${esc(s.contactCard.tel)}${s.contactCard.email ? ` · ${esc(s.contactCard.email)}` : ""}</p></div>`;
     if (s.offices) h += sub(["分區辦事處", "District offices"]) + `<div class="cards3">${s.offices.map((o) => `<div class="card"><span class="ib">${ic("pin")}</span><b>${T(o.t)}</b><p>${T(o.a)}</p><p class="addr">${ic("phone")} ${esc(o.tel)}</p></div>`).join("")}</div>`;
     if (s.streams) h += sub(["課程分流", "Course streams"]) + `<div class="chips">${s.streams.map((x) => `<span>${T(x)}</span>`).join("")}</div>` + sub(["課程例子（節錄）", "Sample courses"]) + `<div class="chips">${s.courses.map((x) => `<span>${T(x)}</span>`).join("")}</div><p class="src">${T(s.cnote)}</p>`;
     h += af(s) + call("tip", s.tip);
-    if (s.qa) h += sub(["家長常問", "Parents often ask"]) + qaBlock(s.qa) + `<p class="src">${T(["整理自匡智會《智閃亮生涯規劃 出路錦囊》（2022）及本校資訊冊；各中心安排或有不同，請以中心最新資料為準。", "Adapted from Hong Chi Association’s pathway booklet (2022) and our school booklet; arrangements differ between centres, so check with each centre."])}</p>`;
+    if (s.qa) h += sub(["家長常問", "Parents often ask"]) + qaBlock(s.qa) + `<p class="src">${T(s.qaSrc || ["整理自匡智會《智閃亮生涯規劃 出路錦囊》（2022）及本校資訊冊；各中心安排或有不同，請以中心最新資料為準。", "Adapted from Hong Chi Association’s pathway booklet (2022) and our school booklet; arrangements differ between centres, so check with each centre."])}</p>`;
     if (s.other) h += sub(["其他就業途徑", "Other routes to work"]) + cards(s.other, s.other.length % 2 === 0 ? "cards4" : "cards3");
     if (s.diff) h += sub(s.diff.t) + `<div class="cards4">${s.diff.rows.map((r) => `<div class="card is-link${r.go === s.code ? " is-here" : ""}" data-go="${r.go}" role="link" tabindex="0"><span class="ib" style="font-weight:800;font-size:.8rem">${r.go}</span><b>${T(r.t)}</b><p>${T(r.d)}</p></div>`).join("")}</div>`;
     return h + more(s);
@@ -2299,12 +2487,12 @@ const MAP = {
     { x: 280, go: "P4", m: ["中四", "S4"], s: ["登記 CRSRehab", "Register"], key: 1 },
     { x: 390, go: "P6", m: ["中五至中六", "S5–S6"], s: ["申請服務", "Apply"] }
   ] },
-  day: { pts: [[517, 289], [566, 289], [700, 158], [1160, 158]], y: 158, pos: "up", stops: ["D1:760", "D2:860", "D3:945", "D4:1020", "D5:1090", "D6:1160"] },
+  day: { pts: [[517, 289], [566, 289], [700, 158], [1155, 158]], dash: [[1155, 158], [1325, 158]], y: 158, pos: "up", stops: ["D1:760", "D2:860", "D3:940", "D4:1015", "D5:1085", "D6:1155", "D7:1240", "D8:1325"] },
   res: { pts: [[517, 300], [990, 300]], dash: [[990, 300], [1100, 300]], y: 300, pos: "down", stops: ["R1:760", "R2:860", "R3:960", "R5:1100"] },
   com: { pts: [[517, 311], [566, 311], [700, 442], [1160, 442]], y: 442, pos: "down", stops: ["C1:760", "C2:860", "C3:960", "C4:1060", "C5:1150"] }
 };
 const MAPLBL = {
-  D1: [["展能中心", "DAC"], ["DAC", "Day activity"]], D2: [["綜合職業康復", "IVRSC"], ["IVRSC", "Work training"]], D3: [["職訓中心", "IVTC-Day"], ["IVTC", "Training"]], D4: [["展亮", "Shine"], ["SHINE", "VTC"]], D5: [["輔助就業", "SET"], ["SET", "Job training"]], D6: [["展能就業科", "SPD"], ["SPD", "Open jobs"]],
+  D1: [["展能中心", "DAC"], ["DAC", "Day activity"]], D2: [["綜合職業康復", "IVRSC"], ["IVRSC", "Work training"]], D3: [["職訓中心", "IVTC-Day"], ["IVTC", "Training"]], D4: [["展亮", "Shine"], ["SHINE", "VTC"]], D5: [["輔助就業", "SET"], ["SET", "Job training"]], D6: [["展能就業科", "SPD"], ["SPD", "Open jobs"]], D7: [["特教青年學苑", "JCYASEN"], ["大學持續進修", "EdUHK study"]], D8: [["思拔中心", "Nesbitt Centre"], ["英語自費中心", "Self-financing"]],
   R1: [["嚴重智障宿舍", "HSMH"], ["HSMH", "Severe ID"]], R2: [["中度智障宿舍", "HMMH"], ["HMMH", "Moderate ID"]], R3: [["輔助宿舍", "SHOS"], ["SHOS", "Supported"]], R5: [["自負盈虧／私營", "Self-financing"], ["不經 CRSRehab", "Private homes"]],
   C1: [["地區支援中心", "DSC"], ["DSC", "District support"]], C2: [["離校生專隊", "Leavers’ team"], ["DT", "Since 2024"]], C3: [["綜合社區康復", "ICRC"], ["ICRC", "Community rehab"]], C4: [["暫顧服務", "Respite"], ["社區支援", "& programmes"]], C5: [["照顧者支援", "Carer support"], ["182 183", "Hotline"]]
 };
@@ -2344,7 +2532,7 @@ function buildMap() {
     });
   });
   labels += pill(118, 258, ["準備綫", "Preparation"], C.prep) + pill(640, 128, ["日間綫", "Day Line"], C.day) + pill(1030, 276, ["住宿綫", "Residential"], C.res) + pill(640, 478, ["社區綫", "Community"], C.com);
-  return `<svg viewBox="20 90 1180 420" role="img" aria-label="多元出路路綫圖 Pathways route map">${lines}${marks}${labels}</svg>`;
+  return `<svg viewBox="20 90 1375 420" role="img" aria-label="多元出路路綫圖 Pathways route map">${lines}${marks}${labels}</svg>`;
 }
 function viewMap() {
   return `<section class="wrap page" data-line="term">${crumbs([{ t: ["路綫圖", "Route map"] }])}
