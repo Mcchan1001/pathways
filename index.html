@@ -336,6 +336,37 @@ details.qa .a ul{display:grid;gap:6px}
 details.qa .a li{padding-left:16px;position:relative}
 details.qa .a li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--c)}
 @media (max-width:560px){details.qa .a{padding-left:16px}}
+details.fold{border:1px solid var(--hair);border-radius:15px;background:var(--panel-solid);margin-top:12px;min-width:0}
+details.fold>summary{list-style:none;cursor:pointer;padding:12px 16px;min-height:46px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700;line-height:1.5;color:var(--c-ink)}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary .chev{flex:none;transition:transform .2s}
+details.fold[open]>summary .chev{transform:rotate(180deg)}
+.fold-b{padding:0 16px 16px;min-width:0}
+.fold-b>.sub:first-child{margin-top:6px}
+.fold-b .svc,.fold-b .cards3,.fold-b .cards4{margin-top:4px}
+.fold-b .mini{margin-top:8px}
+@media (max-width:560px){details.fold>summary{padding:12px 13px}.fold-b{padding:0 13px 13px}}
+.onemin{margin:18px 0 4px;border:2px solid var(--c);border-radius:18px;background:var(--panel-solid);overflow:hidden}
+.onemin h2{font-size:1rem;font-weight:800;padding:10px 16px;background:var(--c-soft-2);color:var(--ink)}
+.onemin dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--hair);margin:0}
+.onemin dl>div{background:var(--panel-solid);padding:12px 16px;min-width:0}
+.onemin dl>.w{grid-column:1/-1}
+.onemin dt{display:flex;align-items:center;gap:7px;font-size:.82rem;font-weight:800;color:var(--c-ink)}
+.onemin dt .ico{width:1.1em;height:1.1em;flex:none}
+.onemin dd{margin:3px 0 0;font-weight:600;line-height:1.6;font-size:.97rem}
+@media (max-width:640px){.onemin dl{grid-template-columns:1fr}}
+.pick{margin-top:20px}
+.pick>b{display:block;font-size:1.1rem;margin-bottom:10px}
+.pick-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.pick-row{grid-template-columns:1fr}}
+.pick-row button{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;text-align:left;padding:14px;border-radius:16px;border:2px solid var(--hair-2);background:var(--panel-solid);color:var(--ink);cursor:pointer;font:inherit}
+.pick-row button[aria-pressed="true"]{border-color:var(--c);background:var(--c-soft)}
+.pick-row .ib{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:var(--c-soft-2);color:var(--c-ink)}
+.pick-row b{display:block;font-size:1.05rem}
+.pick-row small{color:var(--ink-2);font-size:.86rem}
+.meta-src{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-start;margin-top:26px;padding-top:14px;border-top:1px solid var(--hair);font-size:.84rem;color:var(--ink-2);line-height:1.6}
+.meta-src p{flex:1 1 260px;min-width:0;margin:0}
+.meta-src b{display:block;color:var(--ink)}
 .src{font-size:.8rem;color:var(--ink-3);margin-top:10px}
 
 /* videos */
@@ -867,9 +898,20 @@ const LINES = [
     pids: { big: ["中四", "S4"], b: ["最關鍵的一年：登記康復服務中央轉介系統（CRSRehab）", "The key year: register with CRSRehab"], s: ["學生年滿 15 歲即可申請 · 宿舍輪候時間長，宜及早與社工商討", "Students can apply from age 15 · Hostel waits are long, so talk to the social worker early"] },
     early: [
       ["趁早與職業治療師了解孩子的表現與訓練方向。", "Ask the occupational therapist early about your child’s performance and training direction."],
-      ["大部分日間服務中心不提供接送服務，宜讓孩子盡早學習使用不同的公共交通工具。", "Most day service centres do not provide transport, so let your child practise using different kinds of public transport early."],
+      ["日間服務中心不一定提供接送服務，宜讓孩子盡早學習使用不同的公共交通工具。", "Day service centres do not always provide transport, so let your child practise using different kinds of public transport early."],
       ["良好的社交技巧、行為習慣、時間概念、金錢管理及簡單溝通能力，都有助孩子日後適應服務。", "Good social skills, habits, sense of time, money management and simple communication all help your child settle into adult services later."]
-    ]
+    ],
+    apl: {
+        t: ["在學期間：明愛樂務「應用學習調適課程」（2026–2028 年度，為智障學生而設）", "While still at school: Caritas Lok Mo Applied Learning (Adapted) courses (2026–2028, for students with intellectual disabilities)"],
+        head: [["課程", "Course"], ["對象", "For"], ["上課時間", "Class time"]],
+        rows: [
+          [["活動策劃助理實務", "Event Planning Assistant Practice"], ["輕度智障", "Mild ID"], ["逢星期三下午 1:00–4:30", "Wednesdays 1:00–4:30 pm"]],
+          [["基礎飲食業實務", "Basic Catering Practice"], ["輕度智障（能長時間站立）", "Mild ID (able to stand for long periods)"], ["逢星期六上午 9:00–12:30", "Saturdays 9:00 am–12:30 pm"]],
+          [["西式飲食業實務", "Western Catering Practice"], ["輕度智障（能長時間站立）", "Mild ID (able to stand for long periods)"], ["逢星期六上午 9:00–12:30", "Saturdays 9:00 am–12:30 pm"]],
+          [["初級烘焙實務", "Elementary Bakery Practice"], ["輕度智障（能長時間站立）", "Mild ID (able to stand for long periods)"], ["逢星期六上午 9:00–12:30", "Saturdays 9:00 am–12:30 pm"]]
+        ],
+        note: ["2026 年 9 月中旬開課，每週 3.5 小時，每班 15 人，在明愛樂務綜合職業訓練中心（九龍亞皆老街 147L）上課。出席率達 80% 及成績達標可獲修業證書；表現優異者有機會銜接中心的三年制職業訓練課程。有興趣可先向學校查詢；中心電話 2711 0699。匡智松嶺綜合職業訓練中心亦提供應用學習調適課程，詳情可向該中心查詢。資料來源：明愛樂務《為智障學生而設的應用學習調適課程：2026–2028 課程概覽》；匡智松嶺《服務簡介》（2026 年 11 月版）。", "Classes start in mid-September 2026: 3.5 hours a week, 15 students per class, at Caritas Lok Mo IVTC (147L Argyle Street, Kowloon). Students with 80% attendance who meet the standard receive a certificate; outstanding students may progress to the centre’s 3-year vocational training course. Ask your school first if interested; centre tel. 2711 0699. Hong Chi Pinehill IVTC also offers Applied Learning (Adapted) courses — ask the centre for details. Sources: Caritas Lok Mo ApL(C) Course Overview 2026–2028; Hong Chi Pinehill Service Briefing (Nov 2026)."]
+      }
   },
   {
     code: "P4", kind: "crs", abbr: "CRSRehab",
@@ -888,12 +930,12 @@ const LINES = [
       { i: "compass", t: ["服務配對", "Service matching"], d: ["按評估結果轉介至最合適的服務單位。", "Referred to the most suitable service unit based on the assessment."] }
     ],
     cats: [
-      { line: "day", t: ["日間訓練及職業康復服務", "Day training & vocational rehabilitation"], s: ["通常按居住地區編配", "Usually allocated by home district"], items: [
-        [["展能中心（DAC）", "Day Activity Centre (DAC)"], ["為未能適應職訓要求的中度智障人士，提供生活技能及簡單工作訓練", "Living skills and simple work training for persons with moderate intellectual disability who are not ready for vocational training"]],
+      { line: "day", t: ["日間訓練及職業康復服務", "Day training & vocational rehabilitation"], s: ["沒有指定地區或中心時，按居住地區編配", "By home district if no district or centre is named"], items: [
+        [["展能中心（DAC）", "Day Activity Centre (DAC)"], ["為未能受惠於職業訓練的中度至嚴重智障人士，提供生活技能及簡單工作訓練", "Living skills and simple work training for persons with moderate to severe intellectual disability who are not ready for vocational training"]],
         [["綜合職業康復服務中心（IVRSC）", "Integrated Vocational Rehabilitation Services Centre (IVRSC)"], ["提供工作訓練，如包裝、清潔、手工藝等", "Work training, e.g. packaging, cleaning and handicrafts"]],
         [["輔助就業（SET）", "Supported Employment (SET)"], ["為能力較高者提供公開就業支援", "Open-employment support for those with higher ability"]]
       ] },
-      { line: "res", t: ["住宿服務", "Residential services"], s: ["全港性編配，可選區", "Territory-wide allocation; district preference allowed"], items: [
+      { line: "res", t: ["住宿服務", "Residential services"], s: ["沒有指定地區或中心時，隨機編配至有空缺的中心", "Random allocation to a centre with a vacancy if none is named"], items: [
         [["中度智障人士宿舍（HMMH）", "Hostel for Moderately Mentally Handicapped Persons (HMMH)"], ["為可以自我照顧，但缺乏日常生活技能，未能在社區獨立生活的中度智障人士", "For those who can take care of themselves but lack the daily living skills to live independently"]],
         [["嚴重智障人士宿舍（HSMH）", "Hostel for Severely Mentally Handicapped Persons (HSMH)"], ["為缺乏基本自我照顧能力，起居及護理均需照顧的嚴重智障人士", "For persons with severe intellectual disability who lack basic self-care and need personal and nursing care"]],
         [["輔助宿舍（SHOS）", "Supported Hostel (SHOS)"], ["為大致能獨立生活、只需有限度協助的人士", "For those who can largely live independently with limited help"]]
@@ -902,7 +944,7 @@ const LINES = [
     steps: [
       { t: ["評估與轉介", "Assess & refer"], d: ["學校社工協助填寫申請表；申請住宿服務須接受「住宿服務評估」。", "The school social worker helps complete the form; residential applications need the residential needs assessment."] },
       { t: ["確認輪候", "Confirm the wait"], d: ["社署發出「申請康復服務登記書」，上面載有申請日期及輪候編號。", "SWD issues a “Notification of Registration”, showing the application date and waiting number."] },
-      { t: ["等候與編配", "Wait & allocate"], d: ["日間服務優先按居住地區編配；住宿服務輪候時間較長，可指定地區。", "Day services are allocated by home district first; residential services take longer and you may state a district."] }
+      { t: ["等候與編配", "Wait & allocate"], d: ["可以提出希望的地區或中心；沒有指定的申請人，一般輪候時間較短（見 P8 問題 8）。", "You may name preferred districts or centres; applicants who name none generally wait less (see P8, question 8)."] }
     ],
     ticket: { s: ["社會福利署", "Social Welfare Department"], b: ["申請康復服務登記書", "Notification of Registration for Rehabilitation Services"], p: ["文件上載有申請日期及輪候編號，請妥善保存。", "It shows your application date and waiting number. Keep it safe."], stamp: ["請妥善保存", "Keep it safe"] },
     notes: [
@@ -911,10 +953,10 @@ const LINES = [
       { i: "refresh", t: ["資料更新", "Keep details updated"], d: ["如聯絡電話、地址或學生狀況有變，須立即通知轉介社工更新。", "If your phone, address or your child’s condition changes, tell the referring social worker at once."] }
     ],
     warn: ["申請不收任何費用。若有人藉詞協助申請而索取利益，應立即向廉政公署舉報。", "Applying is free. If anyone asks for a benefit in return for “helping” with an application, report it to the ICAC at once."],
-    close: ["透過康復服務中央轉介系統，家長可為子女規劃離校後的生涯，確保他們無縫銜接至成人服務。如有疑問，請隨時聯絡學校社工。", "Through CRSRehab, parents can plan their child’s post-school life and make sure they move smoothly into adult services. Contact the school social worker with any questions."],
+    close: ["透過康復服務中央轉介系統，家長可以及早為子女登記輪候成人服務。登記並不代表離校時一定有服務，輪候期間的支援見第 6 章。如有疑問，請隨時聯絡學校社工。", "Through CRSRehab, parents can register early for adult services. Registering does not guarantee a place by the time your child leaves school; see Chapter 6 for support while waiting. Contact the school social worker with any questions."],
     waits: {
-      t: ["E · 平均輪候時間（2025-26 年度）", "E · Average waiting time (2025-26)"],
-      lead: ["社署公布的平均輪候時間，以月計。虛線是由中四登記到中六畢業的約 36 個月：展能中心的輪候與餘下的在學時間相若，宿舍則要等八至九年。", "SWD’s average waiting times, in months. The dashed line marks about 36 months, from registering in S4 to graduating in S6: the wait for a Day Activity Centre is about as long as the rest of school, while hostels take eight to nine years."],
+      t: ["平均輪候時間（2025-26 年度）", "Average waiting time (2025-26)"],
+      lead: ["社署公布的平均輪候時間，以月計。虛線是由中四登記到中六畢業的約 36 個月：資助宿舍的平均輪候時間約為八至九年，輔助宿舍約為四年半。", "SWD’s average waiting times, in months. The dashed line marks about 36 months, from registering in S4 to graduating in S6: hostels average eight to nine years, and supported hostels about four and a half."],
       ref: 36, max: 120, refLabel: ["中四至中六 約 36 個月", "S4 to S6: about 36 months"],
       rows: [
         { go: "R1", line: "res", s: ["嚴重智障人士宿舍", "Hostel, severe ID (HSMH)"], m: 107.5 },
@@ -925,7 +967,8 @@ const LINES = [
       ],
       note: ["＊不包括輔助就業個案。資料來源：社署簡報，教育局「特殊學校離校生的多元出路簡介會」，2026 年 10 月；數字每年更新。", "*Excluding supported employment cases. Source: SWD briefing at the EDB session on pathways for special school leavers, October 2026. Figures change every year."]
     },
-    more: SWD("cat_crsrehab/centralref/")
+    more: SWD("cat_crsrehab/centralref/"),
+    waitWarn: ["這是平均數，不是孩子的預計時間。各區差別可以很大：以展能中心為例，截至 2026 年 6 月 30 日，中西區已編配至 2026 年 1 月登記的申請，西貢區則為 2023 年 8 月。各區最新的編配日期，可向學校社工查詢。", "These are averages, not a forecast for your child. Districts differ widely: for Day Activity Centres, as at 30 June 2026, places had reached applications registered in January 2026 in Central & Western, but August 2023 in Sai Kung. Ask the school social worker for the latest dates."]
   },
   {
     code: "P5", kind: "assess",
@@ -968,7 +1011,7 @@ const LINES = [
     ],
     rule: ["只申請日間訓練（綜合職業康復服務中心或展能中心）的申請人，只需填寫第 I、II、VIII 及 IX 部分；申請住宿服務則要完成第 I 至 IX 部分的全部評估。", "Applicants for day training only (IVRSC or DAC) fill in Parts I, II, VIII and IX. Applicants for residential services complete the full assessment, Parts I to IX."],
     keys: [
-      { i: "pin", t: ["可以選擇地區", "You may choose districts"], d: ["日間訓練最多可填 3 個希望的地區或單位，住宿服務最多 5 個；但指定地區或會令輪候時間增加。亦可選「沒有地區選擇」。", "List up to 3 preferred districts or units for day training and up to 5 for residential services, but this may lengthen the wait. “No district preference” is also an option."] },
+      { i: "pin", t: ["可以選擇地區", "You may choose districts"], d: ["日間訓練最多可填 3 個希望的地區或單位，住宿服務最多 5 個；亦可選「沒有地區選擇」。沒有指定地區或單位的申請人，一般輪候時間較短。", "List up to 3 preferred districts or units for day training and up to 5 for residential services, or choose “no district preference”. Applicants who name no district or unit generally wait less."] },
       { i: "clock", t: ["輪候宿舍時，可先上日間訓練", "Day training while waiting for a hostel"], d: ["表格會問：輪候住宿服務期間，是否希望先接受日間訓練服務。", "The form asks whether the applicant wants day training while waiting for residential services."] },
       { i: "building", t: ["可同時申請買位院舍", "Bought-place homes too"], d: ["部分類別（如中度智障人士宿舍、輔助宿舍）可同時申請「私營殘疾人士院舍買位計劃」下的院舍，詳情請問社工。", "For some categories (such as HMMH and supported hostels) you may also apply for homes under the Bought Place Scheme. Ask the social worker."] },
       { i: "users", t: ["照顧時數怎樣計", "How care hours are counted"], d: ["每週照顧時數＝一星期 168 小時，減去孩子在宿舍或日間服務的時間，以及照顧者不用照顧的時間。", "Weekly care hours = 168 hours, minus time in residential or day services and time when the carer does not provide care."] }
@@ -986,24 +1029,47 @@ const LINES = [
   {
     code: "P7", kind: "cos",
     name: ["在學期間獲編配服務：怎樣保留申請日期", "Offered a place while still at school: keeping your application date"], short: ["在學獲編配", "Offer at school"],
-    lead: ["年滿 15 歲便可經康復服務中央轉介系統輪候成人服務。如孩子仍在學時獲編配服務，或暫時未準備好入住宿舍，經學校社工通知社署後，可以暫時不接受編配並保留原來的申請日期。據學校社工經驗，特殊學校家長最常用的是住宿服務的「非活躍」輪候冊（IWL）。", "Applicants can join the CRSRehab waiting list from age 15. If a place is offered while your child is still at school—or if your family is not ready for residential care yet—the school social worker can notify SWD so you can decline for now while keeping the original application date. In the school social worker’s experience, the Inactive Waiting List (IWL) for residential services is the arrangement special school parents use most often."],
-    options: [
-      { i: "school", t: ["接受編配", "Accept the place"], d: ["接受獲編配的日間或住宿服務，按服務單位的安排入讀或入住。", "Take the day or residential place offered and start as the unit arranges."] },
-      { i: "hourglass", t: ["住宿及配對服務：轉入「非活躍」輪候冊（IWL）", "Residential & paired services: Inactive Waiting List (IWL)"], d: ["只適用於住宿服務（包括日間及住宿配對服務）。社署以表格 4A 確認後，申請轉入「非活躍」輪候冊並保留原申請日期，期間不會獲編配宿位。", "Applies to residential care only (including paired day-and-residential applications). Confirmed on Form 4A, the application moves to the Inactive Waiting List with the original date kept and no residential offer meanwhile."] },
-      { i: "pause", t: ["日間服務：暫時凍結申請（繼續學業 COS）", "Day services: temporarily freeze (COS)"], d: ["只適用於日間康復服務（DAC／IVRSC）。如在學期間獲編配，經社工通知社署後可暫時保留原申請日期，詳見下方補充。", "Applies to day rehabilitation services (DAC / IVRSC) only. If offered while still at school, the social worker can request to hold the original date—see the brief note below."] },
-      { i: "alert", t: ["未經以上安排而拒絕", "Declining without these"], d: ["如拒絕符合所選地區或中心的編配，又沒有辦妥上述安排，申請會被刪除；日後重新申請，申請日期重新計算。", "If you decline a place matching your stated preferences without these arrangements, the application is removed and any future application starts from a new date."] }
+    lead: ["孩子仍在學時獲編配成人服務，可經學校社工通知社署，暫時不接受編配，並保留原來的申請日期。日間服務與住宿服務的做法不同，請先按孩子的情況選擇。", "If an adult service is offered while your child is still at school, the school social worker can notify SWD so that you decline for now and keep the original application date. Day and residential services work differently, so choose your child’s situation first."],
+    warn: ["請不要自行拒絕編配。如拒絕符合所選地區或中心的編配，又沒有辦妥以下安排，申請會被刪除，日後重新申請便要重新計算申請日期。收到通知後，請盡快聯絡學校社工（社工須在 3 星期內回覆社署）。", "Do not decline an offer on your own. If you decline a place that matches your chosen district or centre without the arrangements below, the application is removed and a new one starts from a new date. Contact the school social worker as soon as you hear (they must reply to SWD within 3 weeks)."],
+    ask: ["孩子獲編配的是哪一類服務？", "Which kind of service was offered?"],
+    paths: [
+      { k: "day", i: "sun", t: ["日間服務", "Day service"], s: ["展能中心、綜合職業康復服務中心", "DAC or IVRSC"],
+        cards: [
+          { i: "school", t: ["接受編配", "Accept the place"], d: ["按服務單位的安排開始使用服務。", "Start the service as the unit arranges."] },
+          { i: "pause", t: ["申請「繼續學業（COS）」", "Apply for Continuation of Study (COS)"], d: ["暫時凍結這項日間服務的申請，並保留原來的申請日期，讓孩子先完成學業。只適用於日間服務。", "Freezes this day-service application for now and keeps the original date, so your child can finish school. For day services only."] }
+        ],
+        steps: [
+          { t: ["通知學校社工", "Tell the social worker"], d: ["收到編配通知後，盡快表明孩子仍在學。", "Say your child is still at school as soon as the offer arrives."] },
+          { t: ["社工向社署申請", "They apply to SWD"], d: ["在 3 星期內提出，並由社署書面確認。", "Within 3 weeks; SWD confirms in writing."] },
+          { t: ["離校前重新啟動", "Reactivate before leaving"], d: ["在核准期限完結前，經社工重新啟動申請。", "Through the social worker, before the approved period ends."] }
+        ],
+        warn: ["重要期限：必須在離校或核准期限完結前，經社工重新啟動申請。逾期沒有重新啟動，系統會自動刪除申請，原來的申請日期不會保留。", "Key deadline: reactivate through the social worker before your child leaves school or the approved period ends. Otherwise the system removes the application automatically and the original date is lost."],
+        info: ["「繼續學業（COS）」是社署輪候系統的安排；「延長修業年期（EoS）」是教育局及學校的學制安排，兩者不同。獲學校批准延長修業年期的學生，社署亦給予相若的安排。", "COS is an arrangement of SWD’s waiting system; Extension of Years of Study (EoS) is an EDB and school arrangement. They are different, but students granted EoS receive a similar arrangement from SWD."] },
+      { k: "res", i: "home", t: ["住宿服務", "Residential service"], s: ["宿舍，或日間與住宿配對服務", "Hostel, or paired day and residential"],
+        cards: [
+          { i: "home", t: ["接受編配", "Accept the place"], d: ["按宿舍的安排入住。", "Move in as the hostel arranges."] },
+          { i: "hourglass", t: ["轉入「非活躍」輪候冊（IWL）", "Move to the Inactive Waiting List (IWL)"], d: ["保留原來的申請日期，期間不會獲編配宿位。適用於仍在學，或家人暫時仍能照顧的申請人。只適用於住宿服務。", "Keeps the original date, with no residential offer meanwhile. For applicants still at school, or whose family can still care for them. For residential services only."] }
+        ],
+        note: ["據學校社工經驗，這是特殊學校家長最常用的安排。", "In our school social worker’s experience, this is the arrangement special school parents use most often."],
+        steps: [
+          { t: ["通知學校社工", "Tell the social worker"], d: ["獲編配後 3 星期內回覆；未獲編配時，亦可隨時申請轉入。", "Reply within 3 weeks of an offer; you can also ask to move at any other time."] },
+          { t: ["每年檢視一次", "Yearly review"], d: ["社工與家長確認繼續留在「非活躍」輪候冊，還是返回「活躍」輪候冊。", "The social worker checks whether to stay inactive or return to the active list."] },
+          { t: ["準備好才返回", "Return when ready"], d: ["按原來的申請日期繼續輪候，但仍須等候合適宿位。", "Queue again with the original date, but you still wait for a suitable place."] }
+        ],
+        warn: ["每位申請人一般只可轉入及轉出「非活躍」輪候冊一次（住院等特殊情況除外）。返回「活躍」輪候冊前，應已準備好接受編配。", "Each applicant can normally move in and out of the inactive list only once (except special cases such as hospitalisation). Be ready to accept a place before returning to the active list."],
+        checks: [
+          ["留在「非活躍」輪候冊沒有時間限制。", "There is no time limit on staying inactive."],
+          ["申請了配對服務，亦可先接受日間訓練，並把配對申請留在「非活躍」輪候冊。", "If you applied for paired services, you can take up day training first and keep the paired application inactive."],
+          ["不適用於現正使用資助住宿服務的人士。", "Not for people already using subvented residential services."]
+        ] }
     ],
-    iwl: [
-      ["適用情況：在學期間獲編配住宿服務（或日間及住宿配對服務），或不在學但家人暫時仍能照顧、未準備好入住時，可經轉介社工通知社署（收到編配通知後 3 星期內以表格 7 回覆；未獲編配時，亦可隨時以表格 3 申請），轉入「非活躍」輪候冊並保留原來的申請日期。", "When it applies: if a residential (or paired day-and-residential) place is offered while at school, or if the family can still care for your child at home for now, the referring social worker can notify SWD (within 3 weeks of a placement offer via Form 7, or at any other time via Form 3) to move the application to the Inactive Waiting List while keeping the original date."],
-      ["每年覆檢：在「非活躍」輪候冊期間，系統不會編配宿位；轉介社工每年檢視一次，確認繼續留在「非活躍」輪候冊，還是返回「活躍」輪候冊。", "Annual review: no residential place is offered while on the inactive list. The social worker reviews the case once a year to confirm whether to stay inactive or return to the active list."],
-      ["日後重新啟動：準備好入住時，由轉介社工提交表格 3（連同所需健康或家庭狀況評估），即可返回「活躍」輪候冊，並按原來的申請日期輪候編配。", "Returning to the active list: when ready for residential care, the social worker submits Form 3 (with updated health or family assessment as needed) to return to the active list using the original application date."],
-      ["配對服務先接受日間訓練：如原申請「日間及住宿配對服務」，希望先獲編配日間訓練同時保留配對申請於「非活躍」輪候冊，轉介社工可提交表格 3 及所需評估報告作出安排（程序手冊第 3.4 段）。", "Paired services (day place first): if you applied for paired day and residential services and wish to take up day training first while keeping the paired application on the inactive list, the social worker can submit Form 3 with the required reports (Manual, para. 3.4)."],
-      ["次數與期限：每位申請人一般只可轉入及轉出「非活躍」輪候冊一次（住院等特殊情況除外）；留在「非活躍」輪候冊沒有時間限制，返回「活躍」輪候冊時應已準備好接受編配。", "Limit and duration: each applicant can normally move to and from the inactive list once only (except special cases such as hospitalisation). There is no time limit on staying inactive, and you should be ready to accept a place when returning to the active list."],
-      ["不適用於現正使用資助住宿服務的人士。", "Not applicable to existing users of subvented residential care units."]
+    staff: [
+      ["日間服務（COS）：收到編配通知後 3 星期內向社署提出，社署以表格 4 確認；核准期限完結前須重新啟動申請。", "Day services (COS): apply to SWD within 3 weeks of the offer; SWD confirms on Form 4; reactivate before the approved period ends."],
+      ["住宿服務（IWL）：獲編配時，3 星期內以表格 7 回覆；未獲編配時，可隨時以表格 3 申請；社署以表格 4A 確認。", "Residential services (IWL): reply on Form 7 within 3 weeks of an offer, or apply on Form 3 at any other time; SWD confirms on Form 4A."],
+      ["返回「活躍」輪候冊：提交表格 3，連同所需的健康或家庭狀況評估。", "Returning to the active list: submit Form 3 with the health or family assessment required."],
+      ["配對服務先接受日間訓練：提交表格 3 及所需評估報告（程序手冊第 3.4 段）。", "Paired services, day place first: submit Form 3 with the required reports (Manual, para. 3.4)."],
+      ["依據：《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）第 2.12–2.17、2.22、2.24、2.36–2.37、3.1–3.4 段；表格 7（2025 年 9 月修訂）；社署回覆（經學校社工查詢，2026 年 12 月）。", "Basis: SWD CRSRehab Manual of Procedures (revised May 2026), paras. 2.12–2.17, 2.22, 2.24, 2.36–2.37, 3.1–3.4; Form 7 (revised 09/2025); SWD’s reply via the school social worker (December 2026)."]
     ],
-    cosBrief: ["如學生仍在學時獲編配日間康復服務（展能中心 DAC 或綜合職業康復服務中心 IVRSC），學校社工可於收到編配通知後 3 星期內向社署申請「繼續學業（COS）」，暫時凍結該項日間申請並保留原來的申請日期（社署以表格 4 確認）。獲學校批准「延長修業年期（EoS）」的學生，社署亦給予相若的安排。注意：「繼續學業」是社署輪候系統的安排；「延長修業年期」是教育局及學校的學制安排，兩者不同。實際表格及手續交由學校社工跟進即可。", "If a day rehabilitation place (DAC or IVRSC) is offered while your child is still at school, the school social worker can apply to SWD for Continuation of Study (COS) within 3 weeks of the offer. This temporarily freezes the day application and keeps the original date (confirmed on Form 4). Students granted Extension of Years of Study (EoS) by their school receive a similar arrangement from SWD. Note: COS is an arrangement of SWD’s waiting system, while EoS is an EDB and school arrangement about years of study; the two are different. The school social worker will handle the forms."],
-    cosWarn: ["重要提醒：「繼續學業（COS）」只適用於日間康復服務，且必須在離校／核准期限完結前經社工向系統重新啟動申請；如逾期未有重新啟動，系統會自動刪除申請，原來的申請日期不會保留。", "Important: Continuation of Study (COS) applies to day rehabilitation services only, and must be reactivated through the social worker before the approved study period ends—otherwise the application is automatically removed and the original date is lost."],
-    note: ["資料來源：社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）第 2.12–2.17、2.22、2.24、2.36–2.37、3.1–3.4 段；表格 7（2025 年 9 月修訂）；社署回覆（經學校社工查詢，2026 年 12 月）。實際做法以學校社工及社署最新指引為準。", "Sources: SWD CRSRehab Manual of Procedures (revised May 2026), paras. 2.12–2.17, 2.22, 2.24, 2.36–2.37, 3.1–3.4; Form 7 (revised 09/2025); SWD’s reply via the school social worker (December 2026). Follow the school social worker and SWD’s latest guidance."],
     more: SWD("cat_crsrehab/centralref/")
   },
   {
@@ -1035,7 +1101,7 @@ const LINES = [
         { ul: [["定期與轉介社工保持聯絡；家庭情況或照顧安排有重大變化，須盡快通知社工更新 CRSRehab 資料。", "Keep in regular contact with the referring social worker, and report major changes in family or care arrangements so CRSRehab records are updated."], ["可透過社署網站查閱輪候冊的最新編配日期，掌握輪候進度。", "Check the latest allocation dates on the SWD website to see how the wait is progressing."], ["同時善用地區支援中心、日間暫顧及家居支援等社區服務，維持輪候期間的日常支援。", "Use community services such as District Support Centres, day respite and home support while you wait."]] }
       ] },
       { q: ["服務轉介可以轉換嗎？", "Can services be transferred or changed?"], a: [
-        { ul: [["CRSRehab 允許在不同服務之間轉換（如由展能中心轉至綜合職業康復服務中心），但必須有相關專業評估及社署同意。", "CRSRehab allows transfers between services (e.g. from a DAC to an IVRSC), with a professional assessment and SWD approval."], ["若學生能力有所改變，社工可提出「更改服務需求」或「轉介其他服務」申請，並盡量保留原有申請日期。", "If your child’s ability changes, the social worker can request a “change of service needs” or “referral to another service”, trying to keep the original application date."]] },
+        { ul: [["CRSRehab 允許在不同服務之間轉換（如由展能中心轉至綜合職業康復服務中心），但必須有相關專業評估及社署同意。", "CRSRehab allows transfers between services (e.g. from a DAC to an IVRSC), with a professional assessment and SWD approval."], ["若學生能力有所改變，社工可提出「更改服務需求」或「轉介其他服務」申請，日間訓練、職業康復及住宿服務之間的轉換，會保留原來的申請日期（程序手冊第 2.10 段）。", "If your child’s ability changes, the social worker can request a “change of service needs” or “referral to another service”, and the original application date is kept for changes among day, vocational and residential services (Manual, para. 2.10)."]] },
         { tip: ["由綜合職業康復服務中心（IVRSC）學員或輪候人士嘗試輔助就業培訓（SET），設有「3 個月後備機制」（Fallback System），如不適合可申請重返原中心或保留原申請日期（見 D5）。", "For IVRSC users or waitlistees trying Supported Employment Training (SET), SWD has a 3-month “Fallback System” allowing readmission or keeping the original IVRSC waiting date if unsuitable (see D5)."] }
       ] },
       { q: ["獲編配服務單位後感到不滿意，可以拒絕或轉換嗎？", "Can we decline or change an allocated service?"], a: [
@@ -1047,12 +1113,12 @@ const LINES = [
         ["一般申請按申請日期先後輪候。如申請人出現緊急而嚴重的照顧需要，轉介社工可向社署提出「優先編配」申請，由社署按個別情況審批。日間服務及住宿服務均設有優先編配。", "Applications are normally served in date order. If there is an urgent and serious care need, the referring social worker can apply to SWD for priority placement, which SWD considers case by case. It exists for both day and residential services."],
         { ul: [["主要照顧者離世、患重病或需長期住院，家中再無其他人可以照顧", "The main carer has died, is seriously ill or in long-term hospital care, with no one else at home to care"], ["照顧者身心狀況急劇轉差，已無法應付日常照顧", "The carer’s health has suddenly worsened and daily care is no longer possible"], ["申請人在家中受虐或被疏忽照顧", "The applicant is abused or neglected at home"], ["家庭突然失去居所", "The family suddenly loses its home"]] },
         ["申請方法：由轉介社工了解家庭情況後提出，並附上證明文件，例如醫生證明、住院紀錄或相關報告。家庭情況一有變化，應盡快主動通知社工。", "How: the social worker applies after understanding the family situation, with supporting documents such as a medical certificate or hospital records. Tell the social worker as soon as things change."],
-        { warn: ["優先編配是為嚴重危機而設的安全網，並非一般縮短輪候的途徑，宜及早正常登記輪候。獲批不等於即時有位；一般不接受地區選擇，子女或會獲編配到離家較遠的單位。", "Priority placement is a safety net for serious crises, not a way to shorten the wait, so register early in the normal way. Approval does not mean a place at once, and district preference is generally not accepted."] },
+        { warn: ["優先編配是為嚴重危機而設的安全網，並非一般縮短輪候的途徑，宜及早正常登記輪候。獲批不等於即時有位；一般不接受地區選擇，子女或會獲編配到離家較遠的單位。如拒絕優先編配，申請一般會即時從輪候冊刪除，所以申請前要先想清楚。", "Priority placement is a safety net for serious crises, not a way to shorten the wait, so register early in the normal way. Approval does not mean a place at once, and district preference is generally not accepted. If a priority offer is refused, the application is generally removed from the waiting list at once, so think it through before applying."] },
         { tip: ["等候期間如有短期照顧需要，可經社工申請住宿暫顧服務（每次一般不超過連續 14 天，特殊情況可延長至 42 天）。", "If short-term care is needed meanwhile, residential respite can be arranged through the social worker (normally up to 14 consecutive days, up to 42 days in special cases)."] }
       ] },
       { q: ["可以選擇地區嗎？", "Can we choose the district?"], a: [
-        ["日間服務一般優先按居住地區編配；住宿服務是全港性編配，可以指定希望的地區。", "Day services are generally allocated by home district first; residential services are allocated territory-wide and you may state preferred districts."],
-        ["申請表上，日間訓練最多可填 3 個地區或單位，住宿服務最多 5 個；指定地區或會令輪候時間增加。跨區有時可較快獲派，但要權衡交通距離。", "On the form you can list up to 3 districts or units for day training and up to 5 for residential services; this may lengthen the wait. Another district may come sooner, but weigh the travel."]
+        ["可以。如沒有指定地區或中心，日間服務會按居住地區編配；住宿服務則會隨機編配至有空缺的中心。", "Yes. If you name no district or centre, day places are allocated by home district, and residential places at random to a centre with a vacancy."],
+        ["申請表上，日間訓練最多可填 3 個地區或單位，住宿服務最多 5 個。沒有指定選擇的申請人，一般輪候時間較短；選擇愈少、愈具體（例如只選一間中心），可能要等得愈久。輪候期間可以更改地區意願，未獲編配前更改，不影響申請日期。如願意接受較遠的地區，請同時考慮每天的車程。", "On the form you can list up to 3 districts or units for day training and up to 5 for residential services. Applicants who name no choice generally wait less; the fewer and more specific your choices (such as one centre only), the longer the wait may be. You may change your location preference while waiting; before a place is offered, this does not affect the application date. If you accept a farther district, think about the daily journey too."]
       ] }
     ],
     more: SWD("cat_crsrehab/centralref/")
@@ -1065,12 +1131,12 @@ const LINES = [
   nav: ["考慮綫", "Factors"],
   kicker: ["第 2 章 · 考慮綫", "Chapter 2 · Key Factors Line"],
   title: ["家長應考慮的六大關鍵因素", "Six key factors for parents"],
-  intro: ["為中度智障子女選擇合適的離校出路，是一項需要周詳考慮的決定，不只關乎畢業後的即時安排，也影響子女長遠的發展與生活質素。這是一條環綫：六個因素互相影響，沒有標準答案，可以當作與社工傾談時的清單，逐站一起傾。", "Choosing a post-school pathway for a child with moderate intellectual disability needs careful thought. It affects not only the arrangements right after graduation but also long-term development and quality of life. This is a loop: the six factors affect each other and there is no single right answer. Use them as a checklist with the social worker, one stop at a time."],
+  intro: ["為中度智障子女選擇合適的離校出路，是一項需要周詳考慮的決定，不只關乎畢業後的即時安排，也影響子女長遠的發展與生活質素。這是一條環綫：六個因素互相影響，沒有標準答案，可以當作與社工商討時的清單，逐項討論。", "Choosing a post-school pathway for a child with moderate intellectual disability needs careful thought. It affects not only the arrangements right after graduation but also long-term development and quality of life. This is a loop: the six factors affect each other and there is no single right answer. Use them as a checklist with the social worker, one stop at a time."],
   stations: [
   { code: "F1", kind: "factor", i: "chart", name: ["子女的能力評估", "Your child’s abilities"], short: ["孩子能力", "Abilities"],
     lead: ["了解子女在不同範疇的能力水平，將直接決定符合哪一類服務的申請資格。", "Understanding your child’s abilities in different areas directly decides which services they qualify for."],
     points: [
-      { i: "file", t: ["評估結果", "Assessment results"], d: ["申請 CRSRehab 的服務需接受評估；報讀展亮技能發展中心則需參與「展亮職業評估服務」，職評結果為入讀的前設條件之一。", "CRSRehab services require an assessment; SHINE requires its Vocational Assessment Service, whose results are a condition for admission."] },
+      { i: "file", t: ["評估結果", "Assessment results"], d: ["申請 CRSRehab 的住宿服務，須接受住宿服務評估；申請日間服務，則要按智障程度提交所需報告（見 P8 問題 2）。報讀展亮技能發展中心則需參與「展亮職業評估服務」，職評結果為入讀的前設條件之一。", "Residential services under CRSRehab need the residential assessment; day services need reports according to the level of intellectual disability (see P8, question 2). SHINE requires its Vocational Assessment Service, whose results are a condition for admission."] },
       { i: "user", t: ["自理能力", "Self-care"], d: ["評估進食、如廁、穿衣及梳洗等獨立程度。具基本自理能力者較適合日間職業康復訓練；需高度協助者則較適合展能中心或嚴重智障人士宿舍。", "How independently your child eats, uses the toilet, dresses and grooms. Basic self-care may suit day vocational rehabilitation; a high need for help may point to a DAC or HSMH."] },
       { i: "users", t: ["社交能力與情緒行為", "Social skills & emotions"], d: ["子女能否與他人和平共處？若有挑戰性行為，申請時應特別註明，以安排行為治療支援。", "Can your child get along with others? Note any challenging behaviour when applying, so behaviour support can be arranged."] },
       { i: "tool", t: ["工作技能與耐力", "Work skills & stamina"], d: ["能否理解簡單指令？專注力能維持多久？這有助判斷適合職業訓練，還是以生活技能訓練為主的服務。", "Can they follow simple instructions? How long can they concentrate? This helps decide between vocational training and living-skills services."] }
@@ -1081,7 +1147,7 @@ const LINES = [
     points: [
       { i: "heart", t: ["照顧者年齡與健康", "Carer’s age and health"], d: ["照顧者是否年事已高或患有長期病患？高齡或健康欠佳的照顧者，申請住宿服務時會被視為有較高風險，有助評估服務的迫切性。", "Is the carer elderly or chronically ill? Older or less healthy carers are seen as higher risk, which helps show how urgent the need is."] },
       { i: "partner", t: ["照顧壓力與支援網絡", "Caregiving stress and support"], d: ["家中是否有其他成員能分擔照顧？缺乏支援網絡的家庭往往承受極高壓力，是評估的重要一環。", "Can others in the family share the care? Families without support face very high pressure, an important part of the assessment."] },
-      { i: "clock", t: ["實際照顧時數", "Actual hours of care"], d: ["若照顧者需全職工作，子女離校後日間無人看管，這是申請日間或住宿服務的有力理據。", "If the carer works full-time and no one can look after your child by day, this is strong grounds for day or residential services."] }
+      { i: "clock", t: ["實際照顧時數", "Actual hours of care"], d: ["若照顧者需全職工作，子女離校後日間無人看管，應如實告訴社工，這是評估住宿服務需要時會考慮的資料。", "If the carer works full-time and no one can look after your child by day, tell the social worker, as this is considered when residential need is assessed."] }
     ],
     tip: ["照顧壓力大時，可致電照顧者支援專線 182 183（24 小時，社工接聽），見 C5。", "When caring gets hard, call the Carer Support Hotline 182 183 (24 hours, social workers); see C5."],
     ask: ["如果家中照顧能力突然下降，有甚麼短期支援或緊急安排可以先準備？", "If our caring capacity suddenly drops, what short-term support or emergency arrangements can we prepare?"] },
@@ -1096,8 +1162,8 @@ const LINES = [
   { code: "F4", kind: "factor", i: "coin", name: ["家庭經濟狀況與資源", "Family finances and resources"], short: ["經濟資源", "Finances"],
     lead: ["不同類型的服務會有不同的開支，家長需評估家庭的財政承擔能力。", "Different services bring different costs, so families need to think about what they can afford."],
     points: [
-      { i: "bank", t: ["政府資助的服務", "Government-subsidised services"], d: ["展能中心服務免費（個別中心或收膳食／雜費）；津貼宿舍按社署標準收費（每月約 $1,481 至 $1,871），較私營院舍低廉，但輪候時間通常較長，需盡早申請。", "DACs are free (some charge for meals or sundries); subsidised hostels charge SWD standard fees (about $1,481–$1,871 a month), lower than private homes, but waits are long, so apply early."] },
-      { i: "building", t: ["自負盈虧及私營院舍", "Self-financing and private homes"], d: ["若經濟許可，可考慮非政府機構的「自負盈虧」或私營院舍，輪候時間較短，甚至可即時入住，但月費較高。", "If finances allow, consider NGO self-financing services or private homes: shorter waits, sometimes immediate, but higher monthly fees."] },
+      { i: "bank", t: ["政府資助的服務", "Government-subsidised services"], d: ["展能中心服務免費（個別中心或收膳食／雜費）；資助宿舍的收費由政府釐定（金額見 R1、R2、R3），一般較私營院舍低，但輪候時間較長，宜盡早申請。", "DACs are free (some charge for meals or sundries); subsidised hostel fees are set by the Government (see R1, R2 and R3) and are usually lower than private homes, but waits are long, so apply early."] },
+      { i: "building", t: ["自負盈虧及私營院舍", "Self-financing and private homes"], d: ["若經濟許可，可考慮非政府機構的「自負盈虧」或私營院舍，輪候時間較短，視乎空缺，但月費較高。", "If finances allow, consider NGO self-financing services or private homes: shorter waits, subject to vacancies, but higher monthly fees."] },
       { i: "coin", t: ["經濟援助資格", "Financial help"], d: ["了解家庭是否符合申請「傷殘津貼」、「綜援」或其他補助金的資格，減輕長期經濟負擔（見 A2）。", "Check whether the family qualifies for Disability Allowance, CSSA or other help to ease long-term costs (see A2)."] }
     ],
     ask: ["除了月費，還要預留交通、膳食或雜費嗎？", "Besides the monthly fee, should we budget for transport, meals or sundries?"] },
@@ -1105,14 +1171,14 @@ const LINES = [
     lead: ["服務單位的地點直接影響子女的通勤與家長的接送安排，是很實際的考量。", "Where a service is located affects your child’s daily travel and your pick-up arrangements, a very practical point."],
     points: [
       { i: "clock", t: ["往返時間", "Travel time"], d: ["每日長途跋涉可能令子女疲累，影響情緒與訓練表現，建議優先選擇鄰近居住地區的單位。", "Long daily journeys can tire your child and affect mood and training, so units near home are best."] },
-      { i: "wheel", t: ["交通配套", "Transport support"], d: ["有沒有復康巴士接送？若需自行乘搭公共交通，路線是否方便直達？對行動不便的子女，無障礙交通更是必須考慮。", "Is there a rehab bus? If public transport is needed, is the route direct? For children with mobility needs, accessible transport is essential."] },
-      { i: "scale", t: ["跨區選擇的取捨", "Cross-district trade-offs"], d: ["有時跨區申請可較快獲得服務，但需權衡「提早獲得服務」與「長途交通不便」，沒有絕對的對錯。", "Another district can sometimes mean an earlier place, but weigh earlier service against long travel. There is no absolute right or wrong."] }
+      { i: "wheel", t: ["交通配套", "Transport support"], d: ["中心有沒有提供接送？若需自行乘搭公共交通，路線是否方便直達？對行動不便的子女，無障礙交通更是必須考慮。", "Does the centre provide transport? If public transport is needed, is the route direct? For children with mobility needs, accessible transport is essential."] },
+      { i: "scale", t: ["跨區選擇的取捨", "Cross-district trade-offs"], d: ["沒有指定地區或中心的申請人，一般輪候時間較短；只選一間中心，可能要等得較久。但接受較遠的單位，每天的車程會較長，要兩者衡量（詳見 P8 問題 8）。", "Applicants who name no district or centre generally wait less; choosing only one centre may mean a longer wait. But a farther unit means a longer journey every day, so weigh the two (see P8, question 8)."] }
     ],
     ask: ["如果獲派較遠的地區，我們可以接受多長的車程？有沒有其他交通支援？", "If we are offered a farther district, how long a journey can we manage, and is other transport support available?"] },
   { code: "F6", kind: "factor", i: "trend", name: ["長遠規劃考量", "Long-term planning"], short: ["長遠規劃", "Long term"],
     lead: ["規劃不應只看眼前，更要未雨綢繆，為子女的下半生作打算。", "Planning should look beyond today and prepare for the rest of your child’s life."],
     points: [
-      { i: "heart", t: ["照顧者老齡化（雙老家庭）", "Ageing carers"], d: ["隨着家長年紀漸長，體力與能力終會下降。建議及早為子女輪候住宿服務；即使目前未必需要入住，可先選擇「非活躍」輪候，確保日後有安全網承托。", "As parents age, strength declines. Join the residential waiting list early; even if a place is not needed now, “inactive” waiting keeps a safety net ready."] },
+      { i: "heart", t: ["照顧者老齡化（雙老家庭）", "Ageing carers"], d: ["隨着家長年紀漸長，體力與能力終會下降。建議及早為子女輪候住宿服務；即使目前未必需要入住，可先轉入「非活躍」輪候冊，保留原來的申請日期；日後返回「活躍」輪候冊後，仍須等候宿位。", "As parents age, strength declines. Join the residential waiting list early; even if a place is not needed now, the Inactive Waiting List keeps your original date; after returning to the active list you still wait for a place."] },
       { i: "trend", t: ["子女的持續發展需要", "Ongoing development"], d: ["子女的能力會隨年齡和訓練而改變。選擇服務時，可考慮機構是否提供多元化的服務階梯（如同時設有展能中心與宿舍），方便日後在同一機構內轉換。", "Abilities change with age and training. Consider organisations with a range of services (e.g. a DAC with a hostel), so moves within the same organisation are easier later."] },
       { i: "partner", t: ["未來支援網絡", "Future support network"], d: ["除了父母，也要逐步建立親友、社區中心、服務機構和學校社工之間的支援網絡。", "Beyond parents, gradually build a network of relatives, community centres, service providers and the school social worker."] },
       { i: "shield", t: ["特殊需要信託", "Special Needs Trust"], d: ["由社會福利署署長法團擔任受託人，讓家長離世後，遺下的財產繼續用於照顧子女的長遠生活需要（見 A3）。", "With the Director of Social Welfare Incorporated as trustee, money parents leave keeps paying for their child’s long-term needs (see A3)."] }
@@ -1142,10 +1208,11 @@ const LINES = [
       { i: "music", t: ["康樂及社交活動", "Recreation & social"], d: ["體能活動、音樂、美藝、節日慶祝及社區外出，豐富生活及擴闊社交圈子。", "Physical activities, music, arts, festivals and outings to enrich life and widen social circles."] }
     ],
     apply: ["經社工轉介至社署康復服務中央轉介系統（CRSRehab）", "Referred by a social worker to SWD’s CRSRehab"],
-    fee: ["全免（個別中心或收膳食／雜費）", "Free (some centres charge for meals / sundries)"],
+    fee: ["訓練全免。個別中心或收膳食費、雜費；使用中心交通服務的認可收費為每月 $176（截至 2025 年 9 月 1 日），是否提供接送請向中心查詢。", "Training is free. Some centres charge for meals and sundries; the approved charge for centre transport is $176 a month (as at 1 September 2025). Ask the centre whether transport is available."],
     wait: ["平均輪候時間（2025-26 年度）：32 個月，約 2 年 8 個月。", "Average wait (2025-26): 32 months, about 2 years 8 months."],
     tip: ["部分展能中心另設「延展照顧計劃」，為年長或健康轉差的學員，提供較柔性、以照顧及社交為主的日間服務。", "Some DACs run an Extended Care Programme: gentler, care- and social-focused day services for older or less healthy members."],
-    more: SWD("cat_vocatdaytrain/dayactivit/")
+    more: SWD("cat_vocatdaytrain/dayactivit/"),
+    om: { yes: ["15 歲或以上、中度至嚴重智障，需要日間照顧及生活技能訓練的人士", "People aged 15+ with moderate to severe intellectual disability who need day care and living-skills training"], no: ["需要長期臥床或療養照顧，或有嚴重攻擊行為的人士", "People who need long-term bed or nursing care, or who have severe aggressive behaviour"], next: ["與學校社工商討，並安排參觀。年滿 15 歲便可登記輪候（見 P4）。", "Talk with the school social worker and arrange a visit. You can register from age 15 (see P4)."] }
   },
   {
     code: "D2", abbr: "IVRSC", route: "crs",
@@ -1172,11 +1239,13 @@ const LINES = [
     qa: [
       { q: ["申請要面試或考試嗎？", "Is there an interview or test?"], a: [["中心收到轉介後，一般會約見申請人，安排工作測試及短期試工，評估是否適合服務。", "After a referral, the centre usually meets the applicant and arranges a work test and a short work trial to see whether the service suits them."]] },
       { q: ["有沒有車接送？", "Is transport provided?"], a: [["一般不提供接送服務。個別位置較偏遠的中心或設接駁車，亦有家長自行安排保姆車。所以在學時宜讓孩子練習乘搭公共交通。", "Usually not. A few remote centres run a shuttle, and some parents arrange a private school bus. That is why practising public transport while at school matters."]] },
-      { q: ["學員有沒有人工？", "Are trainees paid?"], a: [["中心與學員沒有僱傭關係，所以不發薪金；但一般會按出勤及工作表現發放獎勵金或訓練津貼。", "There is no employment relationship, so no wage is paid, but centres usually give an incentive or training allowance based on attendance and performance."]] },
+      { q: ["學員會收到薪金嗎？", "Are trainees paid?"], a: [["中心與學員沒有僱傭關係，所以不發薪金；但一般會按出勤及工作表現發放獎勵金或訓練津貼。", "There is no employment relationship, so no wage is paid, but centres usually give an incentive or training allowance based on attendance and performance."]] },
       { q: ["我們是綜援家庭，津貼會影響綜援嗎？", "We receive CSSA. Does the allowance affect it?"], a: [["如訓練津貼超過綜援的豁免額，綜援金額或會被扣減，詳情可向社署社會保障辦事處查詢。", "If the training allowance is above the CSSA disregarded amount, CSSA may be reduced. Ask the SWD social security field unit for details."]] },
       { q: ["有沒有退休年齡？", "Is there a retirement age?"], a: [["一般沒有退休年齡；只要情況合適，年長學員亦可繼續使用服務。年長或工作能力下降的學員，可參加職業康復延展計劃。", "Generally no. Older members can continue if suitable, and those whose work ability declines can join the extended programme."]] }
     ],
-    more: SWD("cat_vocatdaytrain/intivrsc/")
+    more: SWD("cat_vocatdaytrain/intivrsc/"),
+    om: { yes: ["15 歲或以上、有基本工作潛能，需要支援及職業訓練的人士", "People aged 15+ with basic work potential who need support and vocational training"], no: ["以照顧需要為主、未能受惠於職業訓練的人士，可考慮展能中心（D1）", "Those who mainly need care and cannot benefit from vocational training may consider a DAC (D1)"], next: ["與學校社工商討，並安排參觀。年滿 15 歲便可登記輪候（見 P4）。", "Talk with the school social worker and arrange a visit. You can register from age 15 (see P4)."], apply: ["由社工轉介至 CRSRehab 輪候；輔助就業服務可直接向單位申請", "Social worker refers to CRSRehab; supported employment can be applied for directly"], fee: ["全免", "Free"] },
+    chipT: ["展開：訓練單元例子", "More: examples of training units"]
   },
   {
     code: "D3", abbr: "IVTC-Day", route: "dir",
@@ -1192,6 +1261,7 @@ const LINES = [
     centres: [
       {
         t: ["匡智松嶺綜合職業訓練中心", "Hong Chi Pinehill IVTC"],
+        sum: ["設 12 項職業訓練課程，涵蓋酒店款待、市場營銷、創意媒體及院舍、學校、園藝助理等。","12 vocational courses in hospitality, marketing, creative media, and hostel, school and gardening work."],
         s: ["大埔區 · 1976 年成立 · 附設宿舍（170 個宿位，住宿年期有時限）", "Tai Po · Est. 1976 · With hostel (170 places, time-limited stay)"],
         groups: [
           { g: ["體藝及媒體創作", "Sports, Art & Creativity"], c: [["陶藝設計", "Ceramic Design"], ["辦公室與多媒體創作實務（含 AI 及 Apps 應用）", "Office & Multi-media Practice (incl. AI & Apps)"]] },
@@ -1207,6 +1277,7 @@ const LINES = [
       },
       {
         t: ["明愛樂務綜合職業訓練中心", "Caritas Lok Mo IVTC"],
+        sum: ["設必修及選修單元，涵蓋飲食、服務、商業、物流、資訊科技及藝術等範疇。","Compulsory and elective modules in F&B, services, commerce, logistics, IT and arts."],
         s: ["九龍城區 · 三年全日制（140 個名額）· 9 項必修單元＋7 大範疇 38 項選修單元", "Kowloon City · 3-year full-time (140 places) · 9 compulsory + 38 elective modules across 7 areas"],
         groups: [
           { g: ["每年必修單元（9 項）", "Annual compulsory modules (9)"], c: [["個人成長", "Personal growth"], ["實用普通話", "Practical Putonghua"], ["實用英語", "Practical English"], ["實用數學", "Practical maths"], ["體適能", "Physical fitness"], ["實用清潔", "Practical cleaning"], ["資訊科技", "IT"], ["形象與儀容", "Image & grooming"], ["顧客服務技巧", "Customer service"]] },
@@ -1215,7 +1286,7 @@ const LINES = [
         notes: [
           ["銜接與認證：部分課程（如烘焙、廚務、酒店房務）表現良好可銜接資歷架構課程；「基礎保安服務」表現良好可獲推薦自費修讀兩天 QAS 課程以申請保安人員許可證。", "Articulation: top performers in selected modules (e.g. bakery, kitchen, housekeeping) may progress to QF courses; Basic Security trainees may be recommended for a self-funded 2-day QAS course for a Security Personnel Permit."],
           ["就業導航服務（社署資助，免費）：名額 30 個、為期 2 年全日制，設 4 項企業掛鈎訓練（樂園款待及支援助理、餐飲服務、物流實務、洗衣實務）及生活科技等，並提供不少於 6 個月就業跟進（可轉介或自行申請）。", "Employment Navigation Service (SWD-subvented, free): 30 places, 2-year full-time programme with 4 enterprise-linked trades (theme park hospitality, catering, logistics, laundry) plus at least 6 months of job follow-up (referral or direct application)."],
-          { t: ["該中心亦為全港 29 個社署資助輔助就業培訓單位之一（「明愛殘疾人士輔助就業培訓」，名額 10 個、提供不少於 12 個月就業跟進），詳情見 D5 站。", "The centre also operates a 10-place SWD-subvented Supported Employment Training unit with at least 12 months of follow-up — see station D5."], go: "D5" }
+          { t: ["該中心亦營辦社署資助的輔助就業培訓（「明愛殘疾人士輔助就業培訓」，名額 10 個、提供不少於 12 個月就業跟進），詳情見 D5 站。", "The centre also operates a 10-place SWD-subvented Supported Employment Training unit with at least 12 months of follow-up — see station D5."], go: "D5" }
         ],
         contact: ["地址：九龍亞皆老街 147L 地下（眼科醫院後面；太子站 B2 出口 17M 專線小巴）｜電話：2711 0699｜電郵：rslmivtc@caritassws.org.hk｜網址：rslmivtc.caritas.org.hk", "Address: G/F, 147L Argyle Street, Kowloon (behind Hong Kong Eye Hospital; minibus 17M from Prince Edward Exit B2) | Tel: 2711 0699 | Email: rslmivtc@caritassws.org.hk | Web: rslmivtc.caritas.org.hk"]
       }
@@ -1233,20 +1304,9 @@ const LINES = [
           [["校車：屯門綫", "School bus: Tuen Mun route"], ["每月 $1,100", "$1,100 / month"], ["同上", "Same as above"]]
         ],
         note: ["資料來源：匡智松嶺綜合職業訓練中心《服務簡介》（2026 年 11 月版）；收費每年檢討，請以中心最新公布為準。", "Source: Hong Chi Pinehill IVTC Service Briefing (November 2026); fees are reviewed annually — check with the centre for the latest rates."]
-      },
-      {
-        t: ["在學期間：明愛樂務「應用學習調適課程」（2026–2028 年度，為智障學生而設）", "While still at school: Caritas Lok Mo Applied Learning (Adapted) courses (2026–2028, for students with intellectual disabilities)"],
-        head: [["課程", "Course"], ["對象", "For"], ["上課時間", "Class time"]],
-        rows: [
-          [["活動策劃助理實務", "Event Planning Assistant Practice"], ["輕度智障", "Mild ID"], ["逢星期三下午 1:00–4:30", "Wednesdays 1:00–4:30 pm"]],
-          [["基礎飲食業實務", "Basic Catering Practice"], ["輕度智障（能長時間站立）", "Mild ID (able to stand for long periods)"], ["逢星期六上午 9:00–12:30", "Saturdays 9:00 am–12:30 pm"]],
-          [["西式飲食業實務", "Western Catering Practice"], ["輕度智障（能長時間站立）", "Mild ID (able to stand for long periods)"], ["逢星期六上午 9:00–12:30", "Saturdays 9:00 am–12:30 pm"]],
-          [["初級烘焙實務", "Elementary Bakery Practice"], ["輕度智障（能長時間站立）", "Mild ID (able to stand for long periods)"], ["逢星期六上午 9:00–12:30", "Saturdays 9:00 am–12:30 pm"]]
-        ],
-        note: ["2026 年 9 月中旬開課，每週 3.5 小時，每班 15 人，在明愛樂務綜合職業訓練中心（九龍亞皆老街 147L）上課。出席率達 80% 及成績達標可獲修業證書；表現優異者有機會銜接中心的三年制職業訓練課程。有興趣可先向學校查詢；中心電話 2711 0699。匡智松嶺綜合職業訓練中心亦提供應用學習調適課程，詳情可向該中心查詢。資料來源：明愛樂務《為智障學生而設的應用學習調適課程：2026–2028 課程概覽》；匡智松嶺《服務簡介》（2026 年 11 月版）。", "Classes start in mid-September 2026: 3.5 hours a week, 15 students per class, at Caritas Lok Mo IVTC (147L Argyle Street, Kowloon). Students with 80% attendance who meet the standard receive a certificate; outstanding students may progress to the centre’s 3-year vocational training course. Ask your school first if interested; centre tel. 2711 0699. Hong Chi Pinehill IVTC also offers Applied Learning (Adapted) courses — ask the centre for details. Sources: Caritas Lok Mo ApL(C) Course Overview 2026–2028; Hong Chi Pinehill Service Briefing (Nov 2026)."]
       }
     ],
-    info: ["全港 2 間，日間名額共 453 個；匡智松嶺另設附設宿舍（廣福宿舍 100 位＋松嶺宿舍 70 位，共 170 個宿位，住宿年期有時限）。課程已按現今職場需要更新，涵蓋餐飲款待、零售營銷、辦公室與多媒體／AI、院舍及學校支援、園藝、物流及資訊科技等範疇。", "There are 2 IVTCs with 453 day places; Hong Chi Pinehill also offers 170 time-limited residential places (100 at Kwong Fuk Hostel and 70 at Pinehill Hostel). Courses are updated for today’s workplace, covering hospitality, retail and marketing, office and multimedia/AI, hostel and school support, horticulture, logistics and IT."],
+    info: ["全港 2 間，日間名額共 453 個。匡智松嶺另設宿舍，住宿年期有時限，不可長期居住。", "There are 2 centres with 453 day places. Hong Chi Pinehill also has hostels with a time-limited stay, not permanent residence."],
     cnote: ["資料整理自匡智松嶺《服務簡介》（2026 年 11 月版）及明愛樂務《職業訓練課程簡介》（2024 年 5 月）、《就業導航服務》（2025 年 1 月）及《輔助就業培訓》（2026 年 9 月）單張；課程及收費會不時調整，請向中心查詢最新安排。", "Compiled from Hong Chi Pinehill IVTC Service Briefing (Nov 2026) and Caritas Lok Mo IVTC course booklet (May 2024), Employment Navigation leaflet (Jan 2025) and SET leaflet (Sep 2026). Courses and fees may change; check with each centre."],
     apply: ["全年接受申請，可直接聯絡服務單位申請，或由學校／社工轉介（匡智松嶺按申請時間分輪安排面試，一般於每年 1 至 4 月分批進行；詳情向中心查詢）", "Open year-round: apply directly to the centre or via school / social worker referral (Hong Chi Pinehill schedules interviews in rounds by application order, typically from January to April each year; check with the centre)"],
     fee: ["訓練費用全免（社署資助）；匡智松嶺日間訓練另設午膳費（每餐 $22）及四條校車綫月費（$100 至 $1,100，詳見上表，每年檢討）", "Training is free (SWD-subvented); Hong Chi Pinehill charges for day-training lunch ($22/meal) and optional school bus routes ($100–$1,100/month, see table above; reviewed annually)"],
@@ -1259,7 +1319,8 @@ const LINES = [
       { q: ["讀完會幫忙找工作嗎？就業後會跟進多久？", "Will the centre help find a job, and how long is follow-up?"], a: [["會。兩所中心均設有職場實習、僱主聯繫及工作配對，並於學員入職後提供不少於 6 個月的就業跟進及工作探訪（匡智松嶺由社工、職業治療師、教學主任及職涯規劃主任共同支援）。未能即時公開就業的學員，中心社工會協助規劃路向，例如銜接其他日間訓練、輔助就業培訓或住宿服務。", "Yes. Both centres arrange placements, employer links and job matching, and provide at least 6 months of post-employment follow-up and workplace visits (Hong Chi Pinehill has a multidisciplinary team of social workers, OTs, instructors and career planning officers). For trainees not yet in open employment, social workers help plan next steps such as other day training, SET or residential services."]] }
     ],
     qaSrc: ["資料整理自匡智松嶺綜合職業訓練中心《服務簡介》（2026 年 11 月）、明愛樂務綜合職業訓練中心最新課程及服務單張（2024–2026 年）及本校資訊冊；各中心安排或有調整，請以中心最新資料為準。", "Compiled from Hong Chi Pinehill IVTC Service Briefing (Nov 2026), Caritas Lok Mo IVTC latest brochures (2024–2026) and our school booklet; arrangements may change, so check with each centre."],
-    more: SWD("cat_vocatdaytrain/intivtc/")
+    more: SWD("cat_vocatdaytrain/intivtc/"),
+    om: { yes: ["15 歲或以上、有基本自理能力和工作意願，可接受有系統技能訓練的人士", "People aged 15+ with basic self-care and motivation to work, ready for structured skills training"], no: ["日常需要大量照顧的人士，可考慮展能中心（D1）", "Those needing a lot of daily care may consider a DAC (D1)"], next: ["先向學校社工查詢，再聯絡中心安排參觀及面試。", "Ask the school social worker first, then contact the centre about a visit and interview."], apply: ["全年可直接向中心申請，或由學校／社工轉介；須面試", "All year, directly or via school / social worker; interview needed"], fee: ["訓練全免；匡智松嶺另收午膳費及校車費", "Training is free; Hong Chi Pinehill charges for lunch and school bus"] }
   },
   {
     code: "D4", abbr: ["SHINE", "Shine"], route: "dir",
@@ -1305,14 +1366,15 @@ const LINES = [
       { i: "party", t: ["興趣小組及聯誼活動", "Interest groups"], d: ["增強人際關係和溝通技巧，培養積極的生活態度。", "Builds friendships, communication and a positive outlook."] }
     ],
     apply: ["直接聯絡服務單位，或由服務機構轉介申請", "Contact SHINE directly, or apply through a service organisation"],
-    fee: ["全日制課程全免（政府資助）；部分時間制課程收費低廉，視乎課程時數", "Full-time courses free (subsidised); part-time courses low fee, depending on hours"],
+    fee: ["按本校現有資料，全日制課程免學費，部分時間制課程按時數收費；報名前請向展亮確認學費及其他費用", "According to our school’s information, full-time courses have no tuition fee and part-time courses charge by hours; confirm tuition and other costs with SHINE before applying"],
     info: ["按學校時間線，學生在中四至中五準備及參與展亮職業評估，中五至中六由家長申請。", "On the school timeline, students prepare for and take the SHINE Vocational Assessment in S4–S5, and parents apply in S5–S6."],
-    more: ["https://www.shine.edu.hk/tc/about-us/introduction", "https://www.shine.edu.hk/en/about-us/introduction"]
+    more: ["https://www.shine.edu.hk/tc/about-us/introduction", "https://www.shine.edu.hk/en/about-us/introduction"],
+    om: { yes: ["15 歲或以上、有特殊教育需要或殘疾，具基本自理能力和學習動機的人士", "People aged 15+ with SEN or a disability who have basic self-care and want to learn"], no: ["未完成「展亮職業評估服務」，或未能通過課程面試的人士，不能入讀", "Entry is not possible without completing the SHINE Vocational Assessment and passing the course interview"], next: ["中四至中五準備及參與展亮職業評估，中五至中六申請。", "Prepare for and take the SHINE assessment in S4–S5; apply in S5–S6."] }
   },
   {
-    code: "D5", abbr: "SET", route: "dir",
+    code: "D5", abbr: "SET", route: "both",
     name: ["殘疾人士輔助就業培訓", "Supported Employment Training for Persons with Disabilities"], short: ["輔助就業培訓", "SET"], map: [["輔助就業培訓", "SET"], ["SET", "Supported employment"]],
-    info: ["全港 29 個服務單位，名額 2,376 個（2026 年 9 月）。", "29 service units with 2,376 places (September 2026)."],
+    info: ["全港 29 間營辦機構、46 個服務點，名額 2,376 個（2026 年 7 月）。", "29 operating organisations with 46 service points and 2,376 places (July 2026)."],
     lead: ["由 2024 年 4 月起，輔助就業服務、在職培訓計劃及「陽光路上」培訓計劃整合為統一服務，透過就業培訓加強殘疾人士的就業能力。", "Since April 2024, Supported Employment, the On-the-Job Training Programme and the Sunnyway programme have been merged into one service that strengthens employability through job training."],
     glance: [[["類型", "Type"], ["就業培訓及配對", "Job training and matching"]], [["適合", "Suits"], ["有自理及就業潛能", "Self-care and work potential"]], [["申請", "Apply"], ["直接申請或經 CRSRehab 轉介", "Direct, or via CRSRehab"]], [["費用", "Fee"], ["全免", "Free"]]],
     elig: [["年齡 15 歲或以上，具自理能力的殘疾人士", "Persons with disabilities aged 15+ who can look after themselves"], ["在缺乏支援的情況下，無法適應公開競爭就業市場的殘疾人士", "Persons who cannot cope with the open job market without support"]],
@@ -1337,7 +1399,8 @@ const LINES = [
         { tip: ["如原已申請 IVRSC 及住宿（中度智障人士宿舍或輔助宿舍）配對服務，亦可先參與輔助就業培訓，待宿位編配時入住相關宿舍。資料來源：社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）第 2.7 段及第五章第 41 頁。", "Applicants who applied for a paired IVRSC and residential placement (HMMH or SHOS) may take up SET and move into the hostel when a residential place becomes available. Source: SWD CRSRehab Manual of Procedures (revised May 2026), para. 2.7 and Chapter V, p. 41."] }
       ] }
     ],
-    more: SWD("cat_vocatdaytrain/set/")
+    more: SWD("cat_vocatdaytrain/set/"),
+    om: { yes: ["15 歲或以上、有自理能力，但需要職員支援才能在公開市場工作的人士", "People aged 15+ who can look after themselves but need staff support to work in the open market"], no: ["已準備好自行在公開市場求職的人士，可考慮展能就業科（D6）", "Those ready to seek open jobs on their own may consider SPD (D6)"], next: ["與學校社工商討，再直接聯絡服務單位。", "Talk with the school social worker, then contact a service unit directly."] }
   },
   {
     code: "D6", abbr: "SPD", route: "dir",
@@ -1371,7 +1434,9 @@ const LINES = [
       { go: "D5", t: ["殘疾人士輔助就業培訓（SET）", "Supported Employment Training (SET)"], d: ["提供就業培訓、見習及在職試用，由職員在工作上陪伴支援，適合需要較多支援才能工作的人士。", "Vocational training, job attachment and job trial, with on-the-job coaching by staff. For those who need more support to work."] },
       { go: "D6", t: ["勞工處展能就業科（SPD）", "Selective Placement Division (SPD)"], d: ["為適合公開就業的殘疾人士提供個人化的就業服務，適合已準備好在公開市場求職的人士。", "Personalized employment services for persons with disabilities who are fit for open employment. For those ready to seek jobs in the open market."] }
     ] },
-    more: ["https://www2.jobs.gov.hk/0/tc/information/ourservices/spd/", "https://www2.jobs.gov.hk/0/en/information/ourservices/spd/"]
+    more: ["https://www2.jobs.gov.hk/0/tc/information/ourservices/spd/", "https://www2.jobs.gov.hk/0/en/information/ourservices/spd/"],
+    om: { yes: ["已準備好公開就業的殘疾或有特殊教育需要的求職者", "Job seekers with a disability or SEN who are ready for open employment"], no: ["需要職員在工作期間持續陪伴支援的人士，可考慮輔助就業培訓（D5）", "Those who need ongoing on-the-job support may consider SET (D5)"], next: ["在網上登記，再到分區辦事處面談。", "Register online, then attend an interview at a district office."], apply: ["網上登記（www.jobs.gov.hk/isps），再到分區辦事處面談", "Register at www.jobs.gov.hk/isps, then an interview at a district office"], fee: ["全免", "Free"] },
+    chipT: ["展開：自閉症及智障人士的就業例子", "More: examples of jobs"]
   },
   {
     code: "D7", abbr: "JCYASEN", route: "dir",
@@ -1391,9 +1456,9 @@ const LINES = [
       ["通過入學面試（申請時無須呈交評估報告，惟須聲明資料屬實；所有合資格申請者均獲面試機會）", "Pass the admission interview (no assessment report required at application, but a truthful declaration is needed; all eligible applicants are interviewed)"]
     ],
     svc: [
-      { i: "grad", t: ["核心必修及多元選修課程", "Core & elective courses"], d: ["每學年分上、下兩學期，日間上課（約 9:00–17:00，個別實習或於課後、周末或假期進行）。每學期須修讀核心必修課（3 學分／30 小時，如認識生涯規劃、實用英語、實用普通話）及最少一科選修課（每科 3 學分／30 小時，上限 9 學分）；亦有機會旁聽教大其他學系課堂並獲聽講證明。", "Two semesters per year with daytime classes (around 9:00–17:00; some placements after class, on weekends or in holidays). Each semester includes compulsory core courses (3 credits / 30 hrs: Career Planning, Practical English, Practical Putonghua) and 1–3 electives (3 credits / 30 hrs each, max 9 credits), plus opportunities to audit EdUHK courses for a certificate of attendance."] },
-      { i: "heart", t: ["個人導修與「結伴同行」", "Personal tutorial & buddy scheme"], d: ["每學期設必修個人導修（2 學分／20 小時），提供學業、校園適應及情緒輔導；同時安排教大準教師擔任教學及活動助理，與學員結伴同行，並可使用教大校巴、圖書館及學生飯堂。另設家長及照顧者培訓。", "Compulsory personal tutorials (2 credits / 20 hrs per semester) cover study, campus adaptation and emotional support. EdUHK student teachers act as teaching/activity buddies; trainees may use EdUHK shuttle buses, library and canteens. Parent and carer training is also offered."] },
-      { i: "bag", t: ["「培訓—實習—就業」專項計劃", "Training–Internship–Employment tracks"], d: ["配合選修科安排校外參觀及工作體驗；並為三年級準畢業生（亦歡迎各界學生報名）開辦專項培訓與實習計劃，包括「資訊科技助理員（ITA）培訓及實習課程」、「餐飲業培訓與就業計劃」及「現代科技農業培訓與就業計劃」（水耕／魚菜共生），表現理想者獲安排職場實習及工作津貼。", "Electives include visits and work experience. For Year 3 prospective graduates (and open to external students), dedicated tracks cover IT Assistant (ITA) Training & Internship, Catering Training & Employment, and Modern Agro-Tech Training & Employment (hydroponics / aquaponics), with paid internships for strong performers."] }
+      { i: "grad", t: ["核心必修及多元選修課程", "Core & elective courses"], d: ["每學年兩個學期，日間上課。必修科包括認識生涯規劃、實用英語及普通話，另加選修科。", "Two semesters a year, daytime classes: core courses in career planning, practical English and Putonghua, plus electives."], x: ["每學年分上、下兩學期，日間上課（約 9:00–17:00，個別實習或於課後、周末或假期進行）。每學期須修讀核心必修課（3 學分／30 小時，如認識生涯規劃、實用英語、實用普通話）及最少一科選修課（每科 3 學分／30 小時，上限 9 學分）；亦有機會旁聽教大其他學系課堂並獲聽講證明。", "Two semesters per year with daytime classes (around 9:00–17:00; some placements after class, on weekends or in holidays). Each semester includes compulsory core courses (3 credits / 30 hrs: Career Planning, Practical English, Practical Putonghua) and 1–3 electives (3 credits / 30 hrs each, max 9 credits), plus opportunities to audit EdUHK courses for a certificate of attendance."] },
+      { i: "heart", t: ["個人導修與「結伴同行」", "Personal tutorial & buddy scheme"], d: ["每學期有個人導修，並由教大準教師結伴同行，協助適應校園生活。", "Personal tutorials each semester, with EdUHK student teachers as buddies to help with campus life."], x: ["每學期設必修個人導修（2 學分／20 小時），提供學業、校園適應及情緒輔導；同時安排教大準教師擔任教學及活動助理，與學員結伴同行，並可使用教大校巴、圖書館及學生飯堂。另設家長及照顧者培訓。", "Compulsory personal tutorials (2 credits / 20 hrs per semester) cover study, campus adaptation and emotional support. EdUHK student teachers act as teaching/activity buddies; trainees may use EdUHK shuttle buses, library and canteens. Parent and carer training is also offered."] },
+      { i: "bag", t: ["「培訓—實習—就業」專項計劃", "Training–Internship–Employment tracks"], d: ["為三年級準畢業生開辦資訊科技、餐飲及現代農業的培訓和實習，不保證就業。", "Training and internships in IT, catering and modern farming for Year 3 students; employment is not guaranteed."], x: ["配合選修科安排校外參觀及工作體驗；並為三年級準畢業生（亦歡迎各界學生報名）開辦專項培訓與實習計劃，包括「資訊科技助理員（ITA）培訓及實習課程」、「餐飲業培訓與就業計劃」及「現代科技農業培訓與就業計劃」（水耕／魚菜共生），表現理想者獲安排職場實習及工作津貼。", "Electives include visits and work experience. For Year 3 prospective graduates (and open to external students), dedicated tracks cover IT Assistant (ITA) Training & Internship, Catering Training & Employment, and Modern Agro-Tech Training & Employment (hydroponics / aquaponics), with paid internships for strong performers."] }
     ],
     chipsets: [
       { t: ["選修課程例子（2026/27 年度，分基礎／進階／高階）", "Sample elective courses (2026/27, Foundation / Intermediate / Advanced)"], c: [["攝影課程", "Photography"], ["運動攝影助理", "Sports Photography Assistant"], ["無人機實用課程", "Practical Drone Course"], ["生態園行進曲（有機耕作／魚菜共生）", "Eco-Garden (organic farming / aquaponics)"], ["視覺藝術助理", "Visual Arts Assistant"], ["花店助理", "Florist Assistant"], ["e-樂團創演培訓", "e-Orchestra"], ["媒體與傳播技能（短片、社交媒體及 AI）", "Media & Communication (short video, social media & AI)"], ["辦公室應用科技（Microsoft Office 及 AI）", "Office Technology (Microsoft Office & AI)"], ["桌遊講解及帶領技巧", "Board Game Facilitation"], ["運動及體適能（以籃球為本）", "Sports & Fitness (Basketball)"], ["自主設計進修單元（二年級或以上）", "Self-designed Module (Year 2+)"]] }
@@ -1427,7 +1492,9 @@ const LINES = [
     ],
     qaSrc: ["資料整理自賽馬會特教青年學苑《學制及課程概覽（2026/27）》、《中期成果概覽》（2026 年 7 月）、第二期簡介單張及《常見問題》；詳情以學苑最新公布為準。", "Compiled from JCYASEN Study & Course Overview (2026/27), Interim Achievements Booklet (July 2026), Phase 2 leaflet and FAQ; follow the academy’s latest announcements."],
     tip: ["如孩子即將年滿 18 歲、完成中六、具備自行乘車及自我管理能力，且希望在大學校園繼續學習與探索職涯，可於中六下學期留意每年 4 至 5 月的招生公告。", "If your child is turning 18, finishing S6, able to commute and self-manage, and eager to learn and explore careers on a university campus, watch for the annual recruitment around April–May in S6."],
-    more: ["https://isnie.eduhk.hk/projects/YASEN", "https://isnie.eduhk.hk/projects/YASEN"]
+    more: ["https://isnie.eduhk.hk/projects/YASEN", "https://isnie.eduhk.hk/projects/YASEN"],
+    om: { yes: ["18 至 30 歲、完成本地中六的有特殊教育需要畢業生，能自行乘車和管理時間", "SEN graduates aged 18–30 who finished local S6 and can travel and manage time on their own"], no: ["需要接送或個別照顧，或希望取得資歷架構、文憑試學歷的人士", "Those who need transport or one-to-one care, or who want a QF or HKDSE qualification"], next: ["中六下學期留意學苑的招生公告。", "Watch for the academy’s recruitment notice in the second term of S6."], apply: ["約每年 4 至 5 月網上報名，並須面試", "Apply online around April–May each year; interview required"], fee: ["全免（賽馬會捐助）；交通及膳食自付", "Free (Jockey Club funded); own transport and meals"] },
+    chipT: ["展開：選修課程例子", "More: sample electives"]
   },
   {
     code: "D8", abbr: "TNC", route: "dir",
@@ -1447,10 +1514,10 @@ const LINES = [
       ["新學員完成過渡期後，須維持每週最少出席 3 天", "New learners must maintain a minimum attendance of 3 days per week after their transition period"]
     ],
     svc: [
-      { i: "book", t: ["「生活預備課程」（Preparation for Life）", "Preparation for Life Programme"], d: ["結合中心特殊教育專業與英國 ASDAN 框架，透過分層教學涵蓋六大範疇：社交及溝通技巧、生活技能及自我倡導、社區參與、身心健康、職業教育、康樂及消閒。", "Blends SEN expertise with the UK ASDAN framework through differentiated classes across six areas: Social & Communication Skills, Life Skills & Self-Advocacy, Community Engagement, Physical & Mental Wellbeing, Vocational Education, and Recreation & Leisure."] },
-      { i: "sparkle", t: ["「創業培訓課程」（FUBU: For Us By Us）", "Entrepreneurship Programme (FUBU)"], d: ["全港首個由特教人士主導的企業學習路徑：學員由構思、調研、預算理財、製作產品或服務、市場推廣到向真實顧客銷售及檢討改進，全面建立領導力、決策力與職場技能。", "Hong Kong’s first SEN-led enterprise initiative: learners shape a real business from concept, research, planning and budgeting to marketing, making, selling to real customers and reflection."] },
-      { i: "bag", t: ["職業教育、企業實習及社企就業", "Vocational training, placements & social enterprises"], d: ["透過模擬職場及合作機構（如酒店、國際學校、保險公司及會所等）提供度身配對的職場實習；並設校內共融手作社企 Craftable 及 4 間共融咖啡店（中環海事博物館 Museum Café 8，以及中環聖約翰座堂、尖沙咀聖安德烈堂、青衣愛護動物協會 The Nest），合共創造逾 60 個工作機會。", "Tailored placements with community partners (e.g. hotels, an international school, an insurer and clubs), plus the in-centre handcrafted social enterprise Craftable and 4 inclusive cafés (Museum Café 8 at Central Pier 8, and The Nest at St. John’s Cathedral, St. Andrew’s Church TST and Tsing Yi SPCA), creating 60+ job opportunities."] },
-      { i: "steth", t: ["跨專業治療及課後活動（ASA）", "Therapies & After Session Activities"], d: ["中心內提供個人及小組輔導、音樂治療、職業治療（OT）及言語治療（SLT）；另設自選課後活動（音樂、烹飪及無酒精特飲、動物輔助治療、藝術、體適能等）及定期社區外遊。", "In-centre individual/group counselling, music therapy, occupational therapy (OT) and speech & language therapy (SLT), plus optional After Session Activities (music, cooking/mocktails, dog therapy, creative arts, fitness) and community outings."] }
+      { i: "book", t: ["「生活預備課程」（Preparation for Life）", "Preparation for Life Programme"], d: ["分層教學，涵蓋社交溝通、生活技能、社區參與、身心健康、職業教育及消閒。", "Differentiated classes covering communication, life skills, community, wellbeing, vocational education and leisure."], x: ["結合中心特殊教育專業與英國 ASDAN 框架，透過分層教學涵蓋六大範疇：社交及溝通技巧、生活技能及自我倡導、社區參與、身心健康、職業教育、康樂及消閒。", "Blends SEN expertise with the UK ASDAN framework through differentiated classes across six areas: Social & Communication Skills, Life Skills & Self-Advocacy, Community Engagement, Physical & Mental Wellbeing, Vocational Education, and Recreation & Leisure."] },
+      { i: "sparkle", t: ["「創業培訓課程」（FUBU: For Us By Us）", "Entrepreneurship Programme (FUBU)"], d: ["學員由構思、製作到銷售，一起營運真實的小生意。", "Learners run a small real business together, from idea and making to selling."], x: ["全港首個由特教人士主導的企業學習路徑：學員由構思、調研、預算理財、製作產品或服務、市場推廣到向真實顧客銷售及檢討改進，全面建立領導力、決策力與職場技能。", "Hong Kong’s first SEN-led enterprise initiative: learners shape a real business from concept, research, planning and budgeting to marketing, making, selling to real customers and reflection."] },
+      { i: "bag", t: ["職業教育、企業實習及社企就業", "Vocational training, placements & social enterprises"], d: ["按能力配對職場實習，並有共融咖啡店及手作社企的工作機會。", "Matched work placements, plus jobs in inclusive cafés and a craft enterprise."], x: ["透過模擬職場及合作機構（如酒店、國際學校、保險公司及會所等）提供度身配對的職場實習；並設校內共融手作社企 Craftable 及 4 間共融咖啡店（中環海事博物館 Museum Café 8，以及中環聖約翰座堂、尖沙咀聖安德烈堂、青衣愛護動物協會 The Nest），合共創造逾 60 個工作機會。", "Tailored placements with community partners (e.g. hotels, an international school, an insurer and clubs), plus the in-centre handcrafted social enterprise Craftable and 4 inclusive cafés (Museum Café 8 at Central Pier 8, and The Nest at St. John’s Cathedral, St. Andrew’s Church TST and Tsing Yi SPCA), creating 60+ job opportunities."] },
+      { i: "steth", t: ["跨專業治療及課後活動（ASA）", "Therapies & After Session Activities"], d: ["提供輔導、音樂治療、職業治療及言語治療，另有自選課後活動。", "Counselling, music, occupational and speech therapy, plus optional after-session activities."], x: ["中心內提供個人及小組輔導、音樂治療、職業治療（OT）及言語治療（SLT）；另設自選課後活動（音樂、烹飪及無酒精特飲、動物輔助治療、藝術、體適能等）及定期社區外遊。", "In-centre individual/group counselling, music therapy, occupational therapy (OT) and speech & language therapy (SLT), plus optional After Session Activities (music, cooking/mocktails, dog therapy, creative arts, fitness) and community outings."] }
     ],
     cardSec: {
       t: ["四個分層學習組別（按支援需要及獨立程度編組）", "Four learner groups (placed by support needs & independence)"],
@@ -1498,7 +1565,9 @@ const LINES = [
     ],
     qaSrc: ["資料整理自思拔中心英文服務簡介及《Member Fees & Payment of Fees (Terms and Conditions)》（2026 年 1 月生效）；收費及條款會定期檢討及調整，請以中心最新公布為準。", "Compiled from The Nesbitt Centre brochure and Member Fees & Payment Terms (effective January 2026); fees and terms are reviewed periodically, so check with the centre for the latest details."],
     tip: ["如家庭以英語溝通、希望在等待社署資助服務期間或長期安排英語共融日間訓練與治療，並可負擔自費月費，可直接聯絡中心預約參觀；簽約前宜細閱 3 個月退學通知期及收費檢討條款。", "If your family uses English and can consider a self-financing inclusive day centre with therapies — either long-term or while waiting for subvented services — book a visit directly and review the 3-month notice and annual fee-review terms carefully."],
-    more: null
+    more: null,
+    om: { yes: ["15 歲或以上、有學習障礙或智障，適合在英語環境學習的人士", "People aged 15+ with learning disabilities or intellectual disability who suit an English-speaking setting"], no: ["主要以中文溝通而不適應英語環境，或未能長期負擔月費的家庭", "Families who mainly use Chinese and would not suit an English setting, or who cannot afford the monthly fee long term"], next: ["先參觀，並取得最新收費及條款，看清楚才簽約。", "Visit first, get the latest fees and terms, and read them carefully before signing."], apply: ["直接致電或電郵中心，預約參觀及評估", "Phone or email the centre for a visit and assessment"], fee: ["自費：新學員每週最少 3 天，月費 $5,470 至 $8,270（2026 年）", "Self-paid: new learners attend at least 3 days a week, $5,470–$8,270 a month (2026)"] },
+    warn: ["報讀前請留意：① 合約期為每年 9 月至翌年 8 月，並會自動續期；不續期或中途退學，須最少 3 個月前書面通知，通知期內仍要繳費。② 預繳費用在開課前取消或首月內退學，一般不獲退還。③ 請假或中心暫停開放，月費照常收取。", "Before enrolling: (1) the contract runs September to August and renews automatically; non-renewal or withdrawal needs at least 3 months’ written notice, with fees payable meanwhile. (2) The advance payment is generally not refunded if you cancel before the start or leave in the first month. (3) Fees are still charged for absences and temporary closures."]
   },
   {
     code: "D9", kind: "compare",
@@ -1508,7 +1577,7 @@ const LINES = [
       { code: "D1", f: 1, s: ["展能中心", "Day Activity Centre"], a: "DAC", who: ["中度及嚴重智障", "Moderate & severe ID"], focus: ["日間照顧、生活技能、基礎工作", "Day care, life skills, basic work"], fee: ["服務免費（個別中心或收膳食／雜費）", "Free (meal / sundry fees may apply)"], how: ["社工經 CRSRehab 轉介", "Social worker via CRSRehab"], wait: ["32 個月", "32 months"] },
       { code: "D2", f: 1, s: ["綜合職業康復服務中心", "Integrated Vocational Rehabilitation Services Centre"], a: "IVRSC", who: ["需要職業康復支援的殘疾人士", "Persons needing vocational rehab support"], focus: ["職業訓練、就業配對", "Vocational training, job matching"], fee: ["免費", "Free"], how: ["社工經 CRSRehab 轉介，或直接申請（部分）", "Via CRSRehab, or direct (some)"], wait: ["11.9 個月（不包括輔助就業）", "11.9 months (excl. supported employment)"] },
       { code: "D3", f: 0, s: ["綜合職業訓練中心－日間服務", "Integrated Vocational Training Centre – Day"], a: "IVTC-Day", who: ["需集中職業訓練的殘疾人士", "Persons needing focused vocational training"], focus: ["系統化職業技能訓練、實習及 6 個月就業跟進", "Structured skills training, placements & 6-month follow-up"], fee: ["訓練免費（松嶺另設午膳及校車費）", "Training free (Pinehill lunch & bus extra)"], how: ["全年接受直接申請或社工轉介", "Year-round direct or social worker referral"], wait: ["按中心分輪面試安排", "Per centre interview rounds"] },
-      { code: "D4", f: 0, s: ["展亮技能發展中心", "Shine Skills Centre"], a: "SHINE", who: ["有特殊教育需要及具學習動機", "SEN, motivated to learn"], focus: ["以資歷為本的職業課程", "Qualification-based vocational courses"], fee: ["全日制免學費；部分時間制學費低廉", "Full-time free; part-time low fee"], how: ["直接報名，完成評估及面試", "Direct enrolment, assessment and interview"], wait: ["按課程招生", "Per course intake"] },
+      { code: "D4", f: 0, s: ["展亮技能發展中心", "Shine Skills Centre"], a: "SHINE", who: ["有特殊教育需要及具學習動機", "SEN, motivated to learn"], focus: ["以資歷為本的職業課程", "Qualification-based vocational courses"], fee: ["全日制免學費，部分時間制收費（請向展亮確認）", "Full-time free, part-time charged (confirm with SHINE)"], how: ["直接報名，完成評估及面試", "Direct enrolment, assessment and interview"], wait: ["按課程招生", "Per course intake"] },
       { code: "D5", f: 0, s: ["殘疾人士輔助就業培訓", "Supported Employment Training"], a: "SET", who: ["具自理及就業潛力的殘疾人士", "Persons with self-care and work potential"], focus: ["就業培訓及實際就業嘗試", "Job training and real job trials"], fee: ["免費", "Free"], how: ["直接報名，或機構經 CRSRehab 轉介", "Direct, or organisation referral via CRSRehab"], wait: ["未有公布", "Not published"] },
       { code: "D6", f: 0, s: ["勞工處展能就業科", "Selective Placement Division"], a: "SPD", who: ["適合公開就業的殘疾人士", "Persons with disabilities fit for open employment"], focus: ["個人化就業服務、工作選配", "Personalized employment services, job matching"], fee: ["免費", "Free"], how: ["網上登記，再到辦事處面談", "Register online, then an office interview"], wait: ["不適用", "Not applicable"] },
       { code: "D7", f: 0, s: ["賽馬會特教青年學苑", "Jockey Club Youth Academy for SEN"], a: "JCYASEN", who: ["18–30 歲中六 SEN 畢業生（具自我管理能力）", "Aged 18–30 SEN S6 leavers (self-managing)"], focus: ["大學校園持續進修、個人導修及「培訓—實習—就業」", "University continuing study, tutorials & internship tracks"], fee: ["免費（賽馬會捐助；交通膳食自理）", "Free (JC-funded; own transport & meals)"], how: ["約每年 4–5 月網上報名及面試", "Online application & interview (Apr–May)"], wait: ["按年度招生", "Annual intake"] },
@@ -1531,12 +1600,12 @@ const LINES = [
     code: "R1", abbr: "HSMH", route: "crs",
     name: ["嚴重智障人士宿舍", "Hostel for Severely Mentally Handicapped Persons"], short: ["嚴重智障人士宿舍", "HSMH"], map: [["嚴重智障宿舍", "HSMH"], ["HSMH", "Severe ID hostel"]],
     lead: ["為缺乏自理能力的嚴重智障人士提供「高度照顧」，服務強度與中度智障人士宿舍明顯不同。", "Provides intensive care for persons with severe intellectual disability who lack self-care ability, at a clearly higher level than the hostel for moderate ID."],
-    glance: [[["類型", "Type"], ["高度照顧住宿", "High-care residence"]], [["適合", "Suits"], ["嚴重智障、缺乏自理能力", "Severe ID, limited self-care"]], [["申請", "Apply"], ["經 CRSRehab 及住宿服務評估", "CRSRehab + residential assessment"]], [["費用", "Fee"], ["每月約 $1,660–$1,871", "About $1,660–$1,871 a month"]]],
+    glance: [[["類型", "Type"], ["高度照顧住宿", "High-care residence"]], [["適合", "Suits"], ["嚴重智障、缺乏自理能力", "Severe ID, limited self-care"]], [["申請", "Apply"], ["經 CRSRehab 及住宿服務評估", "CRSRehab + residential assessment"]], [["費用", "Fee"], ["每月 $1,660 或 $1,871", "$1,660 or $1,871 a month"]]],
     elig: [["15 歲或以上的嚴重智障人士", "Persons aged 15+ with severe intellectual disability"], ["缺乏基本自理能力，需密集照顧", "Lacking basic self-care; needing intensive care"], ["身心狀況適合群體生活（無傳染病、無嚴重攻擊行為）", "Suited to group living (no infectious disease or severe aggression)"], ["現正使用或已獲安排展能中心服務", "Using or placed in a Day Activity Centre"]],
     warn: ["輪候時間非常長：2025-26 年度平均 107.5 個月（約 9 年）。全港 73 間，4,573 個名額，1,978 人輪候（截至 2026 年 6 月 30 日）。學生滿 15 歲即可申請，建議提早與社工商討。", "Waits are very long: 107.5 months on average in 2025-26 (about 9 years). 73 hostels, 4,573 places, 1,978 applicants waiting (as at 30 June 2026). Students can apply from age 15; talk to the social worker early."],
     svc: [
       { i: "bath", t: ["起居照顧", "Personal care"], d: ["全方位個人照顧（餵食、洗澡、如廁換片、更衣及轉身），維持個人衛生與舒適。", "Full personal care (feeding, bathing, toileting and changing, dressing, turning) for hygiene and comfort."] },
-      { i: "school", t: ["日間訓練銜接", "Linked day training"], d: ["大部分舍友往同一大樓或鄰近的展能中心受訓；部分宿舍本身即為「展能中心暨宿舍」，提供一條龍服務。", "Most residents attend a DAC in the same building or nearby; some hostels are “DAC cum hostel” one-stop services."] },
+      { i: "school", t: ["日間訓練銜接", "Linked day training"], d: ["大部分宿友往同一大樓或鄰近的展能中心受訓；部分宿舍本身即為「展能中心暨宿舍」，提供一條龍服務。", "Most residents attend a DAC in the same building or nearby; some hostels are “DAC cum hostel” one-stop services."] },
       { i: "wheel", t: ["復康訓練", "Rehabilitation"], d: ["物理治療及職業治療運動，減慢身體機能衰退及肢體變形。", "Physiotherapy and occupational therapy exercises to slow physical decline."] },
       { i: "party", t: ["社交康樂", "Social & recreation"], d: ["感官刺激活動、簡單節日慶祝及義工探訪。", "Sensory activities, simple festival celebrations and volunteer visits."] }
     ],
@@ -1547,39 +1616,42 @@ const LINES = [
       { i: "building", t: ["到診醫生服務", "Visiting doctor"], d: ["私家醫生定期到診，處理常見疾病，減少外出求診的舟車勞頓。", "Doctors visit regularly for common illnesses, reducing trips out."] }
     ],
     apply: ["須透過 CRSRehab 的住宿服務評估機制，確認適合入住", "Suitability is confirmed through the CRSRehab residential assessment"],
-    fee: ["50% 殘疾成人每月約 $1,660；100% 殘疾成人／領取傷殘津貼者每月約 $1,871；另收生活雜費（每月約 $100–$150）及冷氣費。收費按社署每年調整，金額只供參考。", "50% disability adult about $1,660/month; 100% disability or Disability Allowance about $1,871/month; plus sundries (about $100–$150/month) and air-conditioning. Fees are adjusted yearly by SWD; for reference only."],
-    more: SWD("cat_residcare/ressermentalhandi/rehhsmh/")
+    fee: ["殘疾程度達 50% 的成人每月 $1,660；殘疾程度達 100% 的成人或傷殘津貼受惠人每月 $1,871（社署認可收費，截至 2025 年 9 月 1 日）。宿舍或另收冷氣費及雜費，請向宿舍查詢。", "$1,660 a month for adults with 50% disability; $1,871 for adults with 100% disability or those on Disability Allowance (SWD approved fees as at 1 September 2025). Hostels may also charge for air-conditioning and sundries; ask the hostel."],
+    more: SWD("cat_residcare/ressermentalhandi/rehhsmh/"),
+    om: { yes: ["15 歲或以上、嚴重智障、缺乏基本自理能力，需要密集照顧的人士", "People aged 15+ with severe intellectual disability who lack basic self-care and need intensive care"], no: ["有基本自理能力的人士，可考慮中度智障人士宿舍（R2）", "Those with basic self-care may consider HMMH (R2)"], next: ["及早與學校社工商討；暫時未需要入住，可先登記再轉入「非活躍」輪候冊（見 P7）。", "Talk with the school social worker early; if a place is not needed yet, register and move to the Inactive Waiting List (see P7)."] }
   },
   {
     code: "R2", abbr: "HMMH", route: "crs",
     name: ["中度智障人士宿舍", "Hostel for Moderately Mentally Handicapped Persons"], short: ["中度智障人士宿舍", "HMMH"], map: [["中度智障宿舍", "HMMH"], ["HMMH", "Moderate ID hostel"]],
     lead: ["為 15 歲或以上、具基本自我照顧能力、但未能在社區獨立生活的中度智障人士，提供家居式住宿服務。", "Family-style residential service for persons aged 15+ with moderate intellectual disability who have basic self-care ability but cannot live independently in the community."],
-    glance: [[["類型", "Type"], ["住宿照顧", "Residential care"]], [["適合", "Suits"], ["具基本自理，但未能獨立生活", "Basic self-care, not yet independent"]], [["申請", "Apply"], ["社工經 CRSRehab，須接受住宿評估", "CRSRehab + residential assessment"]], [["費用", "Fee"], ["每月約 $1,481–$1,559", "About $1,481–$1,559 a month"]]],
+    glance: [[["類型", "Type"], ["住宿照顧", "Residential care"]], [["適合", "Suits"], ["具基本自理，但未能獨立生活", "Basic self-care, not yet independent"]], [["申請", "Apply"], ["社工經 CRSRehab，須接受住宿評估", "CRSRehab + residential assessment"]], [["費用", "Fee"], ["每月 $1,481 或 $1,559", "$1,481 or $1,559 a month"]]],
     elig: [["15 歲或以上的中度智障人士", "Persons aged 15+ with moderate intellectual disability"], ["身心狀況適合群體生活（無傳染病、無嚴重暴力行為）", "Suited to group living (no infectious disease or severe violence)"], ["具基本自我照顧能力（如自行進食、簡單梳洗）", "Basic self-care (e.g. eats independently, simple grooming)"], ["已接受或正在接受日間服務", "Receiving or placed in a day service"]],
     svc: [
       { i: "home", t: ["宿舍生活安排", "Daily living"], d: ["平日出外往日間中心或工作，晚上及假日留宿。", "Out to a day centre or work on weekdays; at the hostel in the evenings and on holidays."] },
-      { i: "bed", t: ["起居照顧", "Personal care"], d: ["職員協助日常生活（洗衣、執房、個人衛生），同時維持自理能力。", "Staff help with daily living (laundry, tidying, hygiene) while keeping self-care skills."] },
+      { i: "bed", t: ["起居照顧", "Personal care"], d: ["職員協助日常生活（洗衣、整理房間、個人衛生），同時維持自理能力。", "Staff help with daily living (laundry, tidying, hygiene) while keeping self-care skills."] },
       { i: "party", t: ["社交及康樂", "Social & recreation"], d: ["定期舉辦小組活動、節日慶祝及社區外出。", "Regular groups, festival celebrations and outings."] },
       { i: "steth", t: ["健康護理", "Health care"], d: ["基本健康監察（如量血壓），並安排覆診。", "Basic health monitoring (e.g. blood pressure) and follow-up appointments."] },
-      { i: "cal", t: ["家居假期安排", "Home leave"], d: ["週末及假日鼓勵家人接舍友回家；農曆新年、聖誕節等大節日有特別安排；宿舍定期與家屬溝通，歡迎在指定時間探訪。", "Families are encouraged to take residents home at weekends and holidays, with special arrangements at big festivals; hostels keep in touch and welcome visits at set times."] }
+      { i: "cal", t: ["家居假期安排", "Home leave"], d: ["週末及假日鼓勵家人接宿友回家；農曆新年、聖誕節等大節日有特別安排；宿舍定期與家屬溝通，歡迎在指定時間探訪。", "Families are encouraged to take residents home at weekends and holidays, with special arrangements at big festivals; hostels keep in touch and welcome visits at set times."] }
     ],
     apply: ["須經社工（如學校社工、醫務社工）轉介，並透過 CRSRehab 輪候；申請人須接受住宿服務評估，確認護理程度適合入住", "Referred by a social worker (e.g. school or medical social worker) and placed on the CRSRehab waiting list; the residential assessment confirms the care level is suitable"],
-    fee: ["50% 殘疾成人每月約 $1,481；100% 殘疾成人／領取傷殘津貼者每月約 $1,559；經濟困難者可申請綜援支付宿費。收費按社署每年調整，金額只供參考。", "50% disability adult about $1,481/month; 100% disability or Disability Allowance about $1,559/month; CSSA can cover fees in hardship. Fees are adjusted yearly by SWD; for reference only."],
+    fee: ["殘疾程度達 50% 的成人每月 $1,481；殘疾程度達 100% 的成人或傷殘津貼受惠人每月 $1,559（社署認可收費，截至 2025 年 9 月 1 日）。宿舍或另收冷氣費及雜費，請向宿舍查詢；如有經濟困難，可與社工商討。", "$1,481 a month for adults with 50% disability; $1,559 for adults with 100% disability or those on Disability Allowance (SWD approved fees as at 1 September 2025). Hostels may also charge for air-conditioning and sundries; ask the hostel. Talk to the social worker if there is financial hardship."],
     wait: ["平均輪候時間（2025-26 年度）：104.9 個月（約 8.7 年）。全港 51 間，2,937 個名額，3,060 人輪候（截至 2026 年 6 月 30 日）。", "Average wait (2025-26): 104.9 months (about 8.7 years). 51 hostels, 2,937 places, 3,060 applicants waiting (as at 30 June 2026)."],
     tip: ["即使暫時未需要入住，也可先登記輪候，再申請轉入「非活躍」輪候冊，保留原來的申請日期。", "Even if a place is not needed yet, register now and ask to move to the Inactive Waiting List, keeping the original application date."],
-    more: SWD("cat_residcare/ressermentalhandi/homeformod/")
+    more: SWD("cat_residcare/ressermentalhandi/homeformod/"),
+    om: { yes: ["15 歲或以上、中度智障、有基本自理能力，但未能獨立生活的人士", "People aged 15+ with moderate intellectual disability who have basic self-care but cannot live independently"], no: ["缺乏基本自理能力、需要密集照顧的人士，可考慮嚴重智障人士宿舍（R1）", "Those who lack basic self-care and need intensive care may consider HSMH (R1)"], next: ["及早與學校社工商討；暫時未需要入住，可先登記再轉入「非活躍」輪候冊（見 P7）。", "Talk with the school social worker early; if a place is not needed yet, register and move to the Inactive Waiting List (see P7)."], apply: ["由社工轉介至 CRSRehab 輪候，須接受住宿服務評估", "Social worker refers to CRSRehab; residential assessment required"] }
   },
   {
     code: "R3", abbr: "SHOS", route: "crs",
     name: ["輔助宿舍", "Supported Hostel"], short: ["輔助宿舍", "Supported hostel"], map: [["輔助宿舍", "SHOS"], ["SHOS", "Supported hostel"]],
     lead: ["為大致有能力獨立生活的殘疾人士，提供家庭式住宿服務，並在日常生活上提供有限度的職員協助。", "Family-style residential service for persons with disabilities who can largely live independently, with limited staff help in daily life."],
-    glance: [[["類型", "Type"], ["低度支援住宿", "Low-support residence"]], [["適合", "Suits"], ["有自理能力，社區生活仍需協助", "Self-care, some help in community living"]], [["申請", "Apply"], ["社工或服務單位經 CRSRehab 轉介", "Social worker or unit via CRSRehab"]], [["費用", "Fee"], ["按社署標準收費", "SWD standard fees"]]],
+    glance: [[["類型", "Type"], ["低度支援住宿", "Low-support residence"]], [["適合", "Suits"], ["有自理能力，社區生活仍需協助", "Self-care, some help in community living"]], [["申請", "Apply"], ["社工或服務單位經 CRSRehab 轉介", "Social worker or unit via CRSRehab"]], [["費用", "Fee"], ["每月 $897 或 $977", "$897 or $977 a month"]]],
     elig: [["年滿 15 歲", "Aged 15 or above"], ["能大致獨立生活（有自理能力），但在家務（如煮食）、乘搭交通或購物等社區生活方面需某程度協助", "Can mostly live independently (self-care) but needs some help with housework such as cooking, transport or shopping"], ["現時能以某種能力就業或接受職業訓練", "Currently working or in vocational training"], ["身心狀況適合群體生活；身體健康，沒有傳染病，亦沒有濫用藥物或酗酒", "Suited to group living; healthy, no infectious disease, no drug or alcohol misuse"]],
     wait: ["全港輔助宿舍（各類）2025-26 年度平均輪候 54.7 個月（約 4.6 年）；35 間，927 個名額，2,407 人輪候（截至 2026 年 6 月 30 日）。", "All supported hostels: average wait 54.7 months in 2025-26 (about 4.6 years); 35 hostels, 927 places, 2,407 applicants (as at 30 June 2026)."],
     info: ["評估時，評估員會考慮申請人的社區生活能力，例如使用交通工具、使用電話、購物及道路安全知識，是否符合入住輔助宿舍的條件。", "The assessor considers community living skills such as using transport and the telephone, shopping and road safety when deciding on a supported hostel."],
     apply: ["經社工或康復服務單位職員轉介至 CRSRehab；申請不收任何費用", "Referral by a social worker or rehab unit staff to CRSRehab; applying is free"],
-    fee: ["按社署標準收費，金額每年調整，請向學校社工查詢最新收費", "SWD standard fees, adjusted every year; ask the school social worker for the latest amount"],
-    more: SWD("")
+    fee: ["殘疾程度達 50% 的成人每月 $897；殘疾程度達 100% 的成人或傷殘津貼受惠人每月 $977（社署認可收費，截至 2025 年 9 月 1 日）。其他雜費請向宿舍查詢。", "$897 a month for adults with 50% disability; $977 for adults with 100% disability or those on Disability Allowance (SWD approved fees as at 1 September 2025). Ask the hostel about other charges."],
+    more: SWD(""),
+    om: { yes: ["15 歲或以上、大致能獨立生活，正在工作或接受職業訓練的人士", "People aged 15+ who can largely live independently and are working or in vocational training"], no: ["日常起居需要職員經常照顧的人士，可考慮中度智障人士宿舍（R2）", "Those who need regular personal care may consider HMMH (R2)"], next: ["與學校社工商討，並練習乘車、購物、煮食等社區生活技能。", "Talk with the school social worker and practise travel, shopping and cooking."] }
   },
   {
     code: "R4", kind: "pair", route: "crs",
@@ -1587,7 +1659,7 @@ const LINES = [
     lead: ["申請康復服務時，可選擇將日間訓練與住宿服務「綁定配對」，即宿舍與日間中心位於鄰近或同一地點（一條龍）。在路綫圖上，它就像日間綫與住宿綫之間的轉綫站。", "When applying, you may choose to “pair” day training with residential services, so the hostel and day centre are at the same site or nearby (one-stop). On the route map it is like an interchange between the Day Line and the Residential Line."],
     examples: [[["展能中心暨宿舍", "DAC cum hostel"], ["展能中心 D1 ⇄ 嚴重智障人士宿舍 R1", "DAC D1 ⇄ HSMH R1"]], [["中度智障人士宿舍＋鄰近綜合職業康復服務中心", "HMMH + nearby IVRSC"], ["綜合職業康復 D2 ⇄ 中度智障人士宿舍 R2", "IVRSC D2 ⇄ HMMH R2"]]],
     pros: [["減少交通折騰：宿舍與日間中心同處，省去每日接送", "Less travel: hostel and day centre together, no daily pick-up"], ["照顧更全面：同一團隊負責住宿與訓練，溝通更緊密", "Fuller care: one team handles living and training, with closer communication"], ["適應更容易：生活與訓練在熟悉環境中進行，安全感更強", "Easier adjustment: life and training in a familiar setting feel safer"]],
-    cons: [["輪候時間較長：「一條龍」位置選擇較少，排隊時間可能更長", "Longer wait: fewer one-stop places, so the queue may be longer"], ["錯失獨立空缺：若區內有獨立宿舍空位，因已選「配對」，系統不會安排該空缺", "Missed standalone vacancies: a standalone hostel place will not be offered because “paired” is chosen"], ["調動彈性較低：日後想轉宿舍，通常需連日間中心一起轉，安排較複雜", "Less flexibility: changing hostel usually means changing day centre too"]],
+    cons: [["輪候時間較長：「一條龍」位置選擇較少，排隊時間可能更長", "Longer wait: fewer one-stop places, so the queue may be longer"], ["錯失獨立空缺：若區內有獨立宿舍空位，因已選「配對」，系統不會安排該空缺", "Missed standalone vacancies: a standalone hostel place will not be offered because “paired” is chosen"], ["如只獲編配日間名額，無論接受或拒絕，都不影響配對服務的輪候次序", "If only a day place is offered, accepting or declining it does not affect your turn for the paired service"], ["調動彈性較低：日後想轉宿舍，通常需連日間中心一起轉，安排較複雜", "Less flexibility: changing hostel usually means changing day centre too"]],
     steps: [
       { t: ["申請時決定", "Decide when applying"], d: ["在申請表「服務安排」部分勾選需要配對的服務。", "Tick the paired service in the “Service arrangements” part of the form."] },
       { t: ["輪候期間", "While waiting"], d: ["在「配對服務」輪候隊伍中排隊；若只有單項服務有位，一般不會安排，除非家長同意暫時接受其中一項。", "Queue in the paired list; if only one service has a place it is usually not offered, unless parents agree to accept one for now."] },
@@ -1597,9 +1669,9 @@ const LINES = [
   {
     code: "R5", kind: "cardsSt", route: "dir",
     name: ["自負盈虧及私營院舍", "Self-financing and private homes"], short: ["自負盈虧／私營", "Self-financing"], map: [["自負盈虧／私營", "Self-financing"], ["不經 CRSRehab", "Private homes"]],
-    lead: ["若家庭經濟許可，可考慮非政府機構的「自負盈虧」宿舍或私營殘疾人士院舍。輪候時間較短，甚至可即時入住，但每月費用較高。", "If finances allow, consider NGO self-financing hostels or private residential care homes for persons with disabilities. Waits are shorter, sometimes immediate, but monthly fees are higher."],
+    lead: ["若家庭經濟許可，可考慮非政府機構的「自負盈虧」宿舍或私營殘疾人士院舍。輪候時間一般較短，視乎空缺而定，但每月費用較高。", "If finances allow, consider NGO self-financing hostels or private residential care homes for persons with disabilities. Waits are usually shorter, subject to vacancies, but monthly fees are higher."],
     cards: [
-      { i: "clock", t: ["輪候較短", "Shorter wait"], d: ["不用經 CRSRehab 長時間輪候，有些可即時入住。", "No long CRSRehab wait; some can admit right away."] },
+      { i: "clock", t: ["輪候較短", "Shorter wait"], d: ["不用經 CRSRehab 輪候；能否入住視乎院舍有沒有空缺。", "No CRSRehab queue; admission depends on vacancies."] },
       { i: "coin", t: ["月費較高", "Higher fees"], d: ["收費比資助宿舍高，要計算長遠能否負擔，並了解雜費。", "Fees are higher than subsidised hostels; check long-term affordability and extra charges."] },
       { i: "building", t: ["買位計劃", "Bought Place Scheme"], d: ["政府向私營院舍購買宿位：全港 26 間參與計劃的院舍，共 1,739 個名額。申請 CRSRehab 時，部分類別可同時申請買位院舍。", "The government buys places in private homes: 26 homes with 1,739 places. Some CRSRehab categories can apply for bought places at the same time."] },
       { i: "eye", t: ["先參觀", "Visit first"], d: ["入住前宜先參觀，了解環境、人手、交通及收費細節。", "Visit before deciding: environment, staffing, transport and fees."] }
@@ -1639,8 +1711,8 @@ const LINES = [
     name: ["特殊學校離校生專隊支援", "Designated Team for Special School Leavers"], short: ["離校生專隊", "Leavers’ team"], map: [["離校生專隊", "DT"], ["DT", "Leavers’ team"]],
     lead: ["社會福利署自 2024 年 4 月起，在全港 21 間殘疾人士地區支援中心各設「特殊學校離校生專隊」，為 53 間特殊學校的學生及照顧者提供早期介入及額外支援。", "Since April 2024, SWD has set up a Designated Team for Special School Leavers in 21 District Support Centres, giving early help and extra support to students and carers of 53 special schools."],
     team: { t: ["聖雅各福群會 雅聚天地～地區支援中心（灣仔）（東區）離校生專隊", "St. James’ Settlement – WE NET Club District Support Centre (Wanchai)(Eastern) – Designated Team for Special School Leavers"], addr: ["香港灣仔皇后大道東 258 號灣仔街市地下低層", "LG/F, Wanchai Market, 258 Queen’s Road East, Wan Chai"], tel: "5100 3942" },
-    glance: [[["類型", "Type"], ["離校過渡支援", "Transition support"]], [["適合", "When"], ["畢業前 6 個月（或 12 個月）至離校後 18 個月", "6 (or 12) months before graduation to 18 months after"]], [["申請", "Apply"], ["由學校社工主動轉介", "School social worker refers"]], [["費用", "Fee"], ["全免", "Free"]]],
-    elig: [["將於約 6 個月（或 12 個月）內畢業的在校學生及其照顧者", "Students graduating within about 6 (or 12) months, and their carers"], ["已離校不超過 18 個月的特殊學校畢業生及其照顧者", "Special school graduates who left within the past 18 months, and their carers"]],
+    glance: [[["類型", "Type"], ["離校過渡支援", "Transition support"]], [["適合", "When"], ["畢業前 6 個月（寄宿生為 12 個月）至離校後 18 個月", "6 months before graduation (12 for boarders) to 18 months after"]], [["申請", "Apply"], ["由學校社工主動轉介", "School social worker refers"]], [["費用", "Fee"], ["全免", "Free"]]],
+    elig: [["約 6 個月內畢業的非寄宿生、約 12 個月內畢業的寄宿生，以及他們的照顧者", "Non-boarders graduating within about 6 months, boarders within about 12 months, and their carers"], ["已離校不超過 18 個月的特殊學校畢業生及其照顧者", "Special school graduates who left within the past 18 months, and their carers"]],
     eligNote: ["專隊主要服務由教育局／社署配對至該中心的特殊學校學生及其照顧者。", "The team mainly serves students of special schools matched to the centre by EDB / SWD, and their carers."],
     svc: [
       { i: "home", t: ["個案輔導及家訪", "Casework & home visits"], d: ["專隊在畢業前主動聯絡照顧者，提供照顧及相處技巧訓練，並透過家訪及面談，制訂離校後 18 個月內的照顧計劃。", "Before graduation the team contacts carers, trains them in caring and getting along with their child, and plans care for the first 18 months after leaving school."] },
@@ -1743,7 +1815,7 @@ const TERMINUS = {
     { i: "building", t: ["匡智會", "Hong Chi Association"], s: ["展能中心、宿舍、職業康復", "DACs, hostels, vocational rehab"], u: ["https://www.hongchi.org.hk/", "https://www.hongchi.org.hk/"] },
     { i: "school", t: ["賽馬會匡智學校", "JC Hong Chi School"], s: ["學校網站", "School website"], u: ["http://www.jchcs.edu.hk", "https://www.jchcs.edu.hk/it-school/php/webcms/public/mainpage/main.php?x=1&lang=en"] }
   ],
-  contact: { t: ["與學校社工同行", "Walk with the school social worker"], d: ["每個孩子的能力與每個家庭的處境都不同。最適合你們的安排，往往在一次又一次的傾談中慢慢成形。有任何疑問，歡迎隨時聯絡學校社工。", "Every child and every family is different. The best arrangement usually takes shape over several conversations. Contact the school social worker any time you have questions."] },
+  contact: { t: ["與學校社工同行", "Walk with the school social worker"], d: ["每個孩子的能力與每個家庭的處境都不同。最適合你們的安排，往往在一次又一次的商討中慢慢成形。有任何疑問，歡迎隨時聯絡學校社工。", "Every child and every family is different. The best arrangement usually takes shape over several conversations. Contact the school social worker any time you have questions."] },
   teacher: {
     t: ["給老師及社工", "For teachers and social workers"],
     semis: {
@@ -1766,7 +1838,7 @@ const TERMINUS = {
       ]
     },
     employers: {
-      t: ["僱主資助（安排實習或與僱主傾談時用）", "Employer schemes (for work placements and employer talks)"],
+      t: ["僱主資助（安排實習或與僱主商談時用）", "Employer schemes (for work placements and employer talks)"],
       items: [
         ["勞工處「就業展才能計劃」：僱主 9 個月內最多 $60,000 津貼；指導員獎勵金 $1,500。", "Labour Department WOPS: up to $60,000 over 9 months for employers; $1,500 for a mentor."],
         ["社署「殘疾僱員支援計劃」：輔助儀器或改裝工作間每個申請最多 $40,000；導師獎勵金 1 個月 $500、2 個月 $1,000。", "SWD Support Programme for Employees with Disabilities: up to $40,000 for assistive devices or workplace changes; mentor award $500 for 1 month, $1,000 for 2."],
@@ -1777,13 +1849,13 @@ const TERMINUS = {
   artCap: ["《我的多元出路》資訊冊封面畫作 · 本校畢業生 Nidhan 創作", "Cover artwork of the “My Diversified Pathways” booklet · by our graduate Nidhan"],
   foot: [
     ["本平台內容整理自本校《我的多元出路》資訊冊、社會福利署、職業訓練局及各服務機構的公開資料，只供參考；實際服務內容、收費及輪候情況，以各機構最新公布為準。", "Compiled from our school’s “My Diversified Pathways” booklet and public information from SWD, VTC and service organisations, for reference only. Services, fees and waiting times follow each organisation’s latest announcements."],
-    ["影片為粵語旁白，存放在學校電腦，由社工講解時播放。內容更新：2026 年 10 月 30 日（加入教育局「特殊學校離校生的多元出路簡介會」2026 年 10 月資料）。", "Videos are narrated in Cantonese and kept on the school computer for the social worker to play. Content updated 30 October 2026, with information from the EDB briefing on pathways for special school leavers (October 2026)."]
+    ["服務介紹影片由本校製作，中文頁為粵語旁白，英文頁為英語旁白。內容更新：2026 年 12 月 28 日。每頁底部列明資料日期及來源；沒有重新核對的電話、地址及收費，請先向機構查證。", "Service videos are made by our school: Cantonese on Chinese pages, English on English pages. Content updated 28 December 2026. Each page shows its information date and source at the bottom; please confirm phones, addresses and fees that were not re-checked."]
   ]
 };
 
 const ROUTES = [
   { line: "prep", i: "train", go: "P1", t: ["我想由頭開始", "Start from the beginning"], d: ["先明白 15 歲開始要準備甚麼：時間線、CRSRehab、輪候時間和在學期間的安排。", "See what starts at 15: the timeline, CRSRehab, waiting times and what happens while still at school."], path: ["P1", "P3", "P4", "P7"] },
-  { line: "ring", i: "compass", go: "F1", t: ["我想先想清楚孩子需要", "Think about my child’s needs first"], d: ["用六大考慮，整理與社工傾談的問題。", "Use the six key factors to prepare questions for the social worker."], path: ["F1", "F2", "F3", "F6"] },
+  { line: "ring", i: "compass", go: "F1", t: ["我想先想清楚孩子需要", "Think about my child’s needs first"], d: ["用六大考慮，整理與社工商討的問題。", "Use the six key factors to prepare questions for the social worker."], path: ["F1", "F2", "F3", "F6"] },
   { line: "day", i: "list", go: "D9", t: ["我想直接比較服務", "Compare services directly"], d: ["先看日間訓練比較表，再看住宿和社區支援。", "Start with the day training comparison, then residential and community support."], path: ["D9", "R2", "C1"] }
 ];
 
@@ -1877,9 +1949,9 @@ const BOARD = {
       {
         code: "W2", kind: "bridge",
         name: ["輪候期間可以使用的支援", "Support you can use while waiting"], short: ["過渡支援", "Bridging support"],
-        lead: ["以下服務毋須等待中央轉介系統編配，可以在輪候期間使用。按任何一項，就會去到該服務的介紹。", "These services do not depend on a CRSRehab offer and can be used while you wait. Tap one to open its page."],
+        lead: ["以下服務不必等待中央轉介系統編配，在輪候期間也可以直接查詢或申請。按任何一項，就會去到該服務的介紹。", "These services do not depend on a CRSRehab offer and can be used while you wait. Tap one to open its page."],
         links: [
-          { go: "C2", t: ["特殊學校離校生專隊（DT）", "Designated Team for Special School Leavers (DT)"], d: ["畢業前約 6 個月（或 12 個月）主動聯絡，跟進至離校後 18 個月。", "Makes contact about 6 (or 12) months before graduation and follows up for 18 months after."] },
+          { go: "C2", t: ["特殊學校離校生專隊（DT）", "Designated Team for Special School Leavers (DT)"], d: ["畢業前約 6 個月（寄宿生為 12 個月）主動聯絡，跟進至離校後 18 個月。", "Makes contact about 6 months before graduation (12 for boarders) and follows up for 18 months after."] },
           { go: "C1", t: ["殘疾人士地區支援中心（DSC）", "District Support Centre (DSC)"], d: ["社區生活訓練、日間照顧及暫顧，以及照顧者支援。", "Community living training, day care and respite, and carer support."] },
           { go: "C3", t: ["綜合社區康復中心（ICRC）", "Integrated Community Rehabilitation Centre (ICRC)"], d: ["為照顧需要高的人士提供日間照顧及家居支援。", "Day care and home-based support for people with high care needs."] },
           { go: "C4", t: ["暫顧服務", "Respite services"], d: ["照顧者臨時有事時的日間或住宿暫顧。", "Day or residential respite when a carer needs a break."] },
@@ -1904,7 +1976,7 @@ const BOARD = {
           ["16:00", ["運動或到公園散步", "Exercise or a walk in the park"], "out"],
           ["18:00", ["協助準備晚餐", "Help prepare dinner"], "home"],
           ["19:00", ["晚膳及收拾", "Dinner and tidy up"], "home"],
-          ["20:00", ["自由時間、與家人傾談", "Free time, talk with the family"], "fun"],
+          ["20:00", ["自由時間、與家人談天", "Free time, talk with the family"], "fun"],
           ["21:30", ["梳洗、上床", "Wash and go to bed"], "self"]
         ],
         note: ["修改只會儲存在這部裝置的瀏覽器，不會上載。請勿輸入孩子的姓名或其他個人資料。", "Changes are kept only in this device’s browser and are never uploaded. Please do not enter your child’s name or other personal details."]
@@ -1980,10 +2052,10 @@ const BOARD = {
         lead: ["孩子離校後要每天自行出入，以下三項與出行最有關。", "After leaving school your child will travel every day. These three things matter most for getting around."],
         cards: [
           { i: "ticket", t: ["殘疾人士登記證", "Registration Card for People with Disabilities"], d: ["由勞工及福利局中央殘疾人士登記處簽發，證明持證人已登記；它本身不是優惠證。家長或法定監護人可代為申請，亦可網上申請。查詢：2180 9384。", "Issued by the Labour and Welfare Bureau’s Central Registry for Rehabilitation to show the holder is registered; it is not a concession card in itself. Parents or a legal guardian may apply for the person, also online. Enquiries: 2180 9384."], u: ["https://www.lwb.gov.hk/tc/servicedesk/crr_rc/download_crr.html", "https://www.lwb.gov.hk/en/servicedesk/crr_rc/download_crr.html"] },
-          { i: "coin", t: ["$2 乘車優惠", "$2 fare concession"], d: ["12 至 64 歲、領取傷殘津貼或殘疾程度達 100% 的綜援受助人，可以每程 $2 乘搭指定公共交通工具。", "People aged 12 to 64 who receive Disability Allowance, or CSSA with 100% disability, can travel on specified public transport for $2 a trip."], u: ["https://www.lwb.gov.hk/tc/highlights/fare_concession/", "https://www.lwb.gov.hk/en/highlights/fare_concession/"] },
+          { i: "coin", t: ["公共交通票價優惠（「兩蚊兩折」）", "Public transport fare concession"], d: ["2026 年 4 月 3 日起，成人票價 $10 或以下，每程付 $2；高於 $10，付成人票價的兩折（例如 $20 的車程付 $4）。60 歲以下人士須領取傷殘津貼，或屬殘疾程度達 100% 的綜援受助人，並使用已加上「殘疾人士身分」的個人八達通；60 歲或以上人士使用樂悠咭。適用的交通工具及路線，以運輸署公布為準。", "From 3 April 2026: pay $2 a trip when the adult fare is $10 or below, or 20% of the adult fare when it is above $10 (for example, $4 for a $20 trip). People under 60 must receive Disability Allowance, or CSSA with 100% disability, and use a Personalised Octopus with “Persons with Disabilities Status”; those aged 60 or above use a JoyYou Card. See the Transport Department for the services covered."], u: ["https://www.td.gov.hk/tc/gov_public_transport_fare_concession/index.html", "https://www.td.gov.hk/en/gov_public_transport_fare_concession/index.html"] },
           { i: "wheel", t: ["復康巴士", "Rehabus"], d: ["由香港復康會營辦，為行動不便人士提供交通服務；須先登記，再預約。", "Run by the Hong Kong Society for Rehabilitation for people with mobility difficulties; register first, then book."], u: ["https://www.rehabsociety.org.hk/", "https://www.rehabsociety.org.hk/en/"] }
         ],
-        tip: ["大部分日間服務中心不提供接送，宜在學時已讓孩子練習乘搭公共交通工具（見 H3）。", "Most day service centres do not provide transport, so let your child practise using public transport while still at school (see H3)."]
+        tip: ["日間服務中心不一定提供接送，宜在學時已讓孩子練習乘搭公共交通工具（見 H3）。", "Day service centres do not always provide transport, so let your child practise using public transport while still at school (see H3)."]
       }
     ]
   });
@@ -2006,7 +2078,7 @@ const BOARD = {
         [["每天自己梳洗、更衣，注意儀容", "Wash and dress every day, and keep a tidy appearance"], ["摺衣服、抹枱、洗碗", "Fold clothes, wipe the table, wash dishes"], ["準備簡單的小食或飲品", "Prepare a simple snack or drink"], ["保管自己的物品，例如銀包、鎖匙", "Look after own things, such as a wallet and keys"]],
         ["給孩子足夠時間完成，不要急於代勞。", "Give your child time to finish; do not rush to do it for them."]),
       skills("H3", "bus", ["社區獨立", "Getting around the community"], ["社區獨立", "Community"],
-        ["大部分日間服務中心不提供接送，在社區自行出入是重要的一步。", "Most day service centres do not provide transport, so getting around alone is an important step."],
+        ["日間服務中心不一定提供接送，在社區自行出入是重要的一步。", "Day service centres do not always provide transport, so getting around alone is an important step."],
         [["用八達通乘搭巴士或港鐵，先由熟悉的路綫開始", "Use an Octopus card on buses or the MTR, starting with a familiar route"], ["認識由家到中心的路綫及途中的地標", "Learn the route from home to the centre and the landmarks on the way"], ["購物付款，核對找續", "Pay at a shop and check the change"], ["遵守交通規則，注意自身安全", "Follow road safety rules and stay safe"]],
         ["先陪同，再在遠處跟隨，最後讓孩子獨自出行。", "Go together first, then follow from a distance, then let your child travel alone."]),
       skills("H4", "heart", ["情緒與求助", "Emotions and asking for help"], ["情緒與求助", "Emotions"],
@@ -2064,7 +2136,7 @@ const BOARD = {
   );
   TERMINUS.foot = [
     ["本平台內容整理自本校《我的多元出路》資訊冊，以及社會福利署、勞工處、勞工及福利局、職業訓練局、監護委員會、香港教育大學及各服務機構的公開資料，只供參考；實際服務內容、收費及輪候情況，以各機構最新公布為準。", "Compiled from our school’s “My Diversified Pathways” booklet and public information from SWD, the Labour Department, the Labour and Welfare Bureau, VTC, the Guardianship Board, EdUHK and service organisations, for reference only. Services, fees and waiting times follow each organisation’s latest announcements."],
-    ["服務介紹影片由本校以電腦合成語音製作：中文頁為粵語旁白，英文頁為英語旁白。內容更新：2026 年 12 月 21 日。", "The service videos were made by our school with computer-generated voices: Cantonese narration on Chinese pages, English narration on English pages. Content updated 21 December 2026."]
+    ["服務介紹影片由本校以電腦合成語音製作：中文頁為粵語旁白，英文頁為英語旁白。內容更新：2026 年 12 月 28 日。每頁底部列明資料日期及來源；沒有重新核對的電話、地址及收費，請先向機構查證。", "The service videos were made by our school with computer-generated voices: Cantonese narration on Chinese pages, English narration on English pages. Content updated 28 December 2026. Each page shows its information date and source; please confirm phones, addresses and fees that were not re-checked."]
   ];
 
   /* ---------- 章節一覽（首頁卡片） ---------- */
@@ -2192,12 +2264,73 @@ const more = (s) => s.more ? `<a class="more z" href="${esc(s.more[0])}" target=
 const steps = (arr) => `<ol class="mini">${arr.map((x, i) => `<li><span class="n">${i + 1}</span><div><b>${T(x.t)}</b><p>${T(x.d)}</p></div></li>`).join("")}</ol>`;
 const chain = (arr) => `<ol class="mini m${arr.length}">${arr.map((x, i) => `<li><span class="n">${i + 1}</span><div><b>${T(x)}</b></div></li>`).join("")}</ol>`;
 const chipsets = (sets) => sets.map((cs) => sub(cs.t) + `<div class="chips">${cs.c.map((x) => `<span>${T(x)}</span>`).join("")}</div>`).join("");
-const askBox = (q, code) => q ? `<div class="ask">${ic("chat")}<div><small>${T(["與社工傾談時可以問", "Ask the social worker"])}</small><b>${T(q)}</b>${code ? `<label><input type="checkbox" data-store="ask-${code}">${T(["已和社工傾談", "Discussed with the social worker"])}</label>` : ""}</div></div>` : "";
+const askBox = (q, code) => q ? `<div class="ask">${ic("chat")}<div><small>${T(["與社工商討時可以問", "Ask the social worker"])}</small><b>${T(q)}</b>${code ? `<label><input type="checkbox" data-store="ask-${code}">${T(["已和社工商討", "Discussed with the social worker"])}</label>` : ""}</div></div>` : "";
 function waitsChart(w) {
   const pct = (v) => Math.min(100, v / w.max * 100).toFixed(1);
   return `<div class="waits" style="--ref:${pct(w.ref)}%"><div class="wt-row wt-refrow" aria-hidden="true"><span class="wt-l"></span><span class="wt-track"><em>${T(w.refLabel)}</em></span><span class="wt-v"></span></div>${w.rows.map((r) => `<a class="wt-row" data-line="${r.line}" href="#${r.go}"><span class="wt-l">${T(r.s)}</span><span class="wt-track"><i style="width:${pct(r.m)}%"></i></span><span class="wt-v"><b>${r.m}</b> ${T(["個月", "months"])}<small>${T(["約 " + (r.m / 12).toFixed(1) + " 年", "about " + (r.m / 12).toFixed(1) + " years"])}</small></span></a>`).join("")}</div>`;
 }
-const routeTag = (r) => r === "crs" ? `<span class="tk crs"><i></i>${T(["經 CRSRehab 輪候", "Via CRSRehab"])}</span>` : r === "dir" ? `<span class="tk"><i></i>${T(["不經 CRSRehab", "Not via CRSRehab"])}</span>` : "";
+const fold = (t, html, cls) => `<details class="fold ${cls || ""}"><summary><span>${T(t)}</span>${ic("chevD", "chev")}</summary><div class="fold-b">${html}</div></details>`;
+const oneMin = (s) => { const o = s.om, row = (i, k, v, c) => v ? `<div class="${c || ""}"><dt>${ic(i)}${T(k)}</dt><dd>${T(v)}</dd></div>` : ""; return `<section class="onemin"><h2>${T(["一分鐘看懂", "In one minute"])}</h2><dl>${row("check", ["適合", "Suits"], o.yes)}${row("alert", ["未必適合", "May not suit"], o.no)}${row("file", ["怎樣申請", "How to apply"], o.apply || s.apply)}${row("coin", ["費用", "Fees"], o.fee || s.fee)}${row("chevR", ["下一步", "Next step"], o.next, "w")}</dl></section>`; };
+const tableBlock = (tb) => (tb.warn ? call("warn", tb.warn) : "") + `<div class="tbl-wrap" style="margin-top:10px"><table class="cmp" style="min-width:0"><thead><tr>${tb.head.map((hd) => `<th>${T(hd)}</th>`).join("")}</tr></thead><tbody>${tb.rows.map((r) => `<tr>${r.map((cell, ci) => ci === 0 ? `<th scope="row"><b>${T(cell)}</b></th>` : `<td>${T(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` + (tb.note ? `<p class="src">${T(tb.note)}</p>` : "");
+const META = {
+  P1: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  P2: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  P3: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校生涯規劃時間線；應用學習調適課程資料來自明愛樂務 2026–2028 課程概覽。", "Our school’s career planning timeline; Applied Learning details from the Caritas Lok Mo 2026–2028 overview."] },
+  P9: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  P10: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  F1: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  F2: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  F3: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  F4: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  F5: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  F6: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  D9: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["整理自本章各站；平均輪候時間為社署 2025-26 年度數字，各項資料的來源見個別頁面。", "Compiled from the stations in this chapter; waits are SWD figures for 2025-26. See each page for its source."] },
+  W1: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  W2: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  W3: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  H1: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  H2: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  H3: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  H4: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  H5: { k: "sch", d: ["2026 年 10 月", "October 2026"], s: ["本校《我的多元出路》資訊冊及一般建議，請與學校社工、老師或治療師商討。", "Our school’s booklet and general advice; discuss with the school social worker, teachers or therapists."] },
+  P4: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）；社署展能中心編配日期（截至 2026 年 6 月 30 日）；平均輪候時間來自教育局簡介會的社署簡報（2026 年 10 月）。", "SWD CRSRehab Manual of Procedures (revised May 2026); SWD allocation dates as at 30 June 2026; average waits from SWD’s briefing at the EDB session (October 2026)."], ok: 1 },
+  P5: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署《殘疾人士住宿服務評估機制評估員手冊》（2025 年 3 月）。", "SWD Assessor’s Manual for the residential needs assessment (March 2025)."] },
+  P6: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["社會福利署 CRSRehab-IPD 表格 1 及程序手冊（2026 年 5 月修訂版）。", "SWD CRSRehab-IPD Form 1 and Manual of Procedures (revised May 2026)."], ok: 1 },
+  P7: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）及社署回覆（經學校社工查詢，2026 年 12 月）。「最常用」的說法屬學校社工經驗。實際做法以社署最新指引為準。", "SWD CRSRehab Manual of Procedures (revised May 2026) and SWD’s reply via the school social worker (December 2026). “Most often used” is the social worker’s experience. SWD’s latest guidance prevails."], ok: 1 },
+  P8: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）。第 1 題及選擇地區的考慮屬一般建議。", "SWD CRSRehab Manual of Procedures (revised May 2026). Question 1 and the advice on choosing districts are general advice."], ok: 1 },
+  D1: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署網頁及認可收費表（截至 2025 年 9 月 1 日）；輪候時間為 2025-26 年度數字。", "SWD web page and approved fees (as at 1 September 2025); waiting time is for 2025-26."] },
+  D2: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署網頁（服務名額截至 2026 年 9 月）；家長常問部分參考匡智會《出路錦囊》（2022）。", "SWD web page (places as at September 2026); parents’ questions draw on Hong Chi Association’s booklet (2022)."] },
+  D3: { k: "org", d: ["2026 年 11 月", "November 2026"], s: ["匡智松嶺《服務簡介》（2026 年 11 月）及明愛樂務課程簡介（2024 年 5 月）等單張。", "Hong Chi Pinehill briefing (November 2026) and Caritas Lok Mo course booklet (May 2024) and leaflets."] },
+  D4: { k: "org", d: ["2026 年 10 月", "October 2026"], s: ["職業訓練局展亮技能發展中心。", "SHINE, Vocational Training Council."] },
+  D5: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["社會福利署輔助就業培訓單位名單（2026 年 7 月；營辦機構數目由本校按名單點算）及程序手冊（2026 年 5 月修訂版）。", "SWD list of SET units (July 2026; number of organisations counted by our school) and Manual of Procedures (revised May 2026)."], ok: 1 },
+  D6: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["勞工處展能就業科。", "Selective Placement Division, Labour Department."] },
+  D7: { k: "org", d: ["2026 年 7 月", "July 2026"], s: ["賽馬會特教青年學苑 2026/27 學制及課程概覽、中期成果概覽。", "JCYASEN Study & Course Overview 2026/27 and Interim Achievements Booklet."] },
+  D8: { k: "org", d: ["2026 年 1 月", "January 2026"], s: ["思拔中心服務簡介、收費表及繳費條款（2026 年 1 月 1 日生效）。", "The Nesbitt Centre brochure, fees and payment terms (effective 1 January 2026)."] },
+  R1: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["已核對收費、輪候人數及輪候時間：社會福利署認可收費表（截至 2025 年 9 月 1 日）、輪候統計（截至 2026 年 6 月 30 日）；服務內容整理自社署網頁及本校資訊冊。", "Fees, queue numbers and waiting times checked: SWD approved fees (as at 1 September 2025) and waiting statistics (as at 30 June 2026); service content from the SWD web page and our booklet."], ok: 1 },
+  R2: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["已核對收費、輪候人數及輪候時間：社會福利署認可收費表（截至 2025 年 9 月 1 日）、輪候統計（截至 2026 年 6 月 30 日）；服務內容整理自社署網頁及本校資訊冊。", "Fees, queue numbers and waiting times checked: SWD approved fees (as at 1 September 2025) and waiting statistics (as at 30 June 2026); service content from the SWD web page and our booklet."], ok: 1 },
+  R3: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["已核對收費、輪候人數及輪候時間：社會福利署認可收費表（截至 2025 年 9 月 1 日）、輪候統計（截至 2026 年 6 月 30 日）；服務內容整理自社署網頁及本校資訊冊。", "Fees, queue numbers and waiting times checked: SWD approved fees (as at 1 September 2025) and waiting statistics (as at 30 June 2026); service content from the SWD web page and our booklet."], ok: 1 },
+  R4: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["社會福利署《康復服務中央轉介系統程序手冊》（2026 年 5 月修訂版）第 2.23 段；好處及考慮事項屬一般建議。", "SWD CRSRehab Manual of Procedures (revised May 2026), para. 2.23; pros and cons are general advice."], ok: 1 },
+  C2: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["立法會文件（2024 年 4 月 30 日）；專隊電話及地址請先查證。", "LegCo paper (30 April 2024); please confirm the team’s phone and address."], ok: 1 },
+  A4: { k: "off", d: ["2026 年 12 月 28 日", "28 December 2026"], s: ["已核對票價優惠：運輸署。殘疾人士登記證及復康巴士資料整理於 2026 年 10 月。", "Fare concession checked with the Transport Department. Registration card and Rehabus details compiled October 2026."], ok: 1 },
+  R5: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署及本校資訊冊。", "SWD and our school’s booklet."] },
+  R6: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署網頁。", "SWD web page."] },
+  C1: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署網頁。", "SWD web page."] },
+  C3: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署網頁。", "SWD web page."] },
+  C4: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署網頁。", "SWD web page."] },
+  C5: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署及各機構公開資料。", "Public information from SWD and organisations."] },
+  C6: { k: "org", d: ["2026 年 10 月", "October 2026"], s: ["匡智會《出路錦囊》（2022）及本校資訊冊。", "Hong Chi Association’s booklet (2022) and our school’s booklet."] },
+  A1: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["監護委員會公開資料。", "Guardianship Board public information."] },
+  A2: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署公開資料。", "SWD public information."] },
+  A3: { k: "off", d: ["2026 年 10 月", "October 2026"], s: ["社會福利署特殊需要信託辦事處。", "SWD Special Needs Trust Office."] }
+};
+/* information date and source, shown at the foot of every station */
+const KIND = { off: ["官方資料", "Official information"], org: ["服務機構資料", "From the service organisation"], sch: ["學校社工經驗及一般建議", "School experience and general advice"] };
+function srcLine(s) {
+  const m = META[s.code]; if (!m) return "";
+  const when = m.ok ? ["資料核對：" + m.d[0], "Checked: " + m.d[1]] : m.k === "sch" ? ["內容整理：" + m.d[0], "Compiled: " + m.d[1]] : ["資料日期：" + m.d[0] + "（電話、地址及收費請先向機構查證）", "Information date: " + m.d[1] + " (please confirm phones, addresses and fees)"];
+  return `<div class="meta-src"><span class="tk">${T(KIND[m.k])}</span><p><b>${T(when)}</b>${T(m.s)}</p></div>`;
+}
+const routeTag = (r) => r === "crs" ? `<span class="tk crs"><i></i>${T(["經 CRSRehab 輪候", "Via CRSRehab"])}</span>` : r === "dir" ? `<span class="tk"><i></i>${T(["不經 CRSRehab", "Not via CRSRehab"])}</span>` : r === "both" ? `<span class="tk"><i></i>${T(["可直接申請，或經 CRSRehab", "Apply directly, or via CRSRehab"])}</span>` : "";
 function qaBlock(list, extraCls) {
   return `<div class="qas ${extraCls || ""}">${list.map((x, i) => `<details class="qa"><summary><span class="q">Q${i + 1}</span><span>${T(x.q)}</span>${ic("chevD", "chev")}</summary><div class="a">${x.a.map((p) => {
     if (Array.isArray(p)) return `<p>${T(p)}</p>`;
@@ -2217,38 +2350,36 @@ function filmBlock(s) {
 /* ---------- station bodies by kind ---------- */
 const BODY = {
   std(s) {
-    let h = `<p class="lead">${T(s.lead)}</p>` + call("info", s.info);
-    if (s.glance) h += glance(s.glance);
+    let h = `<p class="lead">${T(s.lead)}</p>` + (s.om ? oneMin(s) : "") + call("info", s.info);
+    if (s.glance && !s.om) h += glance(s.glance);
     if (s.wait) h += call("info", s.wait, "clock");
     if (s.warn) h += call("warn", s.warn);
     let left = "";
     if (s.elig) left += sub(["服務對象", "Who it serves"]) + checks(s.elig) + (s.eligNote ? `<p class="src">${T(s.eligNote)}</p>` : "");
     if (s.campus) left += sub(["三個訓練場地", "Three campuses"]) + `<ul class="checks">${s.campus.map((c) => `<li><span><b>${T(c[0])}</b>${c[1][0] ? ` · ${T(c[1])}` : ""}</span></li>`).join("")}</ul><p class="src">${T(s.campusNote)}</p>`;
     if (s.team) left += sub(["本校的專隊", "Our school’s team"]) + `<div class="card"><span class="ib">${ic("pin")}</span><b>${T(s.team.t)}</b><p class="addr">${T(s.team.addr)}</p><p class="addr">${ic("phone")} ${esc(s.team.tel)}</p></div>`;
-    const right = s.svc ? sub(s.code === "A1" ? ["監護人可獲賦予的權力（例子）", "Powers a guardian may be given (examples)"] : ["服務內容", "Services"]) + svcList(s.svc) + (s.svcNote ? `<p class="src">${T(s.svcNote)}</p>` : "") : "";
+    const right = s.svc ? sub(s.code === "A1" ? ["監護人可獲賦予的權力（例子）", "Powers a guardian may be given (examples)"] : ["服務內容", "Services"]) + svcList(s.svc) + (s.svc.some((x) => x.x) ? fold(["展開：服務詳情", "More: service details"], svcList(s.svc.filter((x) => x.x).map((x) => ({ i: x.i, t: x.t, d: x.x })))) : "") + (s.svcNote ? `<p class="src">${T(s.svcNote)}</p>` : "") : "";
     h += left ? `<div class="cols"><div>${left}</div><div>${right}</div></div>` : right;
     if (s.steps) h += sub(["申請步驟", "How to apply"]) + steps(s.steps);
     if (s.flow) h += sub(s.flow.t) + chain(s.flow.steps);
     if (s.ladder) h += sub(s.ladder.t) + chain(s.ladder.steps);
-    if (s.courseTable) h += sub(["課程（2026 年 10 月）", "Courses (October 2026)"]) + `<div class="tbl-wrap"><table class="cmp ctbl"><thead><tr><th>${T(["類別", "Type"])}</th><th>${T(["課程", "Course"])}</th><th>${T(["開辦中心", "Campus"])}</th></tr></thead><tbody>${s.courseTable.map((r) => `<tr><td>${T(r.k)}</td><td><b>${T(r.n)}</b></td><td>${r.w[0] ? T(r.w) : T(["請向展亮查詢", "Ask Shine"])}</td></tr>`).join("")}</tbody></table></div><p class="src">${T(s.cnote)}</p>`;
-    if (s.chipsets) h += chipsets(s.chipsets);
-    if (s.svc2) h += sub(s.svc2t) + svcList(s.svc2);
-    if (s.cardSec) h += sub(s.cardSec.t) + cards(s.cardSec.items, s.cardSec.cls || "cards4");
-    if (s.centres) h += sub(["中心及可選擇的課程", "Centres and courses"]) + `<div class="cards4">${s.centres.map((c) => {
+    if (s.courseTable) h += fold(["展開：課程及開辦中心（2026 年 10 月）", "More: courses and campuses (October 2026)"], `<div class="tbl-wrap"><table class="cmp ctbl"><thead><tr><th>${T(["類別", "Type"])}</th><th>${T(["課程", "Course"])}</th><th>${T(["開辦中心", "Campus"])}</th></tr></thead><tbody>${s.courseTable.map((r) => `<tr><td>${T(r.k)}</td><td><b>${T(r.n)}</b></td><td>${r.w[0] ? T(r.w) : T(["請向展亮查詢", "Ask Shine"])}</td></tr>`).join("")}</tbody></table></div><p class="src">${T(s.cnote)}</p>`);
+    if (s.chipsets) h += s.om ? fold(s.chipT || ["展開：訓練及課程例子", "More: examples of training and courses"], chipsets(s.chipsets)) : chipsets(s.chipsets);
+    if (s.svc2) h += s.om ? fold(["展開：" + s.svc2t[0], "More: " + s.svc2t[1]], svcList(s.svc2)) : sub(s.svc2t) + svcList(s.svc2);
+    if (s.cardSec) h += s.om ? fold(["展開：" + s.cardSec.t[0], "More: " + s.cardSec.t[1]], cards(s.cardSec.items, s.cardSec.cls || "cards4")) : sub(s.cardSec.t) + cards(s.cardSec.items, s.cardSec.cls || "cards4");
+    if (s.centres) h += sub(["兩間中心", "The two centres"]) + `<div class="cards4">${s.centres.map((c) => {
       const grpHtml = c.groups ? c.groups.map((g) => `<div style="margin-top:10px"><div class="kw" style="margin-bottom:5px">${T(g.g)}</div><div class="chips">${g.c.map((x) => `<span>${T(x)}</span>`).join("")}</div></div>`).join("") : `<div class="chips" style="margin-top:10px">${(c.c || []).map((x) => `<span>${T(x)}</span>`).join("")}</div>`;
       const noteHtml = c.notes ? `<ul style="margin:12px 0 0;padding-left:18px;font-size:.88rem;color:var(--ink-2);display:grid;gap:6px">${c.notes.map((n) => Array.isArray(n) ? `<li>${T(n)}</li>` : `<li>${T(n.t)} <a href="#${n.go}" style="color:var(--accent);font-weight:700;text-decoration:underline">${n.go} →</a></li>`).join("")}</ul>` : "";
       const ctHtml = c.contact ? `<p class="addr" style="margin-top:10px;padding-top:10px;border-top:1px dashed var(--hair)">${T(c.contact)}</p>` : "";
-      return `<div class="card"><span class="ib">${ic("pin")}</span><b>${T(c.t)}</b><div class="kw">${T(c.s)}</div>${grpHtml}${noteHtml}${ctHtml}</div>`;
+      return `<div class="card"><span class="ib">${ic("pin")}</span><b>${T(c.t)}</b><div class="kw">${T(c.s)}</div>${c.sum ? `<p>${T(c.sum)}</p>` : ""}${ctHtml}${fold(["展開：課程及就業支援", "More: courses and job support"], grpHtml + noteHtml)}</div>`;
     }).join("")}</div><p class="src">${T(s.cnote)}</p>`;
-    if (s.tables) s.tables.forEach((tb) => {
-      h += sub(tb.t) + (tb.warn ? call("warn", tb.warn) : "") + `<div class="tbl-wrap" style="margin-top:10px"><table class="cmp" style="min-width:0"><thead><tr>${tb.head.map((hd) => `<th>${T(hd)}</th>`).join("")}</tr></thead><tbody>${tb.rows.map((r) => `<tr>${r.map((cell, ci) => ci === 0 ? `<th scope="row"><b>${T(cell)}</b></th>` : `<td>${T(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` + (tb.note ? `<p class="src">${T(tb.note)}</p>` : "");
-    });
+    if (s.tables) s.tables.forEach((tb) => { h += s.om ? fold(["展開：" + tb.t[0], "More: " + tb.t[1]], tableBlock(tb)) : sub(tb.t) + tableBlock(tb); });
     if (s.contactCard) h += sub(s.contactCard.t) + `<div class="card"><span class="ib">${ic("pin")}</span><p class="addr" style="margin-top:0">${T(s.contactCard.addr)}</p><p class="addr">${ic("phone")} ${esc(s.contactCard.tel)}${s.contactCard.email ? ` · ${esc(s.contactCard.email)}` : ""}</p></div>`;
-    if (s.offices) h += sub(["分區辦事處", "District offices"]) + `<div class="cards3">${s.offices.map((o) => `<div class="card"><span class="ib">${ic("pin")}</span><b>${T(o.t)}</b><p>${T(o.a)}</p><p class="addr">${ic("phone")} ${esc(o.tel)}</p></div>`).join("")}</div>`;
+    if (s.offices) h += fold(["展開：分區辦事處地址及電話", "More: district office addresses and phones"], `<div class="cards3">${s.offices.map((o) => `<div class="card"><span class="ib">${ic("pin")}</span><b>${T(o.t)}</b><p>${T(o.a)}</p><p class="addr">${ic("phone")} ${esc(o.tel)}</p></div>`).join("")}</div>`);
     if (s.streams) h += sub(["課程分流", "Course streams"]) + `<div class="chips">${s.streams.map((x) => `<span>${T(x)}</span>`).join("")}</div>` + sub(["課程例子（節錄）", "Sample courses"]) + `<div class="chips">${s.courses.map((x) => `<span>${T(x)}</span>`).join("")}</div><p class="src">${T(s.cnote)}</p>`;
-    h += af(s) + call("tip", s.tip);
+    h += (s.om ? (s.om.apply || s.om.fee ? fold(["展開：申請及收費詳情", "More: application and fee details"], af(s)) : "") : af(s)) + call("tip", s.tip);
     if (s.qa) h += sub(["家長常問", "Parents often ask"]) + qaBlock(s.qa) + `<p class="src">${T(s.qaSrc || ["整理自匡智會《智閃亮生涯規劃 出路錦囊》（2022）及本校資訊冊；各中心安排或有不同，請以中心最新資料為準。", "Adapted from Hong Chi Association’s pathway booklet (2022) and our school booklet; arrangements differ between centres, so check with each centre."])}</p>`;
-    if (s.other) h += sub(["其他就業途徑", "Other routes to work"]) + cards(s.other, s.other.length % 2 === 0 ? "cards4" : "cards3");
+    if (s.other) h += fold(["展開：其他就業途徑", "More: other routes to work"], cards(s.other, "cards4"));
     if (s.diff) h += sub(s.diff.t) + `<div class="cards4">${s.diff.rows.map((r) => `<div class="card is-link${r.go === s.code ? " is-here" : ""}" data-go="${r.go}" role="link" tabindex="0"><span class="ib" style="font-weight:800;font-size:.8rem">${r.go}</span><b>${T(r.t)}</b><p>${T(r.d)}</p></div>`).join("")}</div>`;
     return h + more(s);
   },
@@ -2265,16 +2396,16 @@ const BODY = {
     g += `<div class="tl-who" style="grid-column:1;grid-row:${pStart} / span ${nP};color:var(--ring);border-top:1px dashed var(--hair-2);padding-top:8px">${ic("users")}${T(["家長", "Parents"])}</div>` + bars(s.parents, pStart, "p");
     return `<p class="lead">${T(s.lead)}</p><div class="tl-wrap" style="margin-top:18px"><div class="tl">${g}</div></div>
       <div class="pidsbox"><span class="big">${T(s.pids.big)}</span><div><small>${T(["下一站 · 最關鍵", "Next stop · key year"])}</small><b>${T(s.pids.b)}</b><small style="letter-spacing:0;text-transform:none;font-weight:600;margin-top:2px">${T(s.pids.s)}</small></div><i class="blink" aria-hidden="true"></i></div>
-      ${sub(["在學時可以及早準備", "Prepare early while at school"])}${checks(s.early)}`;
+      ${sub(["在學時可以及早準備", "Prepare early while at school"])}${checks(s.early)}${call("info", ["「應用學習調適課程」在學期間修讀。以下明愛樂務的四個課程只收輕度智障學生；展亮亦有開辦同類課程，按 2024–26 年度單張，部分課程接受能力較佳的中度智障學生；最新安排請先向學校查詢。", "Adapted Applied Learning courses are taken while at school. The four Caritas Lok Mo courses below are for students with mild intellectual disability only; SHINE also runs such courses, and its 2024–26 leaflet shows that some accept more able students with moderate intellectual disability. Ask the school about the latest arrangements."])}${fold(["展開：" + s.apl.t[0], "More: " + s.apl.t[1]], tableBlock(s.apl))}`;
   },
   crs(s) {
     let h = `<p class="lead">${T(s.lead)}</p>` + glance(s.glance);
-    h += sub(["A · 透過這個系統，你可以", "A · Through this system you can"]) + cards(s.can);
-    h += sub(["B · 服務類別", "B · Service categories"]) + `<div class="cards4">${s.cats.map((c) => `<div class="card" data-line="${c.line}"><span class="ib">${ic(c.line === "day" ? "sun" : "home")}</span><b>${T(c.t)}</b><div class="kw">${T(c.s)}</div><ul class="checks" style="margin-top:10px">${c.items.map((x) => `<li><span><b>${T(x[0])}</b><span style="display:block;color:var(--ink-2);font-size:.9rem">${T(x[1])}</span></span></li>`).join("")}</ul></div>`).join("")}</div>`;
-    h += sub(["C · 申請流程三部曲", "C · Three-step application"]) + steps(s.steps);
+    h += sub(["申請三步", "Three steps to apply"]) + steps(s.steps);
     h += `<div class="ticket"><div class="tm"><small>${T(s.ticket.s)}</small><b>${T(s.ticket.b)}</b><p>${T(s.ticket.p)}</p></div><div class="ts">${ic("ticket")}${T(s.ticket.stamp)}</div></div>`;
-    h += sub(["D · 家長注意事項", "D · Notes for parents"]) + cards(s.notes);
-    if (s.waits) h += sub(s.waits.t) + `<p style="color:var(--ink-2);margin-bottom:12px">${T(s.waits.lead)}</p>` + waitsChart(s.waits) + `<p class="src">${T(s.waits.note)}</p>`;
+    if (s.waits) h += sub(s.waits.t) + `<p style="color:var(--ink-2);margin-bottom:12px">${T(s.waits.lead)}</p>` + call("warn", s.waitWarn) + waitsChart(s.waits) + `<p class="src">${T(s.waits.note)}</p>`;
+    h += sub(["家長注意事項", "Notes for parents"]) + cards(s.notes);
+    h += fold(["展開：可輪候的服務類別", "More: services you can wait for"], `<div class="cards4">${s.cats.map((c) => `<div class="card" data-line="${c.line}"><span class="ib">${ic(c.line === "day" ? "sun" : "home")}</span><b>${T(c.t)}</b><div class="kw">${T(c.s)}</div><ul class="checks" style="margin-top:10px">${c.items.map((x) => `<li><span><b>${T(x[0])}</b><span style="display:block;color:var(--ink-2);font-size:.9rem">${T(x[1])}</span></span></li>`).join("")}</ul></div>`).join("")}</div>`);
+    h += fold(["展開：這個系統有甚麼作用", "More: what the system does"], cards(s.can));
     return h + call("warn", s.warn) + `<p class="quote">${T(s.close)}</p>` + more(s);
   },
   assess(s) {
@@ -2295,11 +2426,9 @@ const BODY = {
   },
   qa(s) { return `<p class="lead">${T(s.lead)}</p><div style="margin-top:14px">${qaBlock(s.qa)}</div>` + more(s); },
   cos(s) {
-    return `<p class="lead">${T(s.lead)}</p>` +
-      sub(["在學期間獲編配時的四個選擇", "Four choices if a place is offered while at school"]) + cards(s.options, "cards4") +
-      sub(["住宿及配對服務：「非活躍」輪候冊（IWL）", "Residential & paired services: the Inactive Waiting List (IWL)"]) + checks(s.iwl) +
-      sub(["補充：如在學期間獲編配日間服務（「繼續學業」暫時凍結申請）", "Brief note: if a day place is offered while still at school (COS)"]) + call("info", s.cosBrief) + call("warn", s.cosWarn) +
-      `<p class="src">${T(s.note)}</p>` + more(s);
+    const pane = (p) => `<div class="pick-pane" data-pane="${p.k}" hidden>${sub([p.t[0] + "：兩個選擇", p.t[1] + ": two choices"])}${cards(p.cards, "cards4")}${p.note ? `<p class="src">${T(p.note)}</p>` : ""}${call("warn", p.warn)}${sub(["做法", "What happens"])}${steps(p.steps)}${p.checks ? `<div style="margin-top:16px">${checks(p.checks)}</div>` : ""}${call("info", p.info)}</div>`;
+    return `<p class="lead">${T(s.lead)}</p>` + call("warn", s.warn) + `<div class="pick"><b id="pickq">${T(s.ask)}</b><div class="pick-row" role="group" aria-labelledby="pickq">${s.paths.map((p) => `<button type="button" data-pick="${p.k}" aria-pressed="false"><span class="ib">${ic(p.i)}</span><span><b>${T(p.t)}</b><small>${T(p.s)}</small></span></button>`).join("")}</div></div>` +
+      s.paths.map(pane).join("") + fold(["給社工參考：表格及手冊段落", "For social workers: forms and manual paragraphs"], checks(s.staff)) + more(s);
   },
   carer(s) {
     const h = s.hotline;
@@ -2308,7 +2437,7 @@ const BODY = {
   },
   factor(s) { return `<p class="lead">${T(s.lead)}</p><div style="margin-top:14px">${svcList(s.points)}</div>${call("tip", s.tip)}` + askBox(s.ask, s.code); },
   compare(s) {
-    return `<p class="lead">${T(s.lead)}</p><div class="tbl-wrap" style="margin-top:16px"><table class="cmp"><thead><tr><th>${T(["服務", "Service"])}</th><th>${T(["主要對象", "Main users"])}</th><th>${T(["服務重點", "Focus"])}</th><th>${T(["收費", "Fees"])}</th><th>${T(["申請途徑", "How to apply"])}</th><th>${T(["平均輪候", "Average wait"])}</th></tr></thead><tbody>${s.rows.map((r) => `<tr data-go="${r.code}" tabindex="0" style="cursor:pointer"><th scope="row"><span class="sv"><i class="${r.f ? "f" : ""}"></i><span><b>${T(r.s)}</b><small>${r.code} · ${T(BYCODE[r.code] && BYCODE[r.code].abbr ? (Array.isArray(BYCODE[r.code].abbr) ? BYCODE[r.code].abbr : [BYCODE[r.code].abbr, BYCODE[r.code].abbr]) : [r.a, r.a])}</small></span></span></th><td>${T(r.who)}</td><td>${T(r.focus)}</td><td>${T(r.fee)}</td><td>${T(r.how)}</td><td>${T(r.wait)}</td></tr>`).join("")}</tbody></table></div><p class="src">${T(["按任何一行，就會去到該服務的介紹。實心圓點＝經 CRSRehab；空心圓點＝不經 CRSRehab。平均輪候時間為社署 2025-26 年度數字。", "Tap a row to open that service. Filled dot = via CRSRehab; hollow dot = not via CRSRehab. Average waits are SWD figures for 2025-26."])}</p>` +
+    return `<p class="lead">${T(s.lead)}</p><div class="tbl-wrap" style="margin-top:16px"><table class="cmp"><thead><tr><th>${T(["服務", "Service"])}</th><th>${T(["主要對象", "Main users"])}</th><th>${T(["服務重點", "Focus"])}</th><th>${T(["收費", "Fees"])}</th><th>${T(["申請途徑", "How to apply"])}</th><th>${T(["平均輪候", "Average wait"])}</th></tr></thead><tbody>${s.rows.map((r) => `<tr data-go="${r.code}" tabindex="0" style="cursor:pointer"><th scope="row"><span class="sv"><i class="${r.f ? "f" : ""}"></i><span><b>${T(r.s)}</b><small>${r.code} · ${T(BYCODE[r.code] && BYCODE[r.code].abbr ? (Array.isArray(BYCODE[r.code].abbr) ? BYCODE[r.code].abbr : [BYCODE[r.code].abbr, BYCODE[r.code].abbr]) : [r.a, r.a])}</small></span></span></th><td>${T(r.who)}</td><td>${T(r.focus)}</td><td>${T(r.fee)}</td><td>${T(r.how)}</td><td>${T(r.wait)}</td></tr>`).join("")}</tbody></table></div><p class="src">${T(["按任何一行，就會去到該服務的介紹。實心圓點＝經 CRSRehab；空心圓點＝不經 CRSRehab（D5 可直接申請，亦可經 CRSRehab）。平均輪候時間為社署 2025-26 年度數字。", "Tap a row to open that service. Filled dot = via CRSRehab; hollow dot = not via CRSRehab (D5: apply directly or via CRSRehab). Average waits are SWD figures for 2025-26."])}</p>` +
       (s.tip ? `<div class="change">${ic("refresh")}<div><b>${T(["服務可以轉換", "Services can change"])}</b><p>${T(s.tip)}</p><div class="change-path" aria-hidden="true"><span>DAC</span>${ic("chevR")}<span>IVRSC</span>${ic("chevR")}<span>SET</span></div></div></div>` : "");
   },
   pair(s) {
@@ -2417,7 +2546,7 @@ function viewStation(s) {
     ${stripFor(L, s.code)}
     <div class="stations one"><article class="stn" id="stn" aria-labelledby="h-${s.code}"><span class="stn-dot ${s.route === "crs" ? "f" : ""}" aria-hidden="true"></span>
       <header class="sign"><span class="sign-code">${s.code}</span><div class="sign-names"><h1 id="h-${s.code}"><span class="sign-a">${T(s.name)}</span><span class="sign-b">${T2(s.name)}</span></h1>${tags ? `<div class="sign-tags">${tags}</div>` : ""}</div></header>
-      ${filmBlock(s)}${BODY[kind](s)}
+      ${filmBlock(s)}${BODY[kind](s)}${srcLine(s)}
     </article></div>${pg}</section>`;
 }
 function renderLoop(L) {
@@ -2544,7 +2673,7 @@ function viewMap() {
       <div class="map-scroll"><div id="netmap">${buildMap()}</div></div>
       <div class="legend">
         <span><i class="lg-dot f"></i>${T(["經康復服務中央轉介系統（CRSRehab）輪候", "Waiting list via CRSRehab"])}</span>
-        <span><i class="lg-dot"></i>${T(["不經 CRSRehab（直接申請或其他轉介）", "Not via CRSRehab (direct or other referral)"])}</span>
+        <span><i class="lg-dot"></i>${T(["可直接申請或經其他途徑，不一定要經 CRSRehab", "Apply directly or by another route; CRSRehab not required"])}</span>
         <span><i class="lg-pair"></i>${T(["日間與住宿配對", "Paired day + residential"])}</span>
         <span><i class="lg-ring"></i>${T(["家長六大考慮", "Six key factors"])}</span>
       </div>
@@ -2614,6 +2743,10 @@ function hydrate(root) {
     root.querySelectorAll("[data-fmode]").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.fmode)));
     setMode("day");
   }
+  root.querySelectorAll("[data-pick]").forEach((btn) => btn.addEventListener("click", () => {
+    root.querySelectorAll("[data-pick]").forEach((x) => x.setAttribute("aria-pressed", String(x === btn)));
+    root.querySelectorAll("[data-pane]").forEach((x) => { x.hidden = x.dataset.pane !== btn.dataset.pick; });
+  }));
   root.querySelectorAll("[data-myth]").forEach((m) => {
     m.querySelectorAll("[data-ans]").forEach((b) => b.addEventListener("click", () => {
       const right = b.dataset.ans === "f";
